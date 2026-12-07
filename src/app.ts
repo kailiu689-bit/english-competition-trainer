@@ -17,23 +17,40 @@ const units = ['全部单元','家庭与职业','朋友与兴趣','社区与场�
 const media = (o:Option,index?:number)=>typeof o==='string'?html(o):
   '<img class="art" draggable="false" src="'+html(mediaURL(o.key,'png'))+'" alt="'+html(index===undefined?o.alt:'图片 '+(index+1))+'">';
 const button = (action:string,label:string,cls='',attributes='')=>'<button type="button" data-do="'+html(action)+'" class="'+cls+'" '+attributes+'>'+label+'</button>';
-const audio = new Audio();
-const loadedAudio = new Map<string,string>();
+let audioEngine: AudioContext | undefined;
+const loadedAudio = new Map<string,AudioBuffer>();
+let source: AudioBufferSourceNode | undefined;
+let playStarted = 0;
+let playGeneration = 0;
+function engine() { return audioEngine ??= new AudioContext(); }
 async function cacheAudio(key:string) {
   if(loadedAudio.has(key))return;
+  const context=engine();
   const url=mediaURL(key,'mp3');
   const cached='caches' in window ? await caches.match(url,{ignoreVary:true}) : undefined;
   const response=cached??await fetch(url,{signal:AbortSignal.timeout(12000)});
   if(!response.ok)throw new Error('无法读取音频');
-  const blob=await response.blob();
-  if(!blob.size)throw new Error('音频为空');
-  const source=await new Promise<string>((resolve,reject)=>{
-    const reader=new FileReader();
-    reader.onload=()=>resolve(String(reader.result));
-    reader.onerror=()=>reject(reader.error);
-    reader.readAsDataURL(blob.slice(0,blob.size,'audio/mpeg'));
+  const decoded=await context.decodeAudioData(await response.arrayBuffer());
+  if(!decoded.duration)throw new Error('音频为空');
+  loadedAudio.set(key,decoded);
+}
+async function resumeAudio() {
+  const context=engine();
+  if(context.state==='running') return true;
+  return new Promise<boolean>(resolve=>{
+    const limit=window.setTimeout(()=>resolve(false),800);
+    void context.resume().then(()=>resolve(context.state==='running'),()=>resolve(false)).finally(()=>clearTimeout(limit));
   });
-  loadedAudio.set(key,source);
+}
+function startBuffer(key:string,onEnd:()=>void) {
+  const context=engine();
+  const next=context.createBufferSource();
+  next.buffer=loadedAudio.get(key)!;
+  next.connect(context.destination);
+  next.onended=onEnd;
+  source=next;
+  playStarted=context.currentTime;
+  next.start();
 }
 let state:State;
 let unlocked = false;
@@ -99,7 +116,7 @@ function preparePage() {
   const listeningQuestions = prep.questions.filter(q=>q.audio);
   return '<section class="panel small"><p class="eyebrow">开始之前</p><h1>'+titles[prep.track]+'</h1><p>'+
     prep.questions.length+' 题 · 10 分钟 · 允许返回检查</p>'+
-    (listeningQuestions.length?'<p>请先试听，确认设备能正常出声。</p>'+button('sample','播放试听','secondary')+
+    (listeningQuestions.length?'<p>请先试听，确认设备能正常出声。</p>'+button('sample','播放试听','secondary',prep.ready?'':'disabled')+
       '<p>'+ (prep.ready?'本场音频已备齐。':'正在检查本场听力资源。')+'</p>':'')+
     '<div class="actions">'+button('home','返回','secondary')+button('start','开始计时','primary',prep.ready?'':'disabled')+'</div></section>';
 }
@@ -270,14 +287,22 @@ function audioStatus() {
 }
 function stopAudio(count=true) {
   const s=state.active, q=current();
-  if(count&&listening&&audio.currentTime>0.05&&s?.mode==='exam'&&q?.id===audioId) {
+  if(count&&source&&audioEngine&&audioEngine.currentTime-playStarted>0.05&&s?.mode==='exam'&&q?.id===audioId) {
     const id=q!.id;
     s.plays[id]=(s.plays[id]??0)+1;
     s.failed=s.failed.filter(x=>x!==id);
     persist();
   }
   clearTimeout(audioWatchdog);
-  audio.pause(); listening=false; audioId=undefined;
+  if(source){
+    source.onended=null;
+    source.stop();
+    source.disconnect();
+    source=undefined;
+  }
+  playGeneration++;
+  listening=false;
+  audioId=undefined;
 }
 async function play(q:Question, automatic=false) {
   if (!q.audio) return;
@@ -285,38 +310,35 @@ async function play(q:Question, automatic=false) {
   if (!s || current()?.id!==q.id || s.pausedAt!==null) return;
   if (listening&&audioId===q.id) { stopAudio(); audioStatus(); return; }
   if (s.mode==='exam'&&(s.plays[q.id]??0)>=2) return;
-  failedAudio=false; audioId=q.id;
-  listening=true;
+  const generation=++playGeneration;
+  failedAudio=false; audioId=q.id; listening=true;
   audioStatus();
-  const handleFailure=(err?:unknown)=>{
-    if(audioId!==q.id || !listening || state.active?.id!==s.id) return;
-    const blocked=err instanceof DOMException&&err.name==='NotAllowedError';
+  const stillHere=()=>generation===playGeneration && state.active?.id===s.id;
+  const handleFailure=()=>{
+    if(!stillHere()) return;
     stopAudio(false);
-    if (blocked) { audioStatus(); note('点击播放听力开始试听。'); return; }
     failedAudio=true;
     if(!s.failed.includes(q.id)) s.failed.push(q.id);
     persist(); audioStatus();
   };
-  audio.onerror=()=>handleFailure();
-  audioWatchdog=window.setTimeout(handleFailure,8000);
-  audio.onloadedmetadata=()=>{
-    clearTimeout(audioWatchdog);
-    audioWatchdog=window.setTimeout(handleFailure,Math.max(8000,audio.duration*1000+5000));
-  };
-  audio.onended=()=>{
-    if(audioId!==q.id || !listening) return;
-    if(s.mode==='exam') s.plays[q.id]=(s.plays[q.id]??0)+1;
-    s.failed=s.failed.filter(x=>x!==q.id);
-    stopAudio(false); failedAudio=false; persist(); audioStatus();
-  };
   try {
+    const resumed=resumeAudio();
     if(!loadedAudio.has(q.audio))await cacheAudio(q.audio);
-    if(audioId!==q.id||!listening)return;
-    audio.src=loadedAudio.get(q.audio)!;
-    audio.load();
-    await audio.play();
-  }
-  catch(err) { handleFailure(err); if(automatic&&!failedAudio) audioStatus(); }
+    const ready=await resumed;
+    if(!stillHere())return;
+    if(!ready){
+      stopAudio(false); audioStatus();
+      note(automatic?'点击播放听力。':'设备限制了播放，请再点一次。');
+      return;
+    }
+    startBuffer(q.audio,()=>{
+      if(!stillHere())return;
+      if(s.mode==='exam') s.plays[q.id]=(s.plays[q.id]??0)+1;
+      s.failed=s.failed.filter(x=>x!==q.id);
+      stopAudio(false); failedAudio=false; persist(); audioStatus();
+    });
+    audioWatchdog=window.setTimeout(handleFailure,loadedAudio.get(q.audio)!.duration*1000+5000);
+  } catch { handleFailure(); }
 }
 function autoPlay() {
   const s=state.active,q=current();
@@ -414,14 +436,13 @@ app.addEventListener('click',async e=>{
   }
   if(action==='prep'){void prepare(v as Track); return;}
   if(action==='practice'){selectedTrack=v as Track;setRoute('practice');return;}
-  if(action==='sample'&&prep){
-    if(prep.track==='B'){
-      audio.onerror=()=>note('试听失败，请检查声音输出后重试。');
-      audio.onended=null;
-      audio.onloadedmetadata=null;
-      audio.src=loadedAudio.get('sample')??mediaURL('sample','mp3');
-      try{ await audio.play(); note('正在试听。'); }catch{ note('试听失败，请再点一次。'); }
-    }
+  if(action==='sample'&&prep?.ready){
+    const pending=prep;
+    stopAudio(false);
+    if(await resumeAudio()&&prep===pending&&route==='prep'){
+      startBuffer('sample',()=>{stopAudio(false);note('试听结束。');});
+      note('正在试听。');
+    }else if(prep===pending)note('试听未开始，请再点一次。');
     return;
   }
   if(action==='start'&&prep?.ready){const {track,questions}=prep;prep=undefined;start(track,'exam',questions);return;}

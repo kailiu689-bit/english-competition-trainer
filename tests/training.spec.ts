@@ -71,22 +71,26 @@ test('A35 can be revised after refresh, completed offline, and restored from bac
 });
 test('B20 packages playable speech, keeps playback count and auto submits at deadline',async({page,context})=>{
   await page.clock.install();
-  // Headless runs have no verified speaker clock. Use the real decoder, then drive media lifecycle events.
+  // Exercise the real browser decoder and inject completion, since no speaker is available to the test.
   await page.addInitScript(()=>{
-    window.Audio = class extends window.Audio {
-      constructor(...args: ConstructorParameters<typeof Audio>){
-        super(...args);
-        (window as Window & { e2eAudio?:HTMLAudioElement }).e2eAudio=this;
+    type Probe=Window & { e2eSource?:AudioBufferSourceNode; rejectNextSource?:boolean };
+    const probe=window as Probe;
+    const create=AudioContext.prototype.createBufferSource;
+    AudioContext.prototype.createBufferSource=function(){
+      if(probe.rejectNextSource){
+        probe.rejectNextSource=false;
+        throw new Error('test playback failure');
       }
+      return probe.e2eSource=create.call(this);
     };
   });
   const decoded = ()=>page.evaluate(()=>{
-    const a=(window as Window & { e2eAudio?:HTMLAudioElement }).e2eAudio;
-    return !!a && a.readyState>=2 && a.duration>0.5 && a.src.startsWith('data:audio/mpeg');
+    const a=(window as Window & {e2eSource?:AudioBufferSourceNode}).e2eSource;
+    return !!a?.buffer && a.buffer.duration>0.5 && a.buffer.length>1000;
   });
-  const mediaEvent = (event:string)=>page.evaluate(type=>{
-    (window as Window & { e2eAudio?:HTMLAudioElement }).e2eAudio!.dispatchEvent(new Event(type));
-  },event);
+  const ended = ()=>page.evaluate(()=>{
+    (window as Window & {e2eSource?:AudioBufferSourceNode}).e2eSource!.dispatchEvent(new Event('ended'));
+  });
   await signIn(page);
   await expect(page.getByText('● 离线可用')).toBeVisible();
   await page.locator('.track-b').getByRole('button',{name:'模拟竞赛'}).click();
@@ -96,24 +100,26 @@ test('B20 packages playable speech, keeps playback count and auto submits at dea
   await page.getByRole('button',{name:'开始计时'}).click();
   await expect.poll(async()=>(await stored(page))?.active?.questions.length).toBe(20);
   const paper=(await stored(page)).active;
-  const target=paper.questions.findIndex((q:any)=>q.kind==='bAudioWord');
+  const target=paper.questions.findIndex((q:any,i:number)=>q.kind==='bAudioWord'&&i>0);
   await page.getByRole('button',{name:'答题卡',exact:false}).click();
   await expect(page.locator('.answer-card button')).toHaveCount(20);
   await context.setOffline(true);
+  await page.evaluate(()=>{
+    const probe=window as Window & {e2eSource?:AudioBufferSourceNode;rejectNextSource?:boolean};
+    delete probe.e2eSource;
+    probe.rejectNextSource=true;
+  });
   await page.locator('.answer-card button').nth(target).click();
   const play=page.locator('#play-button');
-  if(await play.textContent()!=='■ 停止播放')await play.click();
-  await expect.poll(decoded).toBe(true);
-  await mediaEvent('error');
   await expect(play).toHaveText('↻ 重试听力');
   expect((await stored(page)).active.plays[paper.questions[target].id]).toBeUndefined();
   await play.click();
   await expect.poll(decoded).toBe(true);
-  await mediaEvent('ended');
+  await ended();
   await expect.poll(async()=>(await stored(page)).active.plays[paper.questions[target].id]).toBe(1);
   await play.click();
   await expect.poll(decoded).toBe(true);
-  await mediaEvent('ended');
+  await ended();
   await expect.poll(async()=>(await stored(page)).active.plays[paper.questions[target].id]).toBe(2);
   await expect(play).toBeDisabled();
   await page.getByRole('button',{name:'答题卡',exact:false}).click();
