@@ -122,3 +122,12 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 23px 0; }
   .session-top { font-size: .88rem; }
 }
 [data-drag][draggable="true"] { touch-action: none; }
+.scene:has(.scene-art) { aspect-ratio: 660/340; min-height: 0; }
+.scene-art { width: 100%; height: 100%; object-fit: contain; border-radius: inherit; }
+.image-spot { min-width: 44px; min-height: 44px; aspect-ratio: 1; border-radius: 50%; padding: 0; background: #ffffff30; border: 2px solid #365849; }
+.image-spot .dot { width: 10px; height: 10px; border-radius: 50%; background: #f7f5e8; border: 1px solid #345548; }
+.image-spot.chosen { background: #d7eadc3d !important; }
+.chip.used { opacity: .48; }
+.chip.current { outline: 3px solid #815121; outline-offset: -4px; }
+.daily { margin-top: 22px; }
+#time-warning:empty { display: none; }

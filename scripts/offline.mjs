@@ -1,11 +1,12 @@
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-const files = (await readdir('dist', { recursive:true, withFileTypes:true }))
+const dir=process.argv[2]??'dist';
+const files = (await readdir(dir, { recursive:true, withFileTypes:true }))
   .filter(d=>d.isFile() && /\.(html|css|js|mp3|png)$/.test(d.name))
-  .map(d=>d.parentPath.replace(/^dist\/?/,'')+'/'+d.name).map(p=>'./'+p.replace(/^\//,'')).sort();
+  .map(d=>d.parentPath.slice(dir.length)+'/'+d.name).map(p=>'./'+p.replace(/^\//,'')).sort();
 const hash = createHash('sha256');
-for (const file of files) hash.update(await readFile('dist/'+file));
-await writeFile('dist/sw.js', `
+for (const file of files) hash.update(await readFile(dir+'/'+file));
+await writeFile(dir+'/sw.js', `
 const CACHE = 'english-competition-' + ${JSON.stringify(hash.digest('hex').slice(0,16))};
 const FILES = ${JSON.stringify(['./', ...files])};
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES))));

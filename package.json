@@ -1,12 +1,14 @@
 {
   "name": "english-competition-trainer",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "",
   "scripts": {
     "test": "playwright test",
     "dev": "vite",
     "build": "tsc --noEmit && vite build && node scripts/offline.mjs",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:verification": "tsc --noEmit && vite build --mode verification --outDir dist-verification && node scripts/offline.mjs dist-verification",
+    "audit": "node scripts/audit.mjs"
   },
   "type": "module",
   "devDependencies": {

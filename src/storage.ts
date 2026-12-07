@@ -36,10 +36,19 @@ export async function newPin(password:string) {
 export async function unlock(pin:NonNullable<State['pin']>,password:string) {
   return await key(password,pin.salt) === pin.hash;
 }
-export function exportBackup(state: State) {
+export function reserveTab() {
+  if(!navigator.locks)return Promise.resolve(false);
+  return new Promise<boolean>(resolve=>{
+    void navigator.locks.request('english-competition-trainer-writer',{ifAvailable:true},lock=>{
+      resolve(!!lock);
+      if(lock)return new Promise<void>(release=>window.addEventListener('pagehide',()=>release(),{once:true}));
+    }).catch(()=>resolve(false));
+  });
+}
+export function exportBackup(state: State, exportedAt:number) {
   const link = document.createElement('a');
-  const { history,mistakes,active } = state;
-  link.href = URL.createObjectURL(new Blob([JSON.stringify({app:'english-competition-trainer',version:1,history,mistakes,active})],{type:'application/json'}));
+  const { history,mistakes,dailyMinutes } = state;
+  link.href = URL.createObjectURL(new Blob([JSON.stringify({app:'english-competition-trainer',version:2,exportedAt,history,mistakes,dailyMinutes})],{type:'application/json'}));
   link.download = 'english-training-backup.json';
   link.click();
   setTimeout(()=>URL.revokeObjectURL(link.href),3000);

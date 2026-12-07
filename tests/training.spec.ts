@@ -32,7 +32,7 @@ test('A35 can be revised after refresh, completed offline, and restored from bac
   await expect(page.locator('.answer-card button')).toHaveCount(35);
   const before = (await stored(page)).active;
   const index=before.questions.findIndex((q:any)=>q.mode==='choice');
-  await page.locator('.answer-card button').nth(index).click();
+  await page.locator('[data-do="jump:'+index+'"]').click();
   await answer(page).click();
   await expect(answer(page)).toHaveAttribute('aria-pressed','true');
   await expect.poll(async()=>Object.keys((await stored(page)).active.answers).length).toBe(1);
@@ -43,6 +43,7 @@ test('A35 can be revised after refresh, completed offline, and restored from bac
   await expect.poll(async()=>(await stored(page)).active.deadline).toBe(deadline);
   await page.locator('.option').nth(1).click();
   await expect(page.locator('.option').nth(1)).toHaveAttribute('aria-pressed','true');
+  await page.getByRole('button',{name:'答题卡',exact:false}).click();
   page.once('dialog',d=>d.accept());
   await page.getByRole('button',{name:'交卷',exact:true}).click();
   await expect(page.getByRole('heading',{name:'逐题回看'})).toBeVisible();
@@ -58,11 +59,11 @@ test('A35 can be revised after refresh, completed offline, and restored from bac
   await backup.saveAs(path);
   await page.locator('input[type=file]').setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from('{}')});
   await page.getByLabel('家庭密码').fill('testing-only-5831');
-  await page.getByRole('button',{name:'恢复备份'}).click();
+  await page.getByRole('button',{name:'预检与恢复'}).click();
   await expect(page.getByRole('status').filter({hasText:'无法恢复这个备份'})).toBeVisible();
   await page.locator('input[type=file]').setInputFiles(path);
   page.once('dialog',d=>d.accept());
-  await page.getByRole('button',{name:'恢复备份'}).click();
+  await page.getByRole('button',{name:'预检与恢复'}).click();
   await expect(page.getByRole('status').filter({hasText:'备份恢复成功'})).toBeVisible();
   await expect.poll(async()=>(await stored(page)).history[0].id).toBe(history[0].id);
   await page.getByRole('button',{name:'锁定本机'}).click();
@@ -109,7 +110,7 @@ test('B20 packages playable speech, keeps playback count and auto submits at dea
     delete probe.e2eSource;
     probe.rejectNextSource=true;
   });
-  await page.locator('.answer-card button').nth(target).click();
+  await page.locator('[data-do="jump:'+target+'"]').click();
   const play=page.locator('#play-button');
   await expect(play).toHaveText('↻ 重试听力');
   expect((await stored(page)).active.plays[paper.questions[target].id]).toBeUndefined();
@@ -123,7 +124,7 @@ test('B20 packages playable speech, keeps playback count and auto submits at dea
   await expect.poll(async()=>(await stored(page)).active.plays[paper.questions[target].id]).toBe(2);
   await expect(play).toBeDisabled();
   await page.getByRole('button',{name:'答题卡',exact:false}).click();
-  await page.locator('.answer-card button').nth(target).click();
+  await page.locator('[data-do="jump:'+target+'"]').click();
   await expect(play).toBeDisabled();
   await page.clock.setSystemTime(new Date(paper.deadline-500));
   await page.clock.fastForward(1200);
@@ -136,6 +137,7 @@ test('special practice handles editing, wrong answer feedback and the review boo
   await page.locator('.track-a').getByRole('button',{name:'专项训练'}).click();
   await page.getByLabel('题型').selectOption('aInitial');
   await page.getByLabel('难度').selectOption('0');
+  await page.getByLabel('题数').selectOption('all');
   await page.getByRole('button',{name:'开始训练'}).click();
   await expect(page.getByText('厨师',{exact:true})).toBeVisible();
   await page.getByRole('button',{name:'o',exact:true}).click();
@@ -153,3 +155,79 @@ test('special practice handles editing, wrong answer feedback and the review boo
   await expect(page.getByRole('heading',{name:/100/})).toBeVisible();
   expect((await stored(page)).mistakes['aInitial-01'].streak).toBe(1);
 });
+
+test('second tab cannot alter the open paper and offline cannot start a new one',async({page,context})=>{
+  await signIn(page);
+  await expect(page.getByText('● 离线可用')).toBeVisible({timeout:20_000});
+  await context.setOffline(true);
+  await page.locator('.track-a [data-do="prep:A"]').click();
+  await expect(page.getByRole('status').filter({hasText:'请联网后再开始新比赛'})).toBeVisible();
+  await context.setOffline(false);
+  await start(page,'A');
+  const second=await context.newPage();
+  await second.goto('./');
+  await expect(second.getByRole('heading',{name:'这一标签页不能作答'})).toBeVisible();
+  await second.close();
+  expect((await stored(page)).active.track).toBe('A');
+});
+
+test('A correction saves partial work and both words must be correct',async({page})=>{
+  await signIn(page);
+  await start(page,'A');
+  const active=(await stored(page)).active;
+  const index=active.questions.findIndex((q:any)=>q.kind==='aCorrect');
+  const q=active.questions[index];
+  await page.getByRole('button',{name:/答题卡/}).click();
+  await page.locator('[data-do="jump:'+index+'"]').click();
+  await page.getByLabel('错误的单词').fill(q.correct[0]);
+  await page.getByRole('button',{name:/答题卡/}).click();
+  await expect(page.getByRole('heading',{name:'部分完成（1）'})).toBeVisible();
+  await page.locator('[data-do="jump:'+index+'"]').click();
+  await expect(page.getByLabel('错误的单词')).toHaveValue(q.correct[0]);
+  await page.getByLabel('正确的单词').fill(q.correct[1]);
+  await page.getByRole('button',{name:/答题卡/}).click();
+  await expect(page.getByRole('heading',{name:'已完成（1）'})).toBeVisible();
+  page.once('dialog',d=>d.accept());
+  await page.getByRole('button',{name:'交卷',exact:true}).click();
+  await expect(page.getByText('答对 1 / 35',{exact:false})).toBeVisible();
+});
+
+for(const track of ['A','B'] as const){
+  test('every '+track+' subtype accepts a complete answer through the interface',async({page})=>{
+    await signIn(page);
+    await start(page,track);
+    const active=(await stored(page)).active;
+    const unique=new Map<string,number>();
+    active.questions.forEach((q:any,i:number)=>{if(!unique.has(q.kind))unique.set(q.kind,i);});
+    expect(unique.size).toBe(13);
+    for(const index of unique.values()){
+      const q=active.questions[index];
+      if(await page.locator('.session .question').count())await page.getByRole('button',{name:/答题卡/}).click();
+      await page.locator('[data-do="jump:'+index+'"]').click();
+      const click=(action:string)=>page.locator('[data-do="'+action+'"]').click();
+      if(q.mode==='choice'||q.mode==='hotspot'){await click('choice:'+q.correct);}
+      if(q.mode==='spelling'){await page.locator('input.word-input').fill(q.correct.slice(q.prefix?.length??0));}
+      if(q.mode==='fill'){
+        for(let field=0;field<q.correct.length;field++)await page.locator('input.word-input').nth(field).fill(q.correct[field]);
+      }
+      if(q.mode==='order'){
+        const used=new Set<number>();
+        for(const token of q.correct){
+          const index=q.tokens.findIndex((value:string,i:number)=>value===token&&!used.has(i));
+          used.add(index);await click('token:'+index);
+        }
+      }
+      if(q.mode==='pairs'||q.mode==='dialogue'){
+        for(let slot=0;slot<q.correct.length;slot++){await click('slot:'+slot);await click('pair:'+q.correct[slot]);}
+      }
+      if(q.mode==='match'){
+        for(let slot=0;slot<q.correct.length;slot++){await click('pair:'+q.correct[slot]);await click('slot:'+slot);}
+      }
+    }
+    await page.getByRole('button',{name:/答题卡/}).click();
+    await expect(page.getByRole('heading',{name:'已完成（13）'})).toBeVisible();
+    page.once('dialog',d=>d.accept());
+    await page.getByRole('button',{name:'交卷',exact:true}).click();
+    await expect(page.getByText('答对 13 / '+active.questions.length,{exact:false})).toBeVisible();
+  });
+}
