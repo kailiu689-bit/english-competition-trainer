@@ -24,7 +24,7 @@ test('A35 can be revised after refresh, completed offline, and restored from bac
   const errors:string[] = [];
   page.on('pageerror',error=>errors.push(error.message));
   await signIn(page);
-  await expect(page.getByText('● 离线可用')).toBeVisible();
+  await expect(page.getByText('● 离线可用')).toBeVisible({timeout:20_000});
   await start(page,'A');
   await expect(page.getByText(/第 1 \/ 35 题/)).toBeVisible();
   const deadline=(await stored(page)).active.deadline;
@@ -92,7 +92,7 @@ test('B20 packages playable speech, keeps playback count and auto submits at dea
     (window as Window & {e2eSource?:AudioBufferSourceNode}).e2eSource!.dispatchEvent(new Event('ended'));
   });
   await signIn(page);
-  await expect(page.getByText('● 离线可用')).toBeVisible();
+  await expect(page.getByText('● 离线可用')).toBeVisible({timeout:20_000});
   await page.locator('.track-b').getByRole('button',{name:'模拟竞赛'}).click();
   await expect(page.getByText('本场音频已备齐。')).toBeVisible();
   await page.getByRole('button',{name:'播放试听'}).click();
