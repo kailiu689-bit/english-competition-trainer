@@ -1,0 +1,1037 @@
+{
+  "reviewedAt": "2026-12-08",
+  "scope": "T01 70 道图词判断、T06 20 道看词选图",
+  "review": "对照 Imagine 配图逐题核对目标、答案、干扰项和知识范围，调整重复干扰词，核对发音稿与音频文件对应并验证解码。尚未完成首批全量验收。",
+  "items": [
+    {
+      "id": "aTrue-b1-001",
+      "questionVersion": 2,
+      "visualCheck": "木门板门框门把手",
+      "word": "door",
+      "imageKeys": [
+        "door"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-002",
+      "questionVersion": 2,
+      "visualCheck": "木门板门框门把手",
+      "word": "chair",
+      "imageKeys": [
+        "door"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-003",
+      "questionVersion": 2,
+      "visualCheck": "单人木床床垫枕头",
+      "word": "bed",
+      "imageKeys": [
+        "bed"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-004",
+      "questionVersion": 2,
+      "visualCheck": "单人木床床垫枕头",
+      "word": "door",
+      "imageKeys": [
+        "bed"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-005",
+      "questionVersion": 2,
+      "visualCheck": "木椅靠背座面椅腿",
+      "word": "chair",
+      "imageKeys": [
+        "chair"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-006",
+      "questionVersion": 2,
+      "visualCheck": "木椅靠背座面椅腿",
+      "word": "bed",
+      "imageKeys": [
+        "chair"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-007",
+      "questionVersion": 2,
+      "visualCheck": "长款翻领扣面外套",
+      "word": "coat",
+      "imageKeys": [
+        "coat"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-008",
+      "questionVersion": 2,
+      "visualCheck": "长款翻领扣面外套",
+      "word": "dress",
+      "imageKeys": [
+        "coat"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-009",
+      "questionVersion": 2,
+      "visualCheck": "短袖翻领前排扣衬衫",
+      "word": "shirt",
+      "imageKeys": [
+        "shirt"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-010",
+      "questionVersion": 2,
+      "visualCheck": "短袖翻领前排扣衬衫",
+      "word": "coat",
+      "imageKeys": [
+        "shirt"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-011",
+      "questionVersion": 2,
+      "visualCheck": "单只针织袜弯曲脚跟",
+      "word": "sock",
+      "imageKeys": [
+        "sock"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-012",
+      "questionVersion": 2,
+      "visualCheck": "单只针织袜弯曲脚跟",
+      "word": "glove",
+      "imageKeys": [
+        "sock"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-013",
+      "questionVersion": 2,
+      "visualCheck": "带双端流苏的长围巾",
+      "word": "scarf",
+      "imageKeys": [
+        "scarf"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-014",
+      "questionVersion": 2,
+      "visualCheck": "带双端流苏的长围巾",
+      "word": "coat",
+      "imageKeys": [
+        "scarf"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-015",
+      "questionVersion": 2,
+      "visualCheck": "单只红色系带运动鞋",
+      "word": "shoe",
+      "imageKeys": [
+        "shoe"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-016",
+      "questionVersion": 2,
+      "visualCheck": "单只红色系带运动鞋",
+      "word": "sock",
+      "imageKeys": [
+        "shoe"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-017",
+      "questionVersion": 2,
+      "visualCheck": "蓝色折边针织帽",
+      "word": "hat",
+      "imageKeys": [
+        "hat"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-018",
+      "questionVersion": 2,
+      "visualCheck": "蓝色折边针织帽",
+      "word": "scarf",
+      "imageKeys": [
+        "hat"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-019",
+      "questionVersion": 2,
+      "visualCheck": "单只绿色五指手套",
+      "word": "glove",
+      "imageKeys": [
+        "glove"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-020",
+      "questionVersion": 2,
+      "visualCheck": "单只绿色五指手套",
+      "word": "shoe",
+      "imageKeys": [
+        "glove"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-021",
+      "questionVersion": 2,
+      "visualCheck": "连体上衣与裙摆",
+      "word": "dress",
+      "imageKeys": [
+        "dress"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-022",
+      "questionVersion": 2,
+      "visualCheck": "连体上衣与裙摆",
+      "word": "shirt",
+      "imageKeys": [
+        "dress"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-023",
+      "questionVersion": 2,
+      "visualCheck": "红砖钟楼校舍及滑梯",
+      "word": "school",
+      "imageKeys": [
+        "school"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-024",
+      "questionVersion": 2,
+      "visualCheck": "红砖钟楼校舍及滑梯",
+      "word": "hospital",
+      "imageKeys": [
+        "school"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-025",
+      "questionVersion": 2,
+      "visualCheck": "蓝色医疗十字医院入口",
+      "word": "hospital",
+      "imageKeys": [
+        "hospital"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-026",
+      "questionVersion": 2,
+      "visualCheck": "蓝色医疗十字医院入口",
+      "word": "shop",
+      "imageKeys": [
+        "hospital"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-027",
+      "questionVersion": 2,
+      "visualCheck": "遮阳篷果蔬店面",
+      "word": "shop",
+      "imageKeys": [
+        "shop"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-028",
+      "questionVersion": 2,
+      "visualCheck": "遮阳篷果蔬店面",
+      "word": "school",
+      "imageKeys": [
+        "shop"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-029",
+      "questionVersion": 2,
+      "visualCheck": "黄色长车厢公共汽车",
+      "word": "bus",
+      "imageKeys": [
+        "bus"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-030",
+      "questionVersion": 2,
+      "visualCheck": "黄色长车厢公共汽车",
+      "word": "train",
+      "imageKeys": [
+        "bus"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-031",
+      "questionVersion": 2,
+      "visualCheck": "两轮踏板链条自行车",
+      "word": "bike",
+      "imageKeys": [
+        "bike"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-032",
+      "questionVersion": 2,
+      "visualCheck": "两轮踏板链条自行车",
+      "word": "car",
+      "imageKeys": [
+        "bike"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-033",
+      "questionVersion": 2,
+      "visualCheck": "轨道上的客运列车",
+      "word": "train",
+      "imageKeys": [
+        "train"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-034",
+      "questionVersion": 2,
+      "visualCheck": "轨道上的客运列车",
+      "word": "bus",
+      "imageKeys": [
+        "train"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-035",
+      "questionVersion": 2,
+      "visualCheck": "红色短车身小汽车",
+      "word": "car",
+      "imageKeys": [
+        "car"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-036",
+      "questionVersion": 2,
+      "visualCheck": "红色短车身小汽车",
+      "word": "bike",
+      "imageKeys": [
+        "car"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-037",
+      "questionVersion": 2,
+      "visualCheck": "撑开的伞与弯柄",
+      "word": "umbrella",
+      "imageKeys": [
+        "umbrella"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-038",
+      "questionVersion": 2,
+      "visualCheck": "撑开的伞与弯柄",
+      "word": "kite",
+      "imageKeys": [
+        "umbrella"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-039",
+      "questionVersion": 2,
+      "visualCheck": "雪球堆成的人形",
+      "word": "snowman",
+      "imageKeys": [
+        "snowman"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-040",
+      "questionVersion": 2,
+      "visualCheck": "雪球堆成的人形",
+      "word": "umbrella",
+      "imageKeys": [
+        "snowman"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-041",
+      "questionVersion": 2,
+      "visualCheck": "有明显落雪与积雪的雪景",
+      "word": "snow",
+      "imageKeys": [
+        "snow"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-042",
+      "questionVersion": 2,
+      "visualCheck": "有明显落雪与积雪的雪景",
+      "word": "cloud",
+      "imageKeys": [
+        "snow"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-043",
+      "questionVersion": 2,
+      "visualCheck": "蓝天中的金色太阳与光芒",
+      "word": "sun",
+      "imageKeys": [
+        "sun"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-044",
+      "questionVersion": 2,
+      "visualCheck": "蓝天中的金色太阳与光芒",
+      "word": "cloud",
+      "imageKeys": [
+        "sun"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-045",
+      "questionVersion": 2,
+      "visualCheck": "蓝天中单团白色积云",
+      "word": "cloud",
+      "imageKeys": [
+        "cloud"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-046",
+      "questionVersion": 2,
+      "visualCheck": "蓝天中单团白色积云",
+      "word": "sun",
+      "imageKeys": [
+        "cloud"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-047",
+      "questionVersion": 2,
+      "visualCheck": "带细线和彩带尾的菱形风筝",
+      "word": "kite",
+      "imageKeys": [
+        "kite"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-048",
+      "questionVersion": 2,
+      "visualCheck": "带细线和彩带尾的菱形风筝",
+      "word": "umbrella",
+      "imageKeys": [
+        "kite"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-049",
+      "questionVersion": 2,
+      "visualCheck": "摊开的装订书",
+      "word": "book",
+      "imageKeys": [
+        "book"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-050",
+      "questionVersion": 2,
+      "visualCheck": "摊开的装订书",
+      "word": "pen",
+      "imageKeys": [
+        "book"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-051",
+      "questionVersion": 2,
+      "visualCheck": "露出木质笔芯与橡皮的铅笔",
+      "word": "pencil",
+      "imageKeys": [
+        "pencil"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-052",
+      "questionVersion": 2,
+      "visualCheck": "露出木质笔芯与橡皮的铅笔",
+      "word": "pen",
+      "imageKeys": [
+        "pencil"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-053",
+      "questionVersion": 2,
+      "visualCheck": "蓝色笔身和笔夹的圆珠笔",
+      "word": "pen",
+      "imageKeys": [
+        "pen"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-054",
+      "questionVersion": 2,
+      "visualCheck": "蓝色笔身和笔夹的圆珠笔",
+      "word": "pencil",
+      "imageKeys": [
+        "pen"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-055",
+      "questionVersion": 2,
+      "visualCheck": "黑白拼接足球",
+      "word": "football",
+      "imageKeys": [
+        "ball"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-056",
+      "questionVersion": 2,
+      "visualCheck": "黑白拼接足球",
+      "word": "basketball",
+      "imageKeys": [
+        "ball"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-057",
+      "questionVersion": 2,
+      "visualCheck": "橙色黑沟槽篮球",
+      "word": "basketball",
+      "imageKeys": [
+        "basketball"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-058",
+      "questionVersion": 2,
+      "visualCheck": "橙色黑沟槽篮球",
+      "word": "football",
+      "imageKeys": [
+        "basketball"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-059",
+      "questionVersion": 2,
+      "visualCheck": "单片红枫叶",
+      "word": "leaf",
+      "imageKeys": [
+        "leaf"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-060",
+      "questionVersion": 2,
+      "visualCheck": "单片红枫叶",
+      "word": "apple",
+      "imageKeys": [
+        "leaf"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-061",
+      "questionVersion": 2,
+      "visualCheck": "清楚可见鳞片与尾鳍的鱼",
+      "word": "fish",
+      "imageKeys": [
+        "fish"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-062",
+      "questionVersion": 2,
+      "visualCheck": "清楚可见鳞片与尾鳍的鱼",
+      "word": "cat",
+      "imageKeys": [
+        "fish"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-063",
+      "questionVersion": 2,
+      "visualCheck": "橘猫及猫须",
+      "word": "cat",
+      "imageKeys": [
+        "cat"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-064",
+      "questionVersion": 2,
+      "visualCheck": "橘猫及猫须",
+      "word": "dog",
+      "imageKeys": [
+        "cat"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-065",
+      "questionVersion": 2,
+      "visualCheck": "小狗及垂耳",
+      "word": "dog",
+      "imageKeys": [
+        "dog"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-066",
+      "questionVersion": 2,
+      "visualCheck": "小狗及垂耳",
+      "word": "fish",
+      "imageKeys": [
+        "dog"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-067",
+      "questionVersion": 2,
+      "visualCheck": "一只红苹果",
+      "word": "apple",
+      "imageKeys": [
+        "apple"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-068",
+      "questionVersion": 2,
+      "visualCheck": "一只红苹果",
+      "word": "banana",
+      "imageKeys": [
+        "apple"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-069",
+      "questionVersion": 2,
+      "visualCheck": "一根黄香蕉",
+      "word": "banana",
+      "imageKeys": [
+        "banana"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aTrue-b1-070",
+      "questionVersion": 2,
+      "visualCheck": "一根黄香蕉",
+      "word": "apple",
+      "imageKeys": [
+        "banana"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-001",
+      "questionVersion": 2,
+      "visualCheck": "摊开的装订书；露出木质笔芯与橡皮的铅笔；蓝色笔身和笔夹的圆珠笔",
+      "word": "book",
+      "imageKeys": [
+        "book",
+        "pencil",
+        "pen"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-002",
+      "questionVersion": 2,
+      "visualCheck": "露出木质笔芯与橡皮的铅笔；蓝色笔身和笔夹的圆珠笔；摊开的装订书",
+      "word": "pencil",
+      "imageKeys": [
+        "pencil",
+        "pen",
+        "book"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-003",
+      "questionVersion": 2,
+      "visualCheck": "蓝色笔身和笔夹的圆珠笔；露出木质笔芯与橡皮的铅笔；摊开的装订书",
+      "word": "pen",
+      "imageKeys": [
+        "pen",
+        "pencil",
+        "book"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-004",
+      "questionVersion": 2,
+      "visualCheck": "橙色黑沟槽篮球；黑白拼接足球；带细线和彩带尾的菱形风筝",
+      "word": "basketball",
+      "imageKeys": [
+        "basketball",
+        "ball",
+        "kite"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-005",
+      "questionVersion": 2,
+      "visualCheck": "带细线和彩带尾的菱形风筝；撑开的伞与弯柄；橙色黑沟槽篮球",
+      "word": "kite",
+      "imageKeys": [
+        "kite",
+        "umbrella",
+        "basketball"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-006",
+      "questionVersion": 2,
+      "visualCheck": "长款翻领扣面外套；短袖翻领前排扣衬衫；连体上衣与裙摆",
+      "word": "coat",
+      "imageKeys": [
+        "coat",
+        "shirt",
+        "dress"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-007",
+      "questionVersion": 2,
+      "visualCheck": "短袖翻领前排扣衬衫；长款翻领扣面外套；连体上衣与裙摆",
+      "word": "shirt",
+      "imageKeys": [
+        "shirt",
+        "coat",
+        "dress"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-008",
+      "questionVersion": 2,
+      "visualCheck": "单只针织袜弯曲脚跟；单只红色系带运动鞋；单只绿色五指手套",
+      "word": "sock",
+      "imageKeys": [
+        "sock",
+        "shoe",
+        "glove"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-009",
+      "questionVersion": 2,
+      "visualCheck": "带双端流苏的长围巾；长款翻领扣面外套；蓝色折边针织帽",
+      "word": "scarf",
+      "imageKeys": [
+        "scarf",
+        "coat",
+        "hat"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-010",
+      "questionVersion": 2,
+      "visualCheck": "单只红色系带运动鞋；单只针织袜弯曲脚跟；单只绿色五指手套",
+      "word": "shoe",
+      "imageKeys": [
+        "shoe",
+        "sock",
+        "glove"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-011",
+      "questionVersion": 2,
+      "visualCheck": "蓝色折边针织帽；带双端流苏的长围巾；单只绿色五指手套",
+      "word": "hat",
+      "imageKeys": [
+        "hat",
+        "scarf",
+        "glove"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-012",
+      "questionVersion": 2,
+      "visualCheck": "单只绿色五指手套；单只针织袜弯曲脚跟；蓝色折边针织帽",
+      "word": "glove",
+      "imageKeys": [
+        "glove",
+        "sock",
+        "hat"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-013",
+      "questionVersion": 2,
+      "visualCheck": "连体上衣与裙摆；长款翻领扣面外套；短袖翻领前排扣衬衫",
+      "word": "dress",
+      "imageKeys": [
+        "dress",
+        "coat",
+        "shirt"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-014",
+      "questionVersion": 2,
+      "visualCheck": "红砖钟楼校舍及滑梯；蓝色医疗十字医院入口；遮阳篷果蔬店面",
+      "word": "school",
+      "imageKeys": [
+        "school",
+        "hospital",
+        "shop"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-015",
+      "questionVersion": 2,
+      "visualCheck": "蓝色医疗十字医院入口；红砖钟楼校舍及滑梯；遮阳篷果蔬店面",
+      "word": "hospital",
+      "imageKeys": [
+        "hospital",
+        "school",
+        "shop"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-016",
+      "questionVersion": 2,
+      "visualCheck": "遮阳篷果蔬店面；红砖钟楼校舍及滑梯；蓝色医疗十字医院入口",
+      "word": "shop",
+      "imageKeys": [
+        "shop",
+        "school",
+        "hospital"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-017",
+      "questionVersion": 2,
+      "visualCheck": "黄色长车厢公共汽车；轨道上的客运列车；红色短车身小汽车",
+      "word": "bus",
+      "imageKeys": [
+        "bus",
+        "train",
+        "car"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-018",
+      "questionVersion": 2,
+      "visualCheck": "两轮踏板链条自行车；黄色长车厢公共汽车；红色短车身小汽车",
+      "word": "bike",
+      "imageKeys": [
+        "bike",
+        "bus",
+        "car"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-019",
+      "questionVersion": 2,
+      "visualCheck": "轨道上的客运列车；黄色长车厢公共汽车；红色短车身小汽车",
+      "word": "train",
+      "imageKeys": [
+        "train",
+        "bus",
+        "car"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aWordImage-b1-020",
+      "questionVersion": 2,
+      "visualCheck": "红色短车身小汽车；黄色长车厢公共汽车；轨道上的客运列车",
+      "word": "car",
+      "imageKeys": [
+        "car",
+        "bus",
+        "train"
+      ],
+      "decision": "candidate-practice",
+      "audioDecode": "pass"
+    }
+  ]
+}

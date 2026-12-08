@@ -1,5 +1,13 @@
 {
+  "apple": {
+    "width": 576,
+    "height": 576
+  },
   "ball": {
+    "width": 576,
+    "height": 576
+  },
+  "banana": {
     "width": 576,
     "height": 576
   },
@@ -27,6 +35,10 @@
     "width": 576,
     "height": 576
   },
+  "cat": {
+    "width": 412,
+    "height": 412
+  },
   "chair": {
     "width": 412,
     "height": 412
@@ -39,11 +51,19 @@
     "width": 576,
     "height": 576
   },
+  "dog": {
+    "width": 576,
+    "height": 576
+  },
   "door": {
     "width": 576,
     "height": 576
   },
   "dress": {
+    "width": 576,
+    "height": 576
+  },
+  "fish": {
     "width": 576,
     "height": 576
   },
