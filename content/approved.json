@@ -1,1 +1,812 @@
-[]
+[
+  {
+    "id": "aImageWord-b1-001",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 2,
+    "level": 0,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "book",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 book（书）。",
+    "mode": "choice",
+    "image": {
+      "key": "book",
+      "alt": "题目配图"
+    },
+    "options": [
+      "book",
+      "pencil",
+      "pen"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "book",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-002",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 2,
+    "level": 0,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "pencil",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 pencil（铅笔）。",
+    "mode": "choice",
+    "image": {
+      "key": "pencil",
+      "alt": "题目配图"
+    },
+    "options": [
+      "pencil",
+      "pen",
+      "book"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pencil",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-003",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 2,
+    "level": 1,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "pen",
+    "prompt": "看图选择单词",
+    "explanation": "pen 指书写用的笔。图中是圆珠笔。",
+    "mode": "choice",
+    "image": {
+      "key": "pen",
+      "alt": "题目配图"
+    },
+    "options": [
+      "pen",
+      "pencil",
+      "book"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pen",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-004",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 2,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "skill": "basketball",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 basketball（篮球）。",
+    "mode": "choice",
+    "image": {
+      "key": "basketball",
+      "alt": "题目配图"
+    },
+    "options": [
+      "basketball",
+      "football",
+      "kite"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "basketball",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-005",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 5,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "skill": "kite",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 kite（风筝）。",
+    "mode": "choice",
+    "image": {
+      "key": "kite",
+      "alt": "题目配图"
+    },
+    "options": [
+      "kite",
+      "umbrella",
+      "basketball"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "kite",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-006",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 6,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "skill": "coat",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 coat（外套）。",
+    "mode": "choice",
+    "image": {
+      "key": "coat",
+      "alt": "题目配图"
+    },
+    "options": [
+      "coat",
+      "shirt",
+      "dress"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "coat",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-007",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 6,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "skill": "shirt",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 shirt（衬衫）。",
+    "mode": "choice",
+    "image": {
+      "key": "shirt",
+      "alt": "题目配图"
+    },
+    "options": [
+      "shirt",
+      "coat",
+      "dress"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "shirt",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-008",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 6,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "skill": "sock",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 sock（袜子）。",
+    "mode": "choice",
+    "image": {
+      "key": "sock",
+      "alt": "题目配图"
+    },
+    "options": [
+      "sock",
+      "shoe",
+      "glove"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "sock",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-009",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 6,
+    "level": 1,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "scarf",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 scarf（围巾）。",
+    "mode": "choice",
+    "image": {
+      "key": "scarf",
+      "alt": "题目配图"
+    },
+    "options": [
+      "scarf",
+      "coat",
+      "hat"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "scarf",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-010",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 6,
+    "level": 0,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "shoe",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 shoe（鞋）。",
+    "mode": "choice",
+    "image": {
+      "key": "shoe",
+      "alt": "题目配图"
+    },
+    "options": [
+      "shoe",
+      "sock",
+      "glove"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "shoe",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-011",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 6,
+    "level": 1,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "hat",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 hat（帽子）。",
+    "mode": "choice",
+    "image": {
+      "key": "hat",
+      "alt": "题目配图"
+    },
+    "options": [
+      "hat",
+      "scarf",
+      "glove"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "hat",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-012",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 6,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "skill": "glove",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 glove（手套）。",
+    "mode": "choice",
+    "image": {
+      "key": "glove",
+      "alt": "题目配图"
+    },
+    "options": [
+      "glove",
+      "sock",
+      "hat"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "glove",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-013",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 6,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "skill": "dress",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 dress（连衣裙）。",
+    "mode": "choice",
+    "image": {
+      "key": "dress",
+      "alt": "题目配图"
+    },
+    "options": [
+      "dress",
+      "coat",
+      "shirt"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "dress",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-014",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 3,
+    "level": 1,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "school",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 school（学校）。",
+    "mode": "choice",
+    "image": {
+      "key": "school",
+      "alt": "题目配图"
+    },
+    "options": [
+      "school",
+      "hospital",
+      "shop"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "school",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-015",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 3,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "skill": "hospital",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 hospital（医院）。",
+    "mode": "choice",
+    "image": {
+      "key": "hospital",
+      "alt": "题目配图"
+    },
+    "options": [
+      "hospital",
+      "school",
+      "shop"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "hospital",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-016",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 3,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "skill": "shop",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 shop（商店）。",
+    "mode": "choice",
+    "image": {
+      "key": "shop",
+      "alt": "题目配图"
+    },
+    "options": [
+      "shop",
+      "school",
+      "hospital"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "shop",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-017",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 3,
+    "level": 1,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "bus",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 bus（公共汽车）。",
+    "mode": "choice",
+    "image": {
+      "key": "bus",
+      "alt": "题目配图"
+    },
+    "options": [
+      "bus",
+      "train",
+      "car"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "bus",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-018",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 3,
+    "level": 0,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "bike",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 bike（自行车）。",
+    "mode": "choice",
+    "image": {
+      "key": "bike",
+      "alt": "题目配图"
+    },
+    "options": [
+      "bike",
+      "bus",
+      "car"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "bike",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-019",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 3,
+    "level": 0,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "train",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 train（火车）。",
+    "mode": "choice",
+    "image": {
+      "key": "train",
+      "alt": "题目配图"
+    },
+    "options": [
+      "train",
+      "bus",
+      "car"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "train",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-020",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 3,
+    "level": 0,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "car",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 car（汽车）。",
+    "mode": "choice",
+    "image": {
+      "key": "car",
+      "alt": "题目配图"
+    },
+    "options": [
+      "car",
+      "bus",
+      "train"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "car",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-021",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 5,
+    "level": 0,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "umbrella",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 umbrella（雨伞）。",
+    "mode": "choice",
+    "image": {
+      "key": "umbrella",
+      "alt": "题目配图"
+    },
+    "options": [
+      "umbrella",
+      "kite",
+      "hat"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "umbrella",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-022",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 5,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "skill": "snowman",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 snowman（雪人）。",
+    "mode": "choice",
+    "image": {
+      "key": "snowman",
+      "alt": "题目配图"
+    },
+    "options": [
+      "snowman",
+      "snow",
+      "umbrella"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "snowman",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-023",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 6,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "skill": "snow",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 snow（雪）。",
+    "mode": "choice",
+    "image": {
+      "key": "snow",
+      "alt": "题目配图"
+    },
+    "options": [
+      "snow",
+      "snowman",
+      "cloud"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "snow",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-024",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 5,
+    "level": 0,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "sun",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 sun（太阳）。",
+    "mode": "choice",
+    "image": {
+      "key": "sun",
+      "alt": "题目配图"
+    },
+    "options": [
+      "sun",
+      "cloud",
+      "snow"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "sun",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-025",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 5,
+    "level": 1,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "cloud",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 cloud（云）。",
+    "mode": "choice",
+    "image": {
+      "key": "cloud",
+      "alt": "题目配图"
+    },
+    "options": [
+      "cloud",
+      "sun",
+      "snow"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "cloud",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-026",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 4,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "skill": "police officer",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 police officer（警察）。",
+    "mode": "choice",
+    "image": {
+      "key": "police-officer",
+      "alt": "题目配图"
+    },
+    "options": [
+      "police officer",
+      "doctor",
+      "nurse"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "police-officer",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-027",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 1,
+    "level": 1,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "door",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 door（门）。",
+    "mode": "choice",
+    "image": {
+      "key": "door",
+      "alt": "题目配图"
+    },
+    "options": [
+      "door",
+      "window",
+      "chair"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "door",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-028",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 1,
+    "level": 0,
+    "range": "sample",
+    "approval": "approved",
+    "skill": "bed",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 bed（床）。",
+    "mode": "choice",
+    "image": {
+      "key": "bed",
+      "alt": "题目配图"
+    },
+    "options": [
+      "bed",
+      "chair",
+      "door"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "bed",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-029",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 1,
+    "level": 1,
+    "range": "foundation",
+    "approval": "approved",
+    "skill": "chair",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 chair（椅子）。",
+    "mode": "choice",
+    "image": {
+      "key": "chair",
+      "alt": "题目配图"
+    },
+    "options": [
+      "chair",
+      "bed",
+      "door"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "chair",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  },
+  {
+    "id": "aImageWord-b1-030",
+    "kind": "aImageWord",
+    "version": 2,
+    "unit": 6,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "skill": "leaf",
+    "prompt": "看图选择单词",
+    "explanation": "图中是 leaf（叶子）。",
+    "mode": "choice",
+    "image": {
+      "key": "leaf",
+      "alt": "题目配图"
+    },
+    "options": [
+      "leaf",
+      "tree",
+      "fish"
+    ],
+    "correct": 0,
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "leaf",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-t05.json"
+  }
+]

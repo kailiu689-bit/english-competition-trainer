@@ -9,7 +9,7 @@ for (const file of files) hash.update(await readFile(dir+'/'+file));
 await writeFile(dir+'/sw.js', `
 const CACHE = 'english-competition-' + ${JSON.stringify(hash.digest('hex').slice(0,16))};
 const FILES = ${JSON.stringify(['./', ...files])};
-self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES))));
+self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', event => event.waitUntil(
   caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE && k.startsWith('english-competition-')).map(k => caches.delete(k))))
     .then(() => self.clients.claim())));

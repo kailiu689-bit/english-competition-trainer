@@ -1,0 +1,517 @@
+{
+  "reviewedAt": "2026-12-08",
+  "scope": "T05 看图选词 30 道候选专项练习",
+  "review": "另行逐题核对图片、答案、干扰项和知识范围。发音按原合成稿与文件映射核对，另验证解码。未完成全库独立验收和 iPad 实机验收。",
+  "items": [
+    {
+      "id": "aImageWord-b1-001",
+      "questionVersion": 2,
+      "image": "book",
+      "visualCheck": "摊开的装订书有书脊和成叠书页",
+      "answer": "book",
+      "distractors": [
+        "pencil",
+        "pen"
+      ],
+      "scope": "foundation",
+      "unit": 2,
+      "pronunciationText": "book.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "3a8f7c4ae1b09435c427e37461a78ba4074288a3bf68348aa70d683e74a60091"
+    },
+    {
+      "id": "aImageWord-b1-002",
+      "questionVersion": 2,
+      "image": "pencil",
+      "visualCheck": "黄色木杆、削尖的石墨笔尖、尾部橡皮",
+      "answer": "pencil",
+      "distractors": [
+        "pen",
+        "book"
+      ],
+      "scope": "foundation",
+      "unit": 2,
+      "pronunciationText": "pencil.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "442f7c34d5dfb99d2e7458af1126bb2602070206b3ec01213c3d075391d2fa78"
+    },
+    {
+      "id": "aImageWord-b1-003",
+      "questionVersion": 2,
+      "image": "pen",
+      "visualCheck": "蓝色笔身、金属笔夹和圆珠笔尖",
+      "answer": "pen",
+      "distractors": [
+        "pencil",
+        "book"
+      ],
+      "scope": "foundation",
+      "unit": 2,
+      "pronunciationText": "pen.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "383fa980057870f1ab365edaa70ea6a867e543b3e295c5528f98a056ac1f38ab"
+    },
+    {
+      "id": "aImageWord-b1-004",
+      "questionVersion": 2,
+      "image": "basketball",
+      "visualCheck": "橙色球身、黑色沟槽和颗粒表面",
+      "answer": "basketball",
+      "distractors": [
+        "football",
+        "kite"
+      ],
+      "scope": "curriculum",
+      "unit": 2,
+      "pronunciationText": "basketball.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "185cc698934d2cbc268604df7c0aba3f7cbf9ed014c62ce3b30e38d960a04969"
+    },
+    {
+      "id": "aImageWord-b1-005",
+      "questionVersion": 2,
+      "image": "kite",
+      "visualCheck": "菱形风筝面、有牵线和彩带尾巴",
+      "answer": "kite",
+      "distractors": [
+        "umbrella",
+        "basketball"
+      ],
+      "scope": "curriculum",
+      "unit": 5,
+      "pronunciationText": "kite.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "e203636fec117d0dabaee61937e2d70a6190244ee691121022601ed0cce3711d"
+    },
+    {
+      "id": "aImageWord-b1-006",
+      "questionVersion": 2,
+      "image": "coat",
+      "visualCheck": "深蓝长款冬外套、大翻领、扣子和侧袋",
+      "answer": "coat",
+      "distractors": [
+        "shirt",
+        "dress"
+      ],
+      "scope": "curriculum",
+      "unit": 6,
+      "pronunciationText": "coat.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "8230a4544af0de1149ed7866ce5755b265645745eeb58641c2998dc8dfdc40ba"
+    },
+    {
+      "id": "aImageWord-b1-007",
+      "questionVersion": 2,
+      "image": "shirt",
+      "visualCheck": "浅蓝短袖翻领上衣、有前排扣和胸袋",
+      "answer": "shirt",
+      "distractors": [
+        "coat",
+        "dress"
+      ],
+      "scope": "curriculum",
+      "unit": 6,
+      "pronunciationText": "shirt.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "e3d531077e0a1fb7526b259b6ae4c5396bb008242681a659c6de94f419443925"
+    },
+    {
+      "id": "aImageWord-b1-008",
+      "questionVersion": 2,
+      "image": "sock",
+      "visualCheck": "一只条纹针织袜，脚跟与袜口清楚",
+      "answer": "sock",
+      "distractors": [
+        "shoe",
+        "glove"
+      ],
+      "scope": "curriculum",
+      "unit": 6,
+      "pronunciationText": "sock.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "252e8eda65bbe33b6a070a202b8afd9a79eb1df714fc20517b8db660091b7696"
+    },
+    {
+      "id": "aImageWord-b1-009",
+      "questionVersion": 2,
+      "image": "scarf",
+      "visualCheck": "长条针织围巾，两端各有流苏",
+      "answer": "scarf",
+      "distractors": [
+        "coat",
+        "hat"
+      ],
+      "scope": "foundation",
+      "unit": 6,
+      "pronunciationText": "scarf.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "5e054d4cf6e9e6668dbb4a90c7d9d9718e4f961d0b319daadf86c362d1c055b2"
+    },
+    {
+      "id": "aImageWord-b1-010",
+      "questionVersion": 2,
+      "image": "shoe",
+      "visualCheck": "一只红色系带鞋，有鞋带、橡胶鞋底和鞋头",
+      "answer": "shoe",
+      "distractors": [
+        "sock",
+        "glove"
+      ],
+      "scope": "foundation",
+      "unit": 6,
+      "pronunciationText": "shoe.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "083efecee860bcb306b7ddebdb2bf82f8e64aee7fd34a0b516d5b34a31999ef7"
+    },
+    {
+      "id": "aImageWord-b1-011",
+      "questionVersion": 2,
+      "image": "hat",
+      "visualCheck": "蓝色针织帽，有反折帽檐及球形帽顶",
+      "answer": "hat",
+      "distractors": [
+        "scarf",
+        "glove"
+      ],
+      "scope": "foundation",
+      "unit": 6,
+      "pronunciationText": "hat.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "4a433f88d7bf5f49c605b0179ae05a19e8ab6f9553d62e1c643815899caa1c39"
+    },
+    {
+      "id": "aImageWord-b1-012",
+      "questionVersion": 2,
+      "image": "glove",
+      "visualCheck": "一只绿色针织手套，五指各自独立",
+      "answer": "glove",
+      "distractors": [
+        "sock",
+        "hat"
+      ],
+      "scope": "curriculum",
+      "unit": 6,
+      "pronunciationText": "glove.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "1eef316fb87dd8d8f15b49e39a4b9d43a5901382aeee8680707551d341b90cfc"
+    },
+    {
+      "id": "aImageWord-b1-013",
+      "questionVersion": 2,
+      "image": "dress",
+      "visualCheck": "一件珊瑚色连衣裙，上半身和裙摆连在一起",
+      "answer": "dress",
+      "distractors": [
+        "coat",
+        "shirt"
+      ],
+      "scope": "curriculum",
+      "unit": 6,
+      "pronunciationText": "dress.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "8a0a09f7937503d51ed6593ff9ab0f28f362a74b9c7b648dcabbb35d833014d8"
+    },
+    {
+      "id": "aImageWord-b1-014",
+      "questionVersion": 2,
+      "image": "school",
+      "visualCheck": "砖红校舍、中央钟表和入口旁的游乐滑梯",
+      "answer": "school",
+      "distractors": [
+        "hospital",
+        "shop"
+      ],
+      "scope": "foundation",
+      "unit": 3,
+      "pronunciationText": "school.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "2f5f0f0890b5294c0420d4faedc79dff5c5682c7629252964b02e17c0b73f0a8"
+    },
+    {
+      "id": "aImageWord-b1-015",
+      "questionVersion": 2,
+      "image": "hospital",
+      "visualCheck": "蓝色医疗十字、玻璃入口及宽敞的医院建筑",
+      "answer": "hospital",
+      "distractors": [
+        "school",
+        "shop"
+      ],
+      "scope": "curriculum",
+      "unit": 3,
+      "pronunciationText": "hospital.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "430a2296b623178385eecb5acae5da930e374d54bdb0d34319d2a7a8d878ac22"
+    },
+    {
+      "id": "aImageWord-b1-016",
+      "questionVersion": 2,
+      "image": "shop",
+      "visualCheck": "遮阳篷下有成排瓜果和供顾客进出的门",
+      "answer": "shop",
+      "distractors": [
+        "school",
+        "hospital"
+      ],
+      "scope": "curriculum",
+      "unit": 3,
+      "pronunciationText": "shop.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "061d4ba238b43e9cdb52d331a2f63872eb799a935de6dc17b68b6d7dcf939ce6"
+    },
+    {
+      "id": "aImageWord-b1-017",
+      "questionVersion": 2,
+      "image": "bus",
+      "visualCheck": "黄色长车厢、乘客窗及车身前部的折叠车门",
+      "answer": "bus",
+      "distractors": [
+        "train",
+        "car"
+      ],
+      "scope": "foundation",
+      "unit": 3,
+      "pronunciationText": "bus.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "f48f75e008e051fd5dd1228b036951cf135026ef8d68b97efec36a3e6b152c1d"
+    },
+    {
+      "id": "aImageWord-b1-018",
+      "questionVersion": 2,
+      "image": "bike",
+      "visualCheck": "两轮、脚踏、链条和自行车把",
+      "answer": "bike",
+      "distractors": [
+        "bus",
+        "car"
+      ],
+      "scope": "foundation",
+      "unit": 3,
+      "pronunciationText": "bike.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "aa4fb19e683ec90d2c1ec8542b085d34af576f75eb6a339e706796c90c0d8661"
+    },
+    {
+      "id": "aImageWord-b1-019",
+      "questionVersion": 2,
+      "image": "train",
+      "visualCheck": "多节列车行驶在轨道上",
+      "answer": "train",
+      "distractors": [
+        "bus",
+        "car"
+      ],
+      "scope": "foundation",
+      "unit": 3,
+      "pronunciationText": "train.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "2e97e255e030029807f5f45f117c1cb940810d1dd8ac916b0eb692c4e721410f"
+    },
+    {
+      "id": "aImageWord-b1-020",
+      "questionVersion": 2,
+      "image": "car",
+      "visualCheck": "红色小型四轮汽车，车身短且没有巴士的长车厢",
+      "answer": "car",
+      "distractors": [
+        "bus",
+        "train"
+      ],
+      "scope": "foundation",
+      "unit": 3,
+      "pronunciationText": "car.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "c2a075a6ef48a85aea45d5dc24e241842ee92203820ba76d9acc0030d519eb87"
+    },
+    {
+      "id": "aImageWord-b1-021",
+      "questionVersion": 2,
+      "image": "umbrella",
+      "visualCheck": "撑开的伞面、伞骨和弯柄",
+      "answer": "umbrella",
+      "distractors": [
+        "kite",
+        "hat"
+      ],
+      "scope": "foundation",
+      "unit": 5,
+      "pronunciationText": "umbrella.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "5872f9e4f7465f1dbbf6076b420aa278d898509ca625aead0ff1b0d39c5f6990"
+    },
+    {
+      "id": "aImageWord-b1-022",
+      "questionVersion": 2,
+      "image": "snowman",
+      "visualCheck": "用雪球堆成的人形，有胡萝卜鼻子和树枝手臂",
+      "answer": "snowman",
+      "distractors": [
+        "snow",
+        "umbrella"
+      ],
+      "scope": "curriculum",
+      "unit": 5,
+      "pronunciationText": "snowman.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "ba339f85fe3e7d32e548ad91b714899673285c8839947e38d7226ce169853879"
+    },
+    {
+      "id": "aImageWord-b1-023",
+      "questionVersion": 2,
+      "image": "snow",
+      "visualCheck": "空中飘着雪花、地上有积雪，画面里没有雪人",
+      "answer": "snow",
+      "distractors": [
+        "snowman",
+        "cloud"
+      ],
+      "scope": "curriculum",
+      "unit": 6,
+      "pronunciationText": "snow.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "4310b5b5badacc129506778edb366410baf2ee53db2e0efa35f0c84fc1ba66c1"
+    },
+    {
+      "id": "aImageWord-b1-024",
+      "questionVersion": 2,
+      "image": "sun",
+      "visualCheck": "蓝天中有一轮金色太阳并向外发光",
+      "answer": "sun",
+      "distractors": [
+        "cloud",
+        "snow"
+      ],
+      "scope": "foundation",
+      "unit": 5,
+      "pronunciationText": "sun.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "038943e156e79adfab1e73b3d0b8d10be3bd46aa08d3974d276535da3436a4ec"
+    },
+    {
+      "id": "aImageWord-b1-025",
+      "questionVersion": 2,
+      "image": "cloud",
+      "visualCheck": "蓝天里有一团白色积云，没有太阳或降雪",
+      "answer": "cloud",
+      "distractors": [
+        "sun",
+        "snow"
+      ],
+      "scope": "foundation",
+      "unit": 5,
+      "pronunciationText": "cloud.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "e98d5ce77a674899a14c793d4fb4586ace116a8a743ddb45cd28d5bddf9c993f"
+    },
+    {
+      "id": "aImageWord-b1-026",
+      "questionVersion": 2,
+      "image": "police-officer",
+      "visualCheck": "成人穿深蓝制服，戴警帽并佩盾形警徽",
+      "answer": "police officer",
+      "distractors": [
+        "doctor",
+        "nurse"
+      ],
+      "scope": "curriculum",
+      "unit": 4,
+      "pronunciationText": "police officer.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "16047fceb862b134adf5668b9336a48e3198567818be1bb29faf4a6c0dd29194"
+    },
+    {
+      "id": "aImageWord-b1-027",
+      "questionVersion": 2,
+      "image": "door",
+      "visualCheck": "墙中的木门有门框、门板和把手",
+      "answer": "door",
+      "distractors": [
+        "window",
+        "chair"
+      ],
+      "scope": "foundation",
+      "unit": 1,
+      "pronunciationText": "door.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "679ee214c582c80d06d51ae908d6233208146c8341b55aeaae7c2718b851e5f6"
+    },
+    {
+      "id": "aImageWord-b1-028",
+      "questionVersion": 2,
+      "image": "bed",
+      "visualCheck": "木床上有床垫、枕头和被子",
+      "answer": "bed",
+      "distractors": [
+        "chair",
+        "door"
+      ],
+      "scope": "sample",
+      "unit": 1,
+      "pronunciationText": "bed.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "abe250e5ddd9ef31487dedaacacbd8c947711ef38064baebc80660adfead143d"
+    },
+    {
+      "id": "aImageWord-b1-029",
+      "questionVersion": 2,
+      "image": "chair",
+      "visualCheck": "带靠背、座面和四条腿的木椅",
+      "answer": "chair",
+      "distractors": [
+        "bed",
+        "door"
+      ],
+      "scope": "foundation",
+      "unit": 1,
+      "pronunciationText": "chair.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "03755f66abf26edcc4a6c52416232c506718054e56a11d1cea67ee26fdb83711"
+    },
+    {
+      "id": "aImageWord-b1-030",
+      "questionVersion": 2,
+      "image": "leaf",
+      "visualCheck": "完整的一片枫叶，有叶柄和网状叶脉",
+      "answer": "leaf",
+      "distractors": [
+        "tree",
+        "fish"
+      ],
+      "scope": "curriculum",
+      "unit": 6,
+      "pronunciationText": "leaf.",
+      "audioDecode": "pass",
+      "decision": "candidate-practice",
+      "audioSha256": "df5a3a9ac15c8bdb1ef425dd2625103543c48c7788767ca04afd4f8893cff5cd"
+    }
+  ]
+}

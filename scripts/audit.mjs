@@ -82,6 +82,15 @@ assert.equal(state.mistakes[q.id].due,'2026-12-09');
 updateMistake(state,q,true,now+86400000);
 updateMistake(state,q,true,now+3*86400000);
 assert.equal(state.mistakes[q.id].streak,3);
+for(const q of approved.filter(question=>question.approval==='approved')){
+  for(const media of questionMedia(q)){
+    assert(illustration(media.key),'Missing illustration metadata for '+q.id);
+    await access('public/media/'+imageFile(media.key));
+  }
+  if(q.audio)await access('public/media/'+q.audio+'.mp3');
+  if(q.pronunciation)await access('public/media/word-'+q.pronunciation+'.mp3');
+  await access(q.reviewRef);
+}
 assert.throws(()=>validateApproved([bank[0]]));
 const allowed={...bank[0],reviewRef:'verification-only',approval:'approved'};
 assert.throws(()=>validateApproved([allowed,allowed]));

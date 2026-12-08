@@ -231,3 +231,15 @@ for(const track of ['A','B'] as const){
     await expect(page.getByText('答对 13 / '+active.questions.length,{exact:false})).toBeVisible();
   });
 }
+
+test('practice disables an empty filter and enables it again when questions match',async({page})=>{
+  await signIn(page);
+  await page.locator('.track-a').getByRole('button',{name:'专项训练'}).click();
+  await page.getByLabel('题型').selectOption('aImageWord');
+  await page.getByLabel('教材单元').selectOption('4');
+  await expect(page.locator('#available')).toContainText('当前筛选没有已审核题');
+  await expect(page.getByRole('button',{name:'开始训练'})).toBeDisabled();
+  await page.getByLabel('教材单元').selectOption('0');
+  await expect(page.locator('#available')).toHaveText('可用 8 题');
+  await expect(page.getByRole('button',{name:'开始训练'})).toBeEnabled();
+});

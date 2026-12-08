@@ -5,7 +5,7 @@ import { answered, chinaDay, hasInput, isCorrect, isEligible, labels, makePaper,
 import type { Answer, Mode, Option, Question, Result, Session, State, Track } from './model';
 import { exportBackup, load, newPin, reserveTab, save, unlock } from './storage';
 import { decodeBackup, mergeBackup } from './backup';
-import { format, kinds, levelQuota, scoringVersion } from './specification';
+import { format, kinds, levelQuota, paperQuota, scoringVersion } from './specification';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
 const base = new URL(import.meta.env.BASE_URL,location.href).href;
@@ -111,8 +111,16 @@ function header() {
        button('mistakes','错题本',route==='mistakes'?'tab active':'tab')+button('reports','成绩',route==='reports'?'tab active':'tab')+
        button('settings','设置',route==='settings'?'tab active':'tab')+'</nav>':'')+'</header>';
 }
+function practicePool(track:Track) {
+  return eligibleBank.filter(q=>trackOf(q)===track);
+}
+function canOpenExam(track:Track) {
+  const pool=practicePool(track);
+  const round=state.history.filter(r=>r.track===track&&r.mode==='exam'&&eligibleHistory(r)).length;
+  return paperQuota(track,round).every(([kind,count])=>pool.filter(q=>q.kind===kind).length>=count);
+}
 function home() {
-  const counts = {A:eligibleBank.filter(q=>trackOf(q)==='A').length,B:eligibleBank.filter(q=>trackOf(q)==='B').length};
+  const counts = {A:practicePool('A').length,B:practicePool('B').length};
   const due=Object.values(state.mistakes).filter(m=>m.streak<3&&m.due<=chinaDay(Date.now())&&isEligible(m.question,fixtureMode)).length;
   return '<section class="hero"><p class="eyebrow">ENGLISH PRACTICE</p><h1>今天练哪一项？</h1><p>先答准，再提速。</p><span class="offline">'+
     (offline?'● 离线可用':'○ 正在准备离线资源')+'</span></section>'+
@@ -123,9 +131,11 @@ function home() {
       (i?20:35)+' 题</strong><span>·</span><strong>10 分钟</strong><span>·</span><span>'+counts[track]+
       (fixtureMode?' 道验证样题':' 道已审核题')+'</span></div>'+
       (bestScore(track)?'<p>最佳 '+scoreDisplay(bestScore(track)!)+'% · '+time(bestScore(track)!.elapsed)+'</p>':'')+
-      '<div class="actions">'+button('prep:'+track,'模拟竞赛','primary',state.active?'disabled':'')+
-      button('practice:'+track,'专项训练','secondary',state.active?'disabled':'')+'</div></section>').join('')+'</div>'+
-    '<section class="panel daily"><h2>今日练习建议</h2><p>建议 '+(state.dailyMinutes??15)+' 分钟 · '+(due?'先复练 '+due+' 道到期题。':'有空可以选一个赛项练习。')+
+      '<div class="actions">'+button('prep:'+track,'模拟竞赛','primary',state.active||!canOpenExam(track)?'disabled':'')+
+      button('practice:'+track,'专项训练','secondary',state.active||!counts[track]?'disabled':'')+'</div>'+
+      (!counts[track]?'<p class="note">本赛项暂无已审核题，审核通过后开放。</p>':
+        !canOpenExam(track)?'<p class="note">专项训练已开放，模拟题库尚未配齐。</p>':'')+'</section>').join('')+'</div>'+
+    '<section class="panel daily"><h2>今日练习建议</h2><p>建议 '+(state.dailyMinutes??15)+' 分钟 · '+(due?'先复练 '+due+' 道到期题。':counts.A||counts.B?'可以从已开放的专项开始。':'题库开放后即可开始练习。')+
     '</p>'+button('mistakes','查看错题','secondary')+'</section>'+
     '<p class="note">'+(fixtureMode?'验收样题仅供验证功能。':'模拟与专项只使用已审核题。')+'成绩只保存在这台设备上。</p>';
 }
@@ -148,14 +158,19 @@ function preparePage() {
     button('start','开始计时','primary',prep.ready?'':'disabled')+'</div></section>';
 }
 function practice() {
-  const types = kinds.filter(k=>k[0]===selectedTrack.toLowerCase());
+  const pool=practicePool(selectedTrack);
+  const types=kinds.filter(k=>k[0]===selectedTrack.toLowerCase());
+  const openTypes=new Set(pool.map(q=>q.kind));
   return '<section class="panel small"><p class="eyebrow">专项训练</p><h1>'+titles[selectedTrack]+'</h1>'+
+    (!pool.length?'<p role="status">本赛项暂无已审核题，审核通过后开放。</p>'+
+      button('home','返回','secondary')+'</section>':
     '<form data-form="practice" class="filters"><label>教材单元<select name="unit">'+units.map((u,i)=>'<option value="'+i+'">'+u+'</option>').join('')+
-    '</select></label><label>题型<select name="kind"><option value="">全部题型</option>'+types.map(k=>'<option value="'+k+'">'+labels[k]+'</option>').join('')+
+    '</select></label><label>题型<select name="kind"><option value="">全部题型</option>'+types.map(k=>'<option value="'+k+'" '+(openTypes.has(k)?'':'disabled')+'>'+
+      labels[k]+(openTypes.has(k)?'':'（暂未开放）')+'</option>').join('')+
     '</select></label><label>难度<select name="level"><option value="">不限</option><option value="0">基础</option><option value="1">竞赛标准</option><option value="2">强化</option></select></label>'+
     '<label>题数<select name="count"><option>5</option><option>10</option><option>20</option><option value="all">全部</option></select></label>'+
-    '<label class="inline"><input type="checkbox" name="weak">优先练薄弱知识点</label><p id="available">可用 '+eligibleBank.filter(q=>trackOf(q)===selectedTrack).length+' 题</p><div class="actions">'+button('home','返回','secondary')+
-    '<button type="submit" class="primary">开始训练</button></div></form></section>';
+    '<label class="inline"><input type="checkbox" name="weak">优先练薄弱知识点</label><p id="available" role="status">可用 '+pool.length+' 题</p><div class="actions">'+button('home','返回','secondary')+
+    '<button type="submit" class="primary" aria-describedby="available">开始训练</button></div></form></section>');
 }
 function mistakePage() {
   const today=chinaDay(Date.now());
@@ -784,7 +799,7 @@ app.addEventListener('submit',async e=>{
         Object.values(state.mistakes).filter(m=>m.track===selectedTrack&&m.streak<3).forEach(m=>priority[m.question.kind]=(priority[m.question.kind]??0)+m.misses);
         matches.sort((a,b)=>(priority[b.kind]??0)-(priority[a.kind]??0));
       }
-      if(!matches.length){note('这个组合没有测试题，请调整筛选。');return;}
+      if(!matches.length){updatePracticeAvailability(form);return;}
       const count=data.get('count')==='all'?matches.length:Number(data.get('count'));
       if(matches.length<count&&!confirm('仅有 '+matches.length+' 道可用题，用这些题开始？'))return;
       await start(selectedTrack,'practice',matches.slice(0,count).map(present));
@@ -808,7 +823,11 @@ app.addEventListener('submit',async e=>{
       await save(merge.state);state=merge.state;setRoute('settings');note('备份恢复成功。'+summary);
     }
   }catch(err){note(form.dataset.form==='restore'?'无法恢复这个备份，现有记录未修改。':'操作未完成，请重试。');console.error(err);}
-  finally{restoring=false;if(submit)submit.disabled=false;}
+  finally{
+    restoring=false;
+    if(form.dataset.form==='practice'&&form.isConnected)updatePracticeAvailability(form);
+    else if(submit)submit.disabled=false;
+  }
 });
 async function init() {
 try {
@@ -837,13 +856,19 @@ try {
 }
 function practiceMatches(data:FormData) {
   const unit=Number(data.get('unit')),kind=data.get('kind'),level=data.get('level');
-  return eligibleBank.filter(q=>trackOf(q)===selectedTrack&&(!unit||q.unit===unit)&&
+  return practicePool(selectedTrack).filter(q=>(!unit||q.unit===unit)&&
     (!kind||q.kind===kind)&&(level===''||q.level===Number(level)));
+}
+function updatePracticeAvailability(form:HTMLFormElement) {
+  const count=practiceMatches(new FormData(form)).length;
+  const label=form.querySelector('#available');
+  const submit=form.querySelector<HTMLButtonElement>('button[type=submit]');
+  if(submit)submit.disabled=count===0;
+  if(label)label.textContent=count?'可用 '+count+' 题':'当前筛选没有已审核题。可切换到全部单元或不限难度。';
 }
 app.addEventListener('change',e=>{
   const form=(e.target as HTMLElement).closest<HTMLFormElement>('form[data-form=practice]');
-  const available=document.querySelector('#available');
-  if(form&&available)available.textContent='可用 '+practiceMatches(new FormData(form)).length+' 题';
+  if(form)updatePracticeAvailability(form);
 });
 app.addEventListener('focusin',e=>{
   const input=e.target as HTMLInputElement;

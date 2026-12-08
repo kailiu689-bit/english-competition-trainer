@@ -3,6 +3,14 @@
     "width": 576,
     "height": 576
   },
+  "basketball": {
+    "width": 576,
+    "height": 576
+  },
+  "bed": {
+    "width": 412,
+    "height": 412
+  },
   "bike": {
     "width": 576,
     "height": 576
@@ -19,11 +27,27 @@
     "width": 576,
     "height": 576
   },
+  "chair": {
+    "width": 412,
+    "height": 412
+  },
   "cloud": {
     "width": 576,
     "height": 576
   },
   "coat": {
+    "width": 576,
+    "height": 576
+  },
+  "door": {
+    "width": 576,
+    "height": 576
+  },
+  "dress": {
+    "width": 576,
+    "height": 576
+  },
+  "glove": {
     "width": 576,
     "height": 576
   },
@@ -39,13 +63,25 @@
     "width": 576,
     "height": 576
   },
+  "leaf": {
+    "width": 576,
+    "height": 576
+  },
   "library": {
     "width": 358,
     "height": 356
   },
+  "pen": {
+    "width": 412,
+    "height": 412
+  },
   "pencil": {
     "width": 576,
     "height": 576
+  },
+  "police-officer": {
+    "width": 358,
+    "height": 356
   },
   "scarf": {
     "width": 412,
