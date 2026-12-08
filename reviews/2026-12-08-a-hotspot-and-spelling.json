@@ -1,0 +1,1513 @@
+{
+  "reviewedAt": "2026-12-08",
+  "scope": {
+    "aHotspot": 40,
+    "aGap": 20,
+    "aInitial": 20,
+    "aPictureSpell": 20,
+    "aCorrect": 10,
+    "aOrder": 20
+  },
+  "items": [
+    {
+      "id": "aHotspot-b1-001",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "door",
+      "answer": "door",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-room",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-002",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "bed",
+      "answer": "bed",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-room",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-003",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "chair",
+      "answer": "chair",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-room",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-004",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "window",
+      "answer": "window",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-room",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-005",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "broom",
+      "answer": "broom",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-hall",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-006",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "child",
+      "answer": "child",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-hall",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-007",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "baby",
+      "answer": "baby",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-hall",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-008",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "dog",
+      "answer": "dog",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-hall",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-009",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "coat",
+      "answer": "coat",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-clothes",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-010",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "shirt",
+      "answer": "shirt",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-clothes",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-011",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "sock",
+      "answer": "sock",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-clothes",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-012",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "scarf",
+      "answer": "scarf",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-clothes",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-013",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "shoe",
+      "answer": "shoe",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-wardrobe",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-014",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "hat",
+      "answer": "hat",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-wardrobe",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-015",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "glove",
+      "answer": "glove",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-wardrobe",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-016",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "dress",
+      "answer": "dress",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-wardrobe",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-017",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "school",
+      "answer": "school",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-street",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-018",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "hospital",
+      "answer": "hospital",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-street",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-019",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "shop",
+      "answer": "shop",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-street",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-020",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "police officer",
+      "answer": "police officer",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-street",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-021",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "bus",
+      "answer": "bus",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-station",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-022",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "bike",
+      "answer": "bike",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-station",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-023",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "train",
+      "answer": "train",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-station",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-024",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "car",
+      "answer": "car",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-station",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-025",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "umbrella",
+      "answer": "umbrella",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-weather",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-026",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "snowman",
+      "answer": "snowman",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-weather",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-027",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "snow",
+      "answer": "snow",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-weather",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-028",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "sun",
+      "answer": "sun",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-weather",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-029",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "cloud",
+      "answer": "cloud",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-playground",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-030",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "kite",
+      "answer": "kite",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-playground",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-031",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "football",
+      "answer": "football",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-playground",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-032",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "basketball",
+      "answer": "basketball",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-playground",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-033",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "book",
+      "answer": "book",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-classroom",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-034",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "pencil",
+      "answer": "pencil",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-classroom",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-035",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "pen",
+      "answer": "pen",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-classroom",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-036",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "cake",
+      "answer": "cake",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-classroom",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-037",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "tree",
+      "answer": "tree",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-outside",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-038",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "leaf",
+      "answer": "leaf",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-outside",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-039",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "fish",
+      "answer": "fish",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-outside",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aHotspot-b1-040",
+      "kind": "aHotspot",
+      "questionVersion": 2,
+      "prompt": "cat",
+      "answer": "cat",
+      "rationale": "按 Imagine 情景图核对目标对象及四个落点",
+      "image": "a-scene-outside",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-001",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "打扫",
+      "answer": [
+        "e"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-002",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "房间",
+      "answer": [
+        "o"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-003",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "地板",
+      "answer": [
+        "o"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-004",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "疲倦的",
+      "answer": [
+        "r"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-005",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "强壮的",
+      "answer": [
+        "o"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-006",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "安静的",
+      "answer": [
+        "i"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-007",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "最好的",
+      "answer": [
+        "e"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-008",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "公园",
+      "answer": [
+        "a"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-009",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "照片",
+      "answer": [
+        "o"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-010",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "故事（单数）",
+      "answer": [
+        "o"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-011",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "医院",
+      "answer": [
+        "i"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-012",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "司机",
+      "answer": [
+        "i"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-013",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "清洁工",
+      "answer": [
+        "a"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-014",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "厨师",
+      "answer": [
+        "o"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-015",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "下雨的",
+      "answer": [
+        "i"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-016",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "多云的",
+      "answer": [
+        "o"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-017",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "天气",
+      "answer": [
+        "t"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-018",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "袜子（单数）",
+      "answer": [
+        "o"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-019",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "毛衣",
+      "answer": [
+        "a"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aGap-b1-020",
+      "kind": "aGap",
+      "questionVersion": 2,
+      "prompt": "秋天（教材用词）",
+      "answer": [
+        "u"
+      ],
+      "rationale": "中文词义和缺字位置共同限定答案",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-001",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "农民",
+      "answer": "farmer",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-002",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "护士",
+      "answer": "nurse",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-003",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "医生",
+      "answer": "doctor",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-004",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "用扫帚扫（地）",
+      "answer": "sweep",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-005",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "头发（统称）",
+      "answer": "hair",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-006",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "安静的",
+      "answer": "quiet",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-007",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "篮球",
+      "answer": "basketball",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-008",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "商店（教材用词）",
+      "answer": "shop",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-009",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "故事（单数）",
+      "answer": "story",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-010",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "图书馆",
+      "answer": "library",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-011",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "下午",
+      "answer": "afternoon",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-012",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "厨师",
+      "answer": "cook",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-013",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "司机",
+      "answer": "driver",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-014",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "消防员",
+      "answer": "firefighter",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-015",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "晴朗的",
+      "answer": "sunny",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-016",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "有风的（描述天气）",
+      "answer": "windy",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-017",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "雪人",
+      "answer": "snowman",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-018",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "保暖外套（如冬天穿的外套）",
+      "answer": "coat",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-019",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "毛衣",
+      "answer": "sweater",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aInitial-b1-020",
+      "kind": "aInitial",
+      "questionVersion": 2,
+      "prompt": "冬天",
+      "answer": "winter",
+      "rationale": "结合教材词义和指定首字母核对拼写",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-001",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "工作",
+      "answer": [
+        "j",
+        "o",
+        "b"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-002",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "打扫",
+      "answer": [
+        "c",
+        "l",
+        "e",
+        "a",
+        "n"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-003",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "家务活",
+      "answer": [
+        "c",
+        "h",
+        "o",
+        "r",
+        "e"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-004",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "游戏",
+      "answer": [
+        "g",
+        "a",
+        "m",
+        "e"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-005",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "强壮的",
+      "answer": [
+        "s",
+        "t",
+        "r",
+        "o",
+        "n",
+        "g"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-006",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "总是",
+      "answer": [
+        "a",
+        "l",
+        "w",
+        "a",
+        "y",
+        "s"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-007",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "足球",
+      "answer": [
+        "f",
+        "o",
+        "o",
+        "t",
+        "b",
+        "a",
+        "l",
+        "l"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-008",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "公园",
+      "answer": [
+        "p",
+        "a",
+        "r",
+        "k"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-009",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "照片",
+      "answer": [
+        "p",
+        "h",
+        "o",
+        "t",
+        "o"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-010",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "地点",
+      "answer": [
+        "p",
+        "l",
+        "a",
+        "c",
+        "e"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-011",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "医院",
+      "answer": [
+        "h",
+        "o",
+        "s",
+        "p",
+        "i",
+        "t",
+        "a",
+        "l"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-012",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "告诉",
+      "answer": [
+        "t",
+        "e",
+        "l",
+        "l"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-013",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "清洁工",
+      "answer": [
+        "c",
+        "l",
+        "e",
+        "a",
+        "n",
+        "e",
+        "r"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-014",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "每个人",
+      "answer": [
+        "e",
+        "v",
+        "e",
+        "r",
+        "y",
+        "o",
+        "n",
+        "e"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-015",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "风筝",
+      "answer": [
+        "k",
+        "i",
+        "t",
+        "e"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-016",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "下雪的",
+      "answer": [
+        "s",
+        "n",
+        "o",
+        "w",
+        "y"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-017",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "天气",
+      "answer": [
+        "w",
+        "e",
+        "a",
+        "t",
+        "h",
+        "e",
+        "r"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-018",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "衬衫",
+      "answer": [
+        "s",
+        "h",
+        "i",
+        "r",
+        "t"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-019",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "手套（单数）",
+      "answer": [
+        "g",
+        "l",
+        "o",
+        "v",
+        "e"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aOrder-b1-020",
+      "kind": "aOrder",
+      "questionVersion": 2,
+      "prompt": "秋天（教材用词）",
+      "answer": [
+        "a",
+        "u",
+        "t",
+        "u",
+        "m",
+        "n"
+      ],
+      "rationale": "核对目标词义及全部字母，包含重复字母",
+      "image": null,
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-001",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "Tom reads a b___ before bedtime.",
+      "answer": "book",
+      "rationale": "book 是书，可以在睡前阅读。",
+      "image": "book",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-002",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "Please draw with a p___.",
+      "answer": "pencil",
+      "rationale": "用于画画的物品是铅笔。",
+      "image": "pencil",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-003",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "The boy kicks the b___ in the game.",
+      "answer": "ball",
+      "rationale": "kicks the ball 表示踢球。",
+      "image": "ball",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-004",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "This orange b___ has black lines.（填这项运动用球的专用名称。）",
+      "answer": "basketball",
+      "rationale": "图中有篮球特有的黑线。",
+      "image": "basketball",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-005",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "The doctor works in a h___.",
+      "answer": "hospital",
+      "rationale": "从 doctor 和图片判断是医院。",
+      "image": "hospital",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-006",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "The children have lessons at their s___.",
+      "answer": "school",
+      "rationale": "孩子们在学校上课。",
+      "image": "school",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-007",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "There is a s___ here. I can buy fruit there.",
+      "answer": "shop",
+      "rationale": "shop 指可以购物的商店。",
+      "image": "shop",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-008",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "The b___ has many seats, and it stops here every day.",
+      "answer": "bus",
+      "rationale": "公共汽车座位多并在站点停靠。",
+      "image": "bus",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-009",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "We travel by t___. It runs on rails.",
+      "answer": "train",
+      "rationale": "on rails 表示在轨道上，乘坐的是火车。",
+      "image": "train",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-010",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "I ride my b___ to the park.",
+      "answer": "bike",
+      "rationale": "ride a bike 表示骑自行车。",
+      "image": "bike",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-011",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "Look at the k___ in the sky!",
+      "answer": "kite",
+      "rationale": "在天上飞的是风筝。",
+      "image": "kite",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-012",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "The children made a s___ with snow.",
+      "answer": "snowman",
+      "rationale": "用雪做的是雪人。",
+      "image": "snowman",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-013",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "It is raining. She opens her u___.",
+      "answer": "umbrella",
+      "rationale": "下雨撑开的是雨伞。",
+      "image": "umbrella",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-014",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "There is a big white c___ in the sky.",
+      "answer": "cloud",
+      "rationale": "天空中白色的物体是云。",
+      "image": "cloud",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-015",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "The s___ is shining in the sky.",
+      "answer": "sun",
+      "rationale": "发光照亮天空的是太阳。",
+      "image": "sun",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-016",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "Dad wears a warm c___ in winter.",
+      "answer": "coat",
+      "rationale": "冬天穿暖和的外套。",
+      "image": "coat",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-017",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "The child has a h___ on his head.",
+      "answer": "hat",
+      "rationale": "戴在头上的是帽子。",
+      "image": "hat",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-018",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "Put this s___ around your neck.",
+      "answer": "scarf",
+      "rationale": "围在脖子上的是围巾。",
+      "image": "scarf",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-019",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "This is my new d___. I like wearing it.",
+      "answer": "dress",
+      "rationale": "图中是一条连衣裙。",
+      "image": "dress",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aPictureSpell-b1-020",
+      "kind": "aPictureSpell",
+      "questionVersion": 2,
+      "prompt": "This g___ will keep one hand warm.",
+      "answer": "glove",
+      "rationale": "戴在手上保暖的是手套。",
+      "image": "glove",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCorrect-b1-001",
+      "kind": "aCorrect",
+      "questionVersion": 2,
+      "prompt": "This is my pen.",
+      "answer": [
+        "pen",
+        "pencil"
+      ],
+      "rationale": "图中是铅笔，把 pen 改为 pencil。",
+      "image": "pencil",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCorrect-b1-002",
+      "kind": "aCorrect",
+      "questionVersion": 2,
+      "prompt": "I can see a kite.",
+      "answer": [
+        "kite",
+        "ball"
+      ],
+      "rationale": "图中是足球，把 kite 改为 ball。",
+      "image": "ball",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCorrect-b1-003",
+      "kind": "aCorrect",
+      "questionVersion": 2,
+      "prompt": "Look at the school.",
+      "answer": [
+        "school",
+        "hospital"
+      ],
+      "rationale": "图中是医院，把 school 改为 hospital。",
+      "image": "hospital",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCorrect-b1-004",
+      "kind": "aCorrect",
+      "questionVersion": 2,
+      "prompt": "There is a park.",
+      "answer": [
+        "park",
+        "shop"
+      ],
+      "rationale": "图中是商店，把 park 改为 shop。",
+      "image": "shop",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCorrect-b1-005",
+      "kind": "aCorrect",
+      "questionVersion": 2,
+      "prompt": "We go there by bus.",
+      "answer": [
+        "bus",
+        "train"
+      ],
+      "rationale": "图中是火车，把 bus 改为 train。",
+      "image": "train",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCorrect-b1-006",
+      "kind": "aCorrect",
+      "questionVersion": 2,
+      "prompt": "This is our kite.",
+      "answer": [
+        "kite",
+        "snowman"
+      ],
+      "rationale": "图中是雪人，把 kite 改为 snowman。",
+      "image": "snowman",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCorrect-b1-007",
+      "kind": "aCorrect",
+      "questionVersion": 2,
+      "prompt": "I can see this kite.",
+      "answer": [
+        "kite",
+        "umbrella"
+      ],
+      "rationale": "图中是雨伞，把 kite 改为 umbrella。",
+      "image": "umbrella",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCorrect-b1-008",
+      "kind": "aCorrect",
+      "questionVersion": 2,
+      "prompt": "She has a new coat.",
+      "answer": [
+        "coat",
+        "dress"
+      ],
+      "rationale": "图中是连衣裙，把 coat 改为 dress。",
+      "image": "dress",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCorrect-b1-009",
+      "kind": "aCorrect",
+      "questionVersion": 2,
+      "prompt": "I have one shoe.",
+      "answer": [
+        "shoe",
+        "sock"
+      ],
+      "rationale": "图中是袜子，把 shoe 改为 sock。",
+      "image": "sock",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCorrect-b1-010",
+      "kind": "aCorrect",
+      "questionVersion": 2,
+      "prompt": "Put on this sock.",
+      "answer": [
+        "sock",
+        "glove"
+      ],
+      "rationale": "图中是手套，把 sock 改为 glove。",
+      "image": "glove",
+      "audioDecode": "pass"
+    }
+  ]
+}

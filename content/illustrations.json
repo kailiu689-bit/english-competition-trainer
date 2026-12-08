@@ -218,5 +218,225 @@
   "umbrella": {
     "width": 358,
     "height": 356
+  },
+  "a-scene-room": {
+    "width": 758,
+    "height": 336,
+    "spots": {
+      "door": {
+        "x": 12,
+        "y": 44
+      },
+      "bed": {
+        "x": 36,
+        "y": 66
+      },
+      "chair": {
+        "x": 67,
+        "y": 64
+      },
+      "window": {
+        "x": 89,
+        "y": 29
+      }
+    }
+  },
+  "a-scene-hall": {
+    "width": 758,
+    "height": 334,
+    "spots": {
+      "broom": {
+        "x": 13,
+        "y": 71
+      },
+      "child": {
+        "x": 32,
+        "y": 48
+      },
+      "baby": {
+        "x": 55,
+        "y": 74
+      },
+      "dog": {
+        "x": 79,
+        "y": 60
+      }
+    }
+  },
+  "a-scene-clothes": {
+    "width": 758,
+    "height": 330,
+    "spots": {
+      "coat": {
+        "x": 17,
+        "y": 53
+      },
+      "shirt": {
+        "x": 46,
+        "y": 53
+      },
+      "sock": {
+        "x": 65,
+        "y": 57
+      },
+      "scarf": {
+        "x": 85,
+        "y": 54
+      }
+    }
+  },
+  "a-scene-wardrobe": {
+    "width": 709,
+    "height": 350,
+    "spots": {
+      "shoe": {
+        "x": 16,
+        "y": 69
+      },
+      "hat": {
+        "x": 42,
+        "y": 63
+      },
+      "glove": {
+        "x": 61,
+        "y": 58
+      },
+      "dress": {
+        "x": 84,
+        "y": 54
+      }
+    }
+  },
+  "a-scene-street": {
+    "width": 709,
+    "height": 348,
+    "spots": {
+      "school": {
+        "x": 21,
+        "y": 43
+      },
+      "hospital": {
+        "x": 46,
+        "y": 49
+      },
+      "shop": {
+        "x": 73,
+        "y": 59
+      },
+      "police-officer": {
+        "x": 92,
+        "y": 56
+      }
+    }
+  },
+  "a-scene-station": {
+    "width": 709,
+    "height": 348,
+    "spots": {
+      "bus": {
+        "x": 17,
+        "y": 55
+      },
+      "bike": {
+        "x": 43,
+        "y": 70
+      },
+      "train": {
+        "x": 61,
+        "y": 54
+      },
+      "car": {
+        "x": 86,
+        "y": 63
+      }
+    }
+  },
+  "a-scene-weather": {
+    "width": 709,
+    "height": 350,
+    "spots": {
+      "umbrella": {
+        "x": 18,
+        "y": 48
+      },
+      "snowman": {
+        "x": 45,
+        "y": 61
+      },
+      "snow": {
+        "x": 65,
+        "y": 30
+      },
+      "sun": {
+        "x": 89,
+        "y": 21
+      }
+    }
+  },
+  "a-scene-playground": {
+    "width": 758,
+    "height": 336,
+    "spots": {
+      "cloud": {
+        "x": 15,
+        "y": 20
+      },
+      "kite": {
+        "x": 45,
+        "y": 25
+      },
+      "ball": {
+        "x": 64,
+        "y": 76
+      },
+      "basketball": {
+        "x": 85,
+        "y": 73
+      }
+    }
+  },
+  "a-scene-classroom": {
+    "width": 758,
+    "height": 330,
+    "spots": {
+      "book": {
+        "x": 20,
+        "y": 65
+      },
+      "pencil": {
+        "x": 44,
+        "y": 73
+      },
+      "pen": {
+        "x": 62,
+        "y": 63
+      },
+      "cake": {
+        "x": 84,
+        "y": 65
+      }
+    }
+  },
+  "a-scene-outside": {
+    "width": 758,
+    "height": 334,
+    "spots": {
+      "tree": {
+        "x": 13,
+        "y": 40
+      },
+      "leaf": {
+        "x": 32,
+        "y": 67
+      },
+      "fish": {
+        "x": 63,
+        "y": 58
+      },
+      "cat": {
+        "x": 85,
+        "y": 62
+      }
+    }
   }
 }

@@ -73,6 +73,16 @@ for(const track of ['A','B']){
     history.unshift({track,mode:'exam',status:'finished',questions,fixture:true});
   }
 }
+const approvedHistory=[];
+for(let round=0;round<40;round++){
+  const questions=makePaper(approved,'A',approvedHistory);
+  assert.equal(questions.length,35);
+  assert.equal(new Set(questions.map(q=>q.id)).size,35);
+  assert(questions.every(q=>q.approval==='approved'));
+  assert.deepEqual([0,1,2].map(level=>questions.filter(q=>q.level===level).length),levelQuota('A',round));
+  for(const [kind,quota] of paperQuota('A',round))assert.equal(questions.filter(q=>q.kind===kind).length,quota);
+  approvedHistory.unshift({track:'A',mode:'exam',status:'finished',questions});
+}
 const q=bank[0], state={history:[],mistakes:{}}, now=Date.parse('2026-12-08T13:00:00+08:00');
 updateMistake(state,q,false,now);
 updateMistake(state,q,true,now);
@@ -109,4 +119,4 @@ const legacy=decodeBackup(JSON.stringify({app:'english-competition-trainer',vers
   history:[record],mistakes:{},active:record}));
 assert(!Object.hasOwn(legacy,'active'));
 console.log(JSON.stringify({counts,total:bank.length,byKind,testAssets:assets.size,approved:approved.filter(q=>q.approval==='approved').length,audioQuestions:bank.filter(q=>q.audio).length,
-  testedPapers:80,difficulty:{A:[...difficulty.A],B:[...difficulty.B]}},null,2));
+  testedPapers:80,approvedAPapers:approvedHistory.length,difficulty:{A:[...difficulty.A],B:[...difficulty.B]}},null,2));
