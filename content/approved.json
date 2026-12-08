@@ -9998,5 +9998,5918 @@
     "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
     "curriculumId": "PEP-9787107389320-4A-2025",
     "reviewRef": "reviews/2026-12-08-a-hotspot-and-spelling.json"
+  },
+  {
+    "id": "bAudioWord-b1-001",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 1,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-001",
+    "script": "Nurse.",
+    "translation": "护士。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "nurse",
+      "nose",
+      "news",
+      "nice"
+    ],
+    "correct": 0,
+    "skill": "nurse",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "nurse 的意思是护士。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-002",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 1,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-002",
+    "script": "Room.",
+    "translation": "房间。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "room",
+      "roof",
+      "road",
+      "round"
+    ],
+    "correct": 0,
+    "skill": "room",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "room 的意思是房间。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-003",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 1,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-003",
+    "script": "Tired.",
+    "translation": "疲倦的。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "tired",
+      "tried",
+      "tall",
+      "tied"
+    ],
+    "correct": 0,
+    "skill": "tired",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "tired 的意思是疲倦的。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-004",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 1,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-004",
+    "script": "Floor.",
+    "translation": "地板。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "floor",
+      "farm",
+      "flower",
+      "door"
+    ],
+    "correct": 0,
+    "skill": "floor",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "floor 的意思是地板。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-005",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 2,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-005",
+    "script": "Hair.",
+    "translation": "头发。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "hair",
+      "hand",
+      "hat",
+      "heart"
+    ],
+    "correct": 0,
+    "skill": "hair",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "hair 的意思是头发。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-006",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 2,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-006",
+    "script": "Kind.",
+    "translation": "友善的。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "kind",
+      "kite",
+      "quite",
+      "kid"
+    ],
+    "correct": 0,
+    "skill": "kind",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "kind 的意思是友善的。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-007",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 2,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-007",
+    "script": "Quiet.",
+    "translation": "安静的。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "quiet",
+      "quite",
+      "quick",
+      "white"
+    ],
+    "correct": 0,
+    "skill": "quiet",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "quiet 的意思是安静的。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-008",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 2,
+    "level": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-008",
+    "script": "Always.",
+    "translation": "总是。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "always",
+      "already",
+      "also",
+      "away"
+    ],
+    "correct": 0,
+    "skill": "always",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "always 的意思是总是。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-009",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 3,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-009",
+    "script": "Park.",
+    "translation": "公园。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "park",
+      "part",
+      "pack",
+      "pork"
+    ],
+    "correct": 0,
+    "skill": "park",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "park 的意思是公园。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-010",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 3,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-010",
+    "script": "Walk.",
+    "translation": "步行。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "walk",
+      "work",
+      "wake",
+      "weak"
+    ],
+    "correct": 0,
+    "skill": "walk",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "walk 的意思是步行。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-011",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 3,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-011",
+    "script": "Sport.",
+    "translation": "运动。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "sport",
+      "short",
+      "sort",
+      "spot"
+    ],
+    "correct": 0,
+    "skill": "sport",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "sport 的意思是运动。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-012",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 3,
+    "level": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-012",
+    "script": "Afternoon.",
+    "translation": "下午。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "afternoon",
+      "after school",
+      "at noon",
+      "in the morning"
+    ],
+    "correct": 0,
+    "skill": "afternoon",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "afternoon 的意思是下午。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-013",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 4,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-013",
+    "script": "Cook.",
+    "translation": "厨师。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "cook",
+      "coat",
+      "cake",
+      "book"
+    ],
+    "correct": 0,
+    "skill": "cook",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "cook 的意思是厨师。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-014",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 4,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-014",
+    "script": "Driver.",
+    "translation": "司机。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "driver",
+      "drives",
+      "diner",
+      "draw"
+    ],
+    "correct": 0,
+    "skill": "driver",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "driver 的意思是司机。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-015",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 4,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-015",
+    "script": "Cleaner.",
+    "translation": "清洁工。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "cleaner",
+      "clean",
+      "clear",
+      "cleaning"
+    ],
+    "correct": 0,
+    "skill": "cleaner",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "cleaner 的意思是清洁工。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-016",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 4,
+    "level": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-016",
+    "script": "Firefighter.",
+    "translation": "消防员。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "firefighter",
+      "farmer",
+      "flight",
+      "football"
+    ],
+    "correct": 0,
+    "skill": "firefighter",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "firefighter 的意思是消防员。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-017",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 5,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-017",
+    "script": "Rain.",
+    "translation": "雨。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "rain",
+      "train",
+      "run",
+      "ring"
+    ],
+    "correct": 0,
+    "skill": "rain",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "rain 的意思是雨。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-018",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 5,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-018",
+    "script": "Windy.",
+    "translation": "有风的。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "windy",
+      "wing",
+      "window",
+      "winter"
+    ],
+    "correct": 0,
+    "skill": "windy",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "windy 的意思是有风的。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-019",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 5,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-019",
+    "script": "Fly.",
+    "translation": "飞；放飞。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "fly",
+      "sky",
+      "fry",
+      "floor"
+    ],
+    "correct": 0,
+    "skill": "fly",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "fly 的意思是飞；放飞。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-020",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 5,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-020",
+    "script": "Swim.",
+    "translation": "游泳。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "swim",
+      "swing",
+      "sweep",
+      "sweet"
+    ],
+    "correct": 0,
+    "skill": "swim",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "swim 的意思是游泳。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-021",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 6,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-021",
+    "script": "Sock.",
+    "translation": "袜子。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "sock",
+      "shop",
+      "shock",
+      "socks"
+    ],
+    "correct": 0,
+    "skill": "sock",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "sock 的意思是袜子。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-022",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 6,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-022",
+    "script": "Dress.",
+    "translation": "连衣裙。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "dress",
+      "desk",
+      "draw",
+      "drink"
+    ],
+    "correct": 0,
+    "skill": "dress",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "dress 的意思是连衣裙。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-023",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 6,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-023",
+    "script": "Mine.",
+    "translation": "我的。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "mine",
+      "man",
+      "nine",
+      "main"
+    ],
+    "correct": 0,
+    "skill": "mine",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "mine 的意思是我的。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioWord-b1-024",
+    "kind": "bAudioWord",
+    "version": 2,
+    "unit": 6,
+    "level": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioWord-b1-024",
+    "script": "Glove.",
+    "translation": "手套。",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "glove",
+      "gloves",
+      "love",
+      "globe"
+    ],
+    "correct": 0,
+    "skill": "glove",
+    "prompt": "听录音，选出听到的单词",
+    "explanation": "glove 的意思是手套。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-001",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 1,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-001",
+    "script": "What does your dad do?",
+    "translation": "你爸爸是做什么工作的？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "He is a farmer.",
+      "He is at home.",
+      "He is very tired.",
+      "He has a small bag."
+    ],
+    "correct": 0,
+    "skill": "He is a farmer.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "询问职业，farmer 是农民。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-002",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 1,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-002",
+    "script": "Can you sweep the floor?",
+    "translation": "你会扫地吗？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "Yes, I can.",
+      "Yes, it is.",
+      "No, he does not.",
+      "Yes, they are."
+    ],
+    "correct": 0,
+    "skill": "Yes, I can.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "Can you 问能力，回答用 I can。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-003",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 1,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-003",
+    "script": "Who looks after the child today?",
+    "translation": "今天谁照顾这个孩子？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "My grandma does.",
+      "The child is six.",
+      "In the afternoon.",
+      "It is in the room."
+    ],
+    "correct": 0,
+    "skill": "My grandma does.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "Who 问人，My grandma 回答照顾者。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-004",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 2,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-004",
+    "script": "What is your friend's name?",
+    "translation": "你的朋友叫什么？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "His name is Tom.",
+      "He has black hair.",
+      "He likes football.",
+      "He is in the park."
+    ],
+    "correct": 0,
+    "skill": "His name is Tom.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "name 问姓名。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-005",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 2,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-005",
+    "script": "Which sport does Anna like, football or basketball?",
+    "translation": "安娜喜欢足球还是篮球？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "She likes basketball.",
+      "She plays on Sunday.",
+      "The ball is on the floor.",
+      "He is very strong."
+    ],
+    "correct": 0,
+    "skill": "She likes basketball.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "选择问句要求在两项运动中作答。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-006",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 2,
+    "level": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-006",
+    "script": "How often do you read in the evening?",
+    "translation": "你晚上多久读一次书？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "I read every evening.",
+      "I read in my room.",
+      "I read a story.",
+      "I read with my brother."
+    ],
+    "correct": 0,
+    "skill": "I read every evening.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "How often 问频率，every evening 表示每天晚上。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-007",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 3,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-007",
+    "script": "Where is the bus stop?",
+    "translation": "公交车站在哪里？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "It is near the school.",
+      "I can see two buses.",
+      "The bus is yellow.",
+      "I go to school by bus."
+    ],
+    "correct": 0,
+    "skill": "It is near the school.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "Where 问地点，near the school 表示在学校附近。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-008",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 3,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-008",
+    "script": "Is there a hospital near your home?",
+    "translation": "你家附近有医院吗？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "Yes, there is.",
+      "Yes, it can.",
+      "Yes, they do.",
+      "No, I am not."
+    ],
+    "correct": 0,
+    "skill": "Yes, there is.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "Is there 开头用 there is 或 there isn't 回答。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-009",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 3,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-009",
+    "script": "What is your favourite place in the community?",
+    "translation": "社区里你最喜欢哪个地方？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "I like the park best.",
+      "I buy food there.",
+      "It is Tuesday.",
+      "The bus is at the stop."
+    ],
+    "correct": 0,
+    "skill": "I like the park best.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "favourite place 问最喜欢的地点。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-010",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 3,
+    "level": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-010",
+    "script": "How many shops are there on your street?",
+    "translation": "你住的街上有多少家商店？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "There are three.",
+      "They open early.",
+      "It is next to the park.",
+      "We buy milk there."
+    ],
+    "correct": 0,
+    "skill": "There are three.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "How many 问数量，three 符合。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-011",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 4,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-011",
+    "script": "Who can help the old man?",
+    "translation": "谁能帮这位老人？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "I can help him.",
+      "He likes reading.",
+      "It is a bag.",
+      "I live near the park."
+    ],
+    "correct": 0,
+    "skill": "I can help him.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "Who 问人，I can help him 给出帮助者。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-012",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 4,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-012",
+    "script": "What is the cleaner doing now?",
+    "translation": "清洁工现在正在做什么？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "She is cleaning the floor.",
+      "She is a cleaner.",
+      "She lives near here.",
+      "She likes her job."
+    ],
+    "correct": 0,
+    "skill": "She is cleaning the floor.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "现在进行时问题用正在进行的动作回答。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-013",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 4,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-013",
+    "script": "Why do you say thank you to the driver?",
+    "translation": "你为什么向司机道谢？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "Because he helps me.",
+      "He drives a bus.",
+      "He is in the car.",
+      "Thank you, too."
+    ],
+    "correct": 0,
+    "skill": "Because he helps me.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "Why 问原因，Because 用来引出原因。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-014",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 5,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-014",
+    "script": "What is the weather like today?",
+    "translation": "今天天气怎么样？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "It is sunny.",
+      "It is Sunday.",
+      "There are two.",
+      "They are outside."
+    ],
+    "correct": 0,
+    "skill": "It is sunny.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "问天气时用 It is sunny 等天气描述回答。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-015",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 5,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-015",
+    "script": "May I speak to Ben?",
+    "translation": "我可以和本通话吗？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "This is Ben speaking.",
+      "We are at school.",
+      "He likes reading.",
+      "We can fly a kite."
+    ],
+    "correct": 0,
+    "skill": "This is Ben speaking.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "This is Ben speaking 是电话中自报身份的答语。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-016",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 5,
+    "level": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-016",
+    "script": "It is raining hard. Can we fly a kite now?",
+    "translation": "雨下得很大。我们现在可以放风筝吗？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "No, we cannot.",
+      "No, it is not.",
+      "Yes, he does.",
+      "Yes, they are."
+    ],
+    "correct": 0,
+    "skill": "No, we cannot.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "Can we 用 we can 或 we cannot 回答；大雨语境选否定。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-017",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 6,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-017",
+    "script": "Whose gloves are these?",
+    "translation": "这些是谁的手套？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "They are mine.",
+      "They are on the bed.",
+      "They are red.",
+      "These are socks."
+    ],
+    "correct": 0,
+    "skill": "They are mine.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "Whose 问归属，mine 表示我的。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-018",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 6,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-018",
+    "script": "Which season do you like best?",
+    "translation": "你最喜欢哪个季节？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "I like spring best.",
+      "It is windy today.",
+      "I go there in summer.",
+      "I have a new coat."
+    ],
+    "correct": 0,
+    "skill": "I like spring best.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "选项只有 I like spring best 明确表达偏好。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioReply-b1-019",
+    "kind": "bAudioReply",
+    "version": 2,
+    "unit": 6,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioReply-b1-019",
+    "script": "Can I wear my green dress today?",
+    "translation": "我今天可以穿绿色连衣裙吗？",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      "Yes, you can.",
+      "Yes, I am.",
+      "No, it does not.",
+      "Yes, they have."
+    ],
+    "correct": 0,
+    "skill": "Yes, you can.",
+    "prompt": "听问题，选出最合适的回答",
+    "explanation": "回答对方的 Can I 请求时，用 you can。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioImage-b1-001",
+    "kind": "bAudioImage",
+    "version": 2,
+    "unit": 2,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioImage-b1-001",
+    "script": "Please choose the pencil.",
+    "translation": "请选择铅笔。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      {
+        "key": "pencil",
+        "alt": "题目配图"
+      },
+      {
+        "key": "book",
+        "alt": "题目配图"
+      },
+      {
+        "key": "ball",
+        "alt": "题目配图"
+      },
+      {
+        "key": "kite",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": 0,
+    "skill": "pencil",
+    "prompt": "听录音，选出对应的图片",
+    "explanation": "pencil 表示铅笔。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioImage-b1-002",
+    "kind": "bAudioImage",
+    "version": 2,
+    "unit": 2,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioImage-b1-002",
+    "script": "I can read this after school. It has a story inside.",
+    "translation": "我放学后可以读它，里面有一个故事。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      {
+        "key": "book",
+        "alt": "题目配图"
+      },
+      {
+        "key": "pencil",
+        "alt": "题目配图"
+      },
+      {
+        "key": "ball",
+        "alt": "题目配图"
+      },
+      {
+        "key": "kite",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": 0,
+    "skill": "book",
+    "prompt": "听录音，选出对应的图片",
+    "explanation": "read 和 story 指向书。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioImage-b1-003",
+    "kind": "bAudioImage",
+    "version": 2,
+    "unit": 2,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioImage-b1-003",
+    "script": "We can kick it in a game.",
+    "translation": "我们可以在比赛中踢它。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      {
+        "key": "ball",
+        "alt": "题目配图"
+      },
+      {
+        "key": "book",
+        "alt": "题目配图"
+      },
+      {
+        "key": "kite",
+        "alt": "题目配图"
+      },
+      {
+        "key": "pencil",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": 0,
+    "skill": "ball",
+    "prompt": "听录音，选出对应的图片",
+    "explanation": "可以踢的是球。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioImage-b1-004",
+    "kind": "bAudioImage",
+    "version": 2,
+    "unit": 3,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioImage-b1-004",
+    "script": "Point to the bus.",
+    "translation": "请指出公共汽车。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      {
+        "key": "bus",
+        "alt": "题目配图"
+      },
+      {
+        "key": "train",
+        "alt": "题目配图"
+      },
+      {
+        "key": "bike",
+        "alt": "题目配图"
+      },
+      {
+        "key": "car",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": 0,
+    "skill": "bus",
+    "prompt": "听录音，选出对应的图片",
+    "explanation": "bus 表示公共汽车。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioImage-b1-005",
+    "kind": "bAudioImage",
+    "version": 2,
+    "unit": 3,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioImage-b1-005",
+    "script": "Mum buys apples here.",
+    "translation": "妈妈在这里买苹果。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      {
+        "key": "shop",
+        "alt": "题目配图"
+      },
+      {
+        "key": "school",
+        "alt": "题目配图"
+      },
+      {
+        "key": "hospital",
+        "alt": "题目配图"
+      },
+      {
+        "key": "train",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": 0,
+    "skill": "shop",
+    "prompt": "听录音，选出对应的图片",
+    "explanation": "可以买苹果的地点是商店。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioImage-b1-006",
+    "kind": "bAudioImage",
+    "version": 2,
+    "unit": 3,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioImage-b1-006",
+    "script": "The doctor helps people in this building.",
+    "translation": "医生在这栋楼里帮助人们。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      {
+        "key": "hospital",
+        "alt": "题目配图"
+      },
+      {
+        "key": "school",
+        "alt": "题目配图"
+      },
+      {
+        "key": "shop",
+        "alt": "题目配图"
+      },
+      {
+        "key": "train",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": 0,
+    "skill": "hospital",
+    "prompt": "听录音，选出对应的图片",
+    "explanation": "语境和图中目标都是医院。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioImage-b1-007",
+    "kind": "bAudioImage",
+    "version": 2,
+    "unit": 3,
+    "level": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioImage-b1-007",
+    "script": "It carries many people and runs on rails.",
+    "translation": "它载着许多人，在轨道上行驶。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      {
+        "key": "train",
+        "alt": "题目配图"
+      },
+      {
+        "key": "bus",
+        "alt": "题目配图"
+      },
+      {
+        "key": "bike",
+        "alt": "题目配图"
+      },
+      {
+        "key": "car",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": 0,
+    "skill": "train",
+    "prompt": "听录音，选出对应的图片",
+    "explanation": "runs on rails 表示在轨道上行驶，指火车。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioImage-b1-008",
+    "kind": "bAudioImage",
+    "version": 2,
+    "unit": 5,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioImage-b1-008",
+    "script": "Choose the snowman.",
+    "translation": "请选择雪人。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      {
+        "key": "snowman",
+        "alt": "题目配图"
+      },
+      {
+        "key": "sun",
+        "alt": "题目配图"
+      },
+      {
+        "key": "snow",
+        "alt": "题目配图"
+      },
+      {
+        "key": "cloud",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": 0,
+    "skill": "snowman",
+    "prompt": "听录音，选出对应的图片",
+    "explanation": "snowman 是雪人。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioImage-b1-009",
+    "kind": "bAudioImage",
+    "version": 2,
+    "unit": 5,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioImage-b1-009",
+    "script": "I hold it over my head when it rains.",
+    "translation": "下雨时我把它举过头顶。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      {
+        "key": "umbrella",
+        "alt": "题目配图"
+      },
+      {
+        "key": "kite",
+        "alt": "题目配图"
+      },
+      {
+        "key": "snowman",
+        "alt": "题目配图"
+      },
+      {
+        "key": "sun",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": 0,
+    "skill": "umbrella",
+    "prompt": "听录音，选出对应的图片",
+    "explanation": "举过头顶挡雨的是雨伞。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioImage-b1-010",
+    "kind": "bAudioImage",
+    "version": 2,
+    "unit": 5,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioImage-b1-010",
+    "script": "It is bright and hot. We can see it in a clear sky.",
+    "translation": "它又亮又热。晴空中能看见它。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      {
+        "key": "sun",
+        "alt": "题目配图"
+      },
+      {
+        "key": "snow",
+        "alt": "题目配图"
+      },
+      {
+        "key": "cloud",
+        "alt": "题目配图"
+      },
+      {
+        "key": "kite",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": 0,
+    "skill": "sun",
+    "prompt": "听录音，选出对应的图片",
+    "explanation": "晴空中又亮又热的是太阳。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioImage-b1-011",
+    "kind": "bAudioImage",
+    "version": 2,
+    "unit": 5,
+    "level": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioImage-b1-011",
+    "script": "The wind is good for flying it. I hold its string.",
+    "translation": "这种风适合放飞它。我抓着它的线。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      {
+        "key": "kite",
+        "alt": "题目配图"
+      },
+      {
+        "key": "umbrella",
+        "alt": "题目配图"
+      },
+      {
+        "key": "snowman",
+        "alt": "题目配图"
+      },
+      {
+        "key": "ball",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": 0,
+    "skill": "kite",
+    "prompt": "听录音，选出对应的图片",
+    "explanation": "放飞且系有线的是风筝。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioImage-b1-012",
+    "kind": "bAudioImage",
+    "version": 2,
+    "unit": 6,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioImage-b1-012",
+    "script": "Look for the sock.",
+    "translation": "找一找袜子。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      {
+        "key": "sock",
+        "alt": "题目配图"
+      },
+      {
+        "key": "shoe",
+        "alt": "题目配图"
+      },
+      {
+        "key": "coat",
+        "alt": "题目配图"
+      },
+      {
+        "key": "shirt",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": 0,
+    "skill": "sock",
+    "prompt": "听录音，选出对应的图片",
+    "explanation": "sock 是袜子。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioImage-b1-013",
+    "kind": "bAudioImage",
+    "version": 2,
+    "unit": 6,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioImage-b1-013",
+    "script": "Show me the coat.",
+    "translation": "指给我看外套。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      {
+        "key": "coat",
+        "alt": "题目配图"
+      },
+      {
+        "key": "shirt",
+        "alt": "题目配图"
+      },
+      {
+        "key": "scarf",
+        "alt": "题目配图"
+      },
+      {
+        "key": "sock",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": 0,
+    "skill": "coat",
+    "prompt": "听录音，选出对应的图片",
+    "explanation": "coat 是外套。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioImage-b1-014",
+    "kind": "bAudioImage",
+    "version": 2,
+    "unit": 6,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioImage-b1-014",
+    "script": "It goes around my neck when it is cold.",
+    "translation": "天冷时，我把它围在脖子上。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      {
+        "key": "scarf",
+        "alt": "题目配图"
+      },
+      {
+        "key": "hat",
+        "alt": "题目配图"
+      },
+      {
+        "key": "shoe",
+        "alt": "题目配图"
+      },
+      {
+        "key": "shirt",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": 0,
+    "skill": "scarf",
+    "prompt": "听录音，选出对应的图片",
+    "explanation": "围在脖子上保暖的是围巾。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bAudioImage-b1-015",
+    "kind": "bAudioImage",
+    "version": 2,
+    "unit": 6,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bAudioImage-b1-015",
+    "script": "I put this on my head before I go out.",
+    "translation": "出门前，我把它戴在头上。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "choice",
+    "options": [
+      {
+        "key": "hat",
+        "alt": "题目配图"
+      },
+      {
+        "key": "sock",
+        "alt": "题目配图"
+      },
+      {
+        "key": "shoe",
+        "alt": "题目配图"
+      },
+      {
+        "key": "coat",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": 0,
+    "skill": "hat",
+    "prompt": "听录音，选出对应的图片",
+    "explanation": "戴在头上的是帽子。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bHotspot-b1-001",
+    "kind": "bHotspot",
+    "version": 2,
+    "unit": 2,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bHotspot-b1-001",
+    "script": "Touch the book.",
+    "translation": "点一下书。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "hotspot",
+    "image": {
+      "key": "scene-0",
+      "alt": "题目配图"
+    },
+    "spots": [
+      {
+        "label": "book",
+        "x": 30,
+        "y": 72
+      },
+      {
+        "label": "pencil",
+        "x": 65,
+        "y": 34
+      },
+      {
+        "label": "ball",
+        "x": 78,
+        "y": 70
+      }
+    ],
+    "correct": 0,
+    "skill": "book",
+    "prompt": "听录音，在图中点出正确的位置",
+    "explanation": "book 是书，在左侧。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bHotspot-b1-002",
+    "kind": "bHotspot",
+    "version": 2,
+    "unit": 2,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bHotspot-b1-002",
+    "script": "Point to the thing we can write with.",
+    "translation": "指出可以用来写字的物品。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "hotspot",
+    "image": {
+      "key": "scene-0",
+      "alt": "题目配图"
+    },
+    "spots": [
+      {
+        "label": "book",
+        "x": 30,
+        "y": 72
+      },
+      {
+        "label": "pencil",
+        "x": 65,
+        "y": 34
+      },
+      {
+        "label": "ball",
+        "x": 78,
+        "y": 70
+      }
+    ],
+    "correct": 1,
+    "skill": "pencil",
+    "prompt": "听录音，在图中点出正确的位置",
+    "explanation": "可以用来写字的是铅笔。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bHotspot-b1-003",
+    "kind": "bHotspot",
+    "version": 2,
+    "unit": 2,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bHotspot-b1-003",
+    "script": "Find the ball to the right of the pencil.",
+    "translation": "找到铅笔右边的球。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "hotspot",
+    "image": {
+      "key": "scene-0",
+      "alt": "题目配图"
+    },
+    "spots": [
+      {
+        "label": "book",
+        "x": 30,
+        "y": 72
+      },
+      {
+        "label": "pencil",
+        "x": 65,
+        "y": 34
+      },
+      {
+        "label": "ball",
+        "x": 78,
+        "y": 70
+      }
+    ],
+    "correct": 2,
+    "skill": "ball",
+    "prompt": "听录音，在图中点出正确的位置",
+    "explanation": "铅笔在中间偏上，球在右侧。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bHotspot-b1-004",
+    "kind": "bHotspot",
+    "version": 2,
+    "unit": 6,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bHotspot-b1-004",
+    "script": "Tap the coat.",
+    "translation": "点一下外套。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "hotspot",
+    "image": {
+      "key": "scene-1",
+      "alt": "题目配图"
+    },
+    "spots": [
+      {
+        "label": "coat",
+        "x": 24,
+        "y": 54
+      },
+      {
+        "label": "hat",
+        "x": 51,
+        "y": 55
+      },
+      {
+        "label": "shoe",
+        "x": 80,
+        "y": 64
+      }
+    ],
+    "correct": 0,
+    "skill": "coat",
+    "prompt": "听录音，在图中点出正确的位置",
+    "explanation": "coat 是外套，在左侧。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bHotspot-b1-005",
+    "kind": "bHotspot",
+    "version": 2,
+    "unit": 6,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bHotspot-b1-005",
+    "script": "Find what we wear on our head.",
+    "translation": "找到戴在头上的物品。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "hotspot",
+    "image": {
+      "key": "scene-1",
+      "alt": "题目配图"
+    },
+    "spots": [
+      {
+        "label": "coat",
+        "x": 24,
+        "y": 54
+      },
+      {
+        "label": "hat",
+        "x": 51,
+        "y": 55
+      },
+      {
+        "label": "shoe",
+        "x": 80,
+        "y": 64
+      }
+    ],
+    "correct": 1,
+    "skill": "hat",
+    "prompt": "听录音，在图中点出正确的位置",
+    "explanation": "戴在头上的是帽子，在中间。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bHotspot-b1-006",
+    "kind": "bHotspot",
+    "version": 2,
+    "unit": 6,
+    "level": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bHotspot-b1-006",
+    "script": "Find the thing for one foot, to the right of the hat.",
+    "translation": "找到帽子右边、穿在一只脚上的物品。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "hotspot",
+    "image": {
+      "key": "scene-1",
+      "alt": "题目配图"
+    },
+    "spots": [
+      {
+        "label": "coat",
+        "x": 24,
+        "y": 54
+      },
+      {
+        "label": "hat",
+        "x": 51,
+        "y": 55
+      },
+      {
+        "label": "shoe",
+        "x": 80,
+        "y": 64
+      }
+    ],
+    "correct": 2,
+    "skill": "shoe",
+    "prompt": "听录音，在图中点出正确的位置",
+    "explanation": "帽子右边是一只鞋。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bHotspot-b1-007",
+    "kind": "bHotspot",
+    "version": 2,
+    "unit": 3,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bHotspot-b1-007",
+    "script": "Tap the bike.",
+    "translation": "点一下自行车。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "hotspot",
+    "image": {
+      "key": "scene-2",
+      "alt": "题目配图"
+    },
+    "spots": [
+      {
+        "label": "bike",
+        "x": 17,
+        "y": 70
+      },
+      {
+        "label": "bus",
+        "x": 50,
+        "y": 59
+      },
+      {
+        "label": "car",
+        "x": 86,
+        "y": 65
+      }
+    ],
+    "correct": 0,
+    "skill": "bike",
+    "prompt": "听录音，在图中点出正确的位置",
+    "explanation": "bike 是自行车，在左侧。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bHotspot-b1-008",
+    "kind": "bHotspot",
+    "version": 2,
+    "unit": 3,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bHotspot-b1-008",
+    "script": "Which one stops at a bus stop? Touch it.",
+    "translation": "哪一种车在公交车站停靠？点一下它。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "hotspot",
+    "image": {
+      "key": "scene-2",
+      "alt": "题目配图"
+    },
+    "spots": [
+      {
+        "label": "bike",
+        "x": 17,
+        "y": 70
+      },
+      {
+        "label": "bus",
+        "x": 50,
+        "y": 59
+      },
+      {
+        "label": "car",
+        "x": 86,
+        "y": 65
+      }
+    ],
+    "correct": 1,
+    "skill": "bus",
+    "prompt": "听录音，在图中点出正确的位置",
+    "explanation": "在公交车站停靠的是公共汽车。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bHotspot-b1-009",
+    "kind": "bHotspot",
+    "version": 2,
+    "unit": 3,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bHotspot-b1-009",
+    "script": "Tap the car on the right.",
+    "translation": "点一下右边的汽车。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "hotspot",
+    "image": {
+      "key": "scene-2",
+      "alt": "题目配图"
+    },
+    "spots": [
+      {
+        "label": "bike",
+        "x": 17,
+        "y": 70
+      },
+      {
+        "label": "bus",
+        "x": 50,
+        "y": 59
+      },
+      {
+        "label": "car",
+        "x": 86,
+        "y": 65
+      }
+    ],
+    "correct": 2,
+    "skill": "car",
+    "prompt": "听录音，在图中点出正确的位置",
+    "explanation": "汽车在右侧。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bHotspot-b1-010",
+    "kind": "bHotspot",
+    "version": 2,
+    "unit": 5,
+    "level": 0,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bHotspot-b1-010",
+    "script": "Point to the sun.",
+    "translation": "指出太阳。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "hotspot",
+    "image": {
+      "key": "scene-3",
+      "alt": "题目配图"
+    },
+    "spots": [
+      {
+        "label": "sun",
+        "x": 12,
+        "y": 18
+      },
+      {
+        "label": "snowman",
+        "x": 45,
+        "y": 56
+      },
+      {
+        "label": "umbrella",
+        "x": 82,
+        "y": 55
+      }
+    ],
+    "correct": 0,
+    "skill": "sun",
+    "prompt": "听录音，在图中点出正确的位置",
+    "explanation": "sun 表示太阳，在左侧。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bHotspot-b1-011",
+    "kind": "bHotspot",
+    "version": 2,
+    "unit": 5,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bHotspot-b1-011",
+    "script": "Touch the thing the children make out of snow.",
+    "translation": "点一下孩子们用雪做出来的东西。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "hotspot",
+    "image": {
+      "key": "scene-3",
+      "alt": "题目配图"
+    },
+    "spots": [
+      {
+        "label": "sun",
+        "x": 12,
+        "y": 18
+      },
+      {
+        "label": "snowman",
+        "x": 45,
+        "y": 56
+      },
+      {
+        "label": "umbrella",
+        "x": 82,
+        "y": 55
+      }
+    ],
+    "correct": 1,
+    "skill": "snowman",
+    "prompt": "听录音，在图中点出正确的位置",
+    "explanation": "用雪可以堆雪人，雪人在中间。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bHotspot-b1-012",
+    "kind": "bHotspot",
+    "version": 2,
+    "unit": 5,
+    "level": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bHotspot-b1-012",
+    "script": "Find the object you carry so you do not get wet in the rain.",
+    "translation": "找到下雨时带着它就不容易淋湿的物品。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "hotspot",
+    "image": {
+      "key": "scene-3",
+      "alt": "题目配图"
+    },
+    "spots": [
+      {
+        "label": "sun",
+        "x": 12,
+        "y": 18
+      },
+      {
+        "label": "snowman",
+        "x": 45,
+        "y": 56
+      },
+      {
+        "label": "umbrella",
+        "x": 82,
+        "y": 55
+      }
+    ],
+    "correct": 2,
+    "skill": "umbrella",
+    "prompt": "听录音，在图中点出正确的位置",
+    "explanation": "下雨时用雨伞挡雨，雨伞在右侧。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bHotspot-b1-013",
+    "kind": "bHotspot",
+    "version": 2,
+    "unit": 3,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bHotspot-b1-013",
+    "script": "Point to the building where children have lessons.",
+    "translation": "指出孩子们上课的建筑。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "hotspot",
+    "image": {
+      "key": "scene-4",
+      "alt": "题目配图"
+    },
+    "spots": [
+      {
+        "label": "school",
+        "x": 19,
+        "y": 52
+      },
+      {
+        "label": "hospital",
+        "x": 55,
+        "y": 51
+      },
+      {
+        "label": "shop",
+        "x": 84,
+        "y": 55
+      }
+    ],
+    "correct": 0,
+    "skill": "school",
+    "prompt": "听录音，在图中点出正确的位置",
+    "explanation": "孩子们在学校上课，学校在左侧。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bHotspot-b1-014",
+    "kind": "bHotspot",
+    "version": 2,
+    "unit": 6,
+    "level": 1,
+    "range": "curriculum",
+    "approval": "approved",
+    "audio": "bHotspot-b1-014",
+    "script": "Find the shirt next to the scarf.",
+    "translation": "找到围巾旁边的衬衫。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "mode": "hotspot",
+    "image": {
+      "key": "scene-5",
+      "alt": "题目配图"
+    },
+    "spots": [
+      {
+        "label": "sock",
+        "x": 14,
+        "y": 56
+      },
+      {
+        "label": "scarf",
+        "x": 42,
+        "y": 53
+      },
+      {
+        "label": "shirt",
+        "x": 78,
+        "y": 51
+      }
+    ],
+    "correct": 2,
+    "skill": "shirt",
+    "prompt": "听录音，在图中点出正确的位置",
+    "explanation": "衬衫在围巾右侧。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-001",
+    "kind": "bContextReply",
+    "unit": 1,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想问同学，他妈妈是做什么工作的。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "What does your mum do?",
+    "options": [
+      "What does your mum do?",
+      "Where is your mum?",
+      "Is she your mum?",
+      "What can you do?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：What does your mum do?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-002",
+    "kind": "bContextReply",
+    "unit": 1,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想说“我爸爸在农场工作”。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "My dad works on a farm.",
+    "options": [
+      "My dad works on a farm.",
+      "My dad goes to the park.",
+      "My dad has a new job.",
+      "He is in his room."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：My dad works on a farm.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-003",
+    "kind": "bContextReply",
+    "unit": 1,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你打算帮家里扫地，想主动提出。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "I can sweep the floor.",
+    "options": [
+      "I can sweep the floor.",
+      "I can read a story.",
+      "Do you like this room?",
+      "The floor is clean."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：I can sweep the floor.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-004",
+    "kind": "bContextReply",
+    "unit": 1,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想请哥哥和你一起打扫房间。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Let's clean the room together.",
+    "options": [
+      "Let's clean the room together.",
+      "Can you open the book?",
+      "The room is very small.",
+      "Let's go to the park."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Let's clean the room together.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-005",
+    "kind": "bContextReply",
+    "unit": 1,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "有人问你爸爸是做什么的，你要说他是工厂工人。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "He is a factory worker.",
+    "options": [
+      "He is a factory worker.",
+      "His factory is big.",
+      "He is at home today.",
+      "He is very busy."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：He is a factory worker.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-006",
+    "kind": "bContextReply",
+    "unit": 1,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想告诉同学，姑姑要照顾孩子，今天很忙。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "My aunt is busy looking after a child.",
+    "options": [
+      "My aunt is busy looking after a child.",
+      "My aunt has a busy child.",
+      "My aunt and I are in the park.",
+      "The child is reading a book."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：My aunt is busy looking after a child.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-007",
+    "kind": "bContextReply",
+    "unit": 2,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想介绍自己叫 Lily。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "My name is Lily.",
+    "options": [
+      "My name is Lily.",
+      "Her name is Lily.",
+      "I am my friend's sister.",
+      "Who is Lily?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：My name is Lily.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-008",
+    "kind": "bContextReply",
+    "unit": 2,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "别人问你最好的朋友是谁，你回答“王明”。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Wang Ming is my best friend.",
+    "options": [
+      "Wang Ming is my best friend.",
+      "My name is Wang Ming.",
+      "I play with my friends.",
+      "Wang Ming likes basketball."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Wang Ming is my best friend.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-009",
+    "kind": "bContextReply",
+    "unit": 2,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想用英语说“她留着长发”。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "She has long hair.",
+    "options": [
+      "She has long hair.",
+      "She is very tall.",
+      "Her hair is black.",
+      "He has short hair."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：She has long hair.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-010",
+    "kind": "bContextReply",
+    "unit": 2,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想邀请朋友放学后打篮球。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Let's play basketball after school.",
+    "options": [
+      "Let's play basketball after school.",
+      "Let's play football after school.",
+      "I always read after school.",
+      "Do you have a new ball?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Let's play basketball after school.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-011",
+    "kind": "bContextReply",
+    "unit": 2,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想问朋友喜欢读什么故事。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "What stories do you like reading?",
+    "options": [
+      "What stories do you like reading?",
+      "Where do you read stories?",
+      "Who can read me a story?",
+      "Can you write your name?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：What stories do you like reading?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-012",
+    "kind": "bContextReply",
+    "unit": 2,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想告诉同桌你妹妹并不总是很安静。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "My sister is not always quiet.",
+    "options": [
+      "My sister is not always quiet.",
+      "My sister is never quiet.",
+      "My sister is always quiet.",
+      "My sister plays a quiet game."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：My sister is not always quiet.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-013",
+    "kind": "bContextReply",
+    "unit": 3,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想问图书馆在哪里。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Where is the library?",
+    "options": [
+      "Where is the library?",
+      "What is in the library?",
+      "Can I read this book?",
+      "Is this your story?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Where is the library?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-014",
+    "kind": "bContextReply",
+    "unit": 3,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你看到附近有一个公园，想告诉朋友。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "There is a park near here.",
+    "options": [
+      "There is a park near here.",
+      "There are two parks here.",
+      "I am going to the park.",
+      "The park is far away."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：There is a park near here.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-015",
+    "kind": "bContextReply",
+    "unit": 3,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想问社区里有几家商店。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "How many shops are there in the community?",
+    "options": [
+      "How many shops are there in the community?",
+      "Is there a shop near your home?",
+      "Which shop do you like best?",
+      "What can I buy in the shop?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：How many shops are there in the community?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-016",
+    "kind": "bContextReply",
+    "unit": 3,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想邀同学今天下午去操场。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Let's go to the playground this afternoon.",
+    "options": [
+      "Let's go to the playground this afternoon.",
+      "I went to the park this morning.",
+      "The playground is over there.",
+      "Let's read at home this afternoon."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Let's go to the playground this afternoon.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-017",
+    "kind": "bContextReply",
+    "unit": 3,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想告诉别人公交站就在医院旁边。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "The bus stop is next to the hospital.",
+    "options": [
+      "The bus stop is next to the hospital.",
+      "The bus stop is behind the school.",
+      "The hospital is very far away.",
+      "I take a bus to the hospital."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：The bus stop is next to the hospital.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-018",
+    "kind": "bContextReply",
+    "unit": 3,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想问同学社区里最喜欢哪个地方。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "What is your favourite place in the community?",
+    "options": [
+      "What is your favourite place in the community?",
+      "Where do you live in the community?",
+      "Do you like this place?",
+      "Is this a new community?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：What is your favourite place in the community?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-019",
+    "kind": "bContextReply",
+    "unit": 4,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你看到邻居手里拿不下东西，想问是否需要帮忙。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Can I help you?",
+    "options": [
+      "Can I help you?",
+      "Can you open my bag?",
+      "Where are your keys?",
+      "Can I have your bag?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Can I help you?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-020",
+    "kind": "bContextReply",
+    "unit": 4,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想对帮助你的人说谢谢。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Thank you for your help.",
+    "options": [
+      "Thank you for your help.",
+      "Can you help me now?",
+      "You are my new friend.",
+      "Thank you for the new book."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Thank you for your help.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-021",
+    "kind": "bContextReply",
+    "unit": 4,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想说“消防员帮助人们”。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Firefighters help people.",
+    "options": [
+      "Firefighters help people.",
+      "People help the driver.",
+      "My brother likes firefighters.",
+      "The cleaner helps me."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Firefighters help people.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-022",
+    "kind": "bContextReply",
+    "unit": 4,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想问妹妹她现在正在做什么。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "What are you doing now?",
+    "options": [
+      "What are you doing now?",
+      "Where are you going?",
+      "What can you do?",
+      "What do you like doing?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：What are you doing now?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-023",
+    "kind": "bContextReply",
+    "unit": 4,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想告诉同学，爷爷正在整理床铺。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Grandpa is making the bed.",
+    "options": [
+      "Grandpa is making the bed.",
+      "Grandpa can clean the room.",
+      "I help Grandpa every day.",
+      "Grandpa is reading in bed."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Grandpa is making the bed.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-024",
+    "kind": "bContextReply",
+    "unit": 4,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想问“为什么清洁工的工作很重要？”",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Why is a cleaner's job important?",
+    "options": [
+      "Why is a cleaner's job important?",
+      "What is a cleaner doing?",
+      "Where does a cleaner work?",
+      "Who helps the cleaner at home?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Why is a cleaner's job important?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-025",
+    "kind": "bContextReply",
+    "unit": 5,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想说“今天很冷”。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "It is cold today.",
+    "options": [
+      "It is cold today.",
+      "It is hot tomorrow.",
+      "It is windy today.",
+      "It is winter now."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：It is cold today.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-026",
+    "kind": "bContextReply",
+    "unit": 5,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "窗外正在下雪，你指给朋友看。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Look! It is snowing.",
+    "options": [
+      "Look! It is snowing.",
+      "Look! The sun is out.",
+      "Look! It will rain tomorrow.",
+      "Look! I have a kite."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Look! It is snowing.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-027",
+    "kind": "bContextReply",
+    "unit": 5,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你打电话找 Amy，礼貌地问能否和她通话。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "May I speak to Amy?",
+    "options": [
+      "May I speak to Amy?",
+      "Is Amy at the park?",
+      "Can Amy read this?",
+      "Where is Amy now?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：May I speak to Amy?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-028",
+    "kind": "bContextReply",
+    "unit": 5,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "雨停了，你提出一起放风筝。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Let's fly a kite.",
+    "options": [
+      "Let's fly a kite.",
+      "Let's make a snowman.",
+      "Let's close the window.",
+      "I have a new kite."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Let's fly a kite.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-029",
+    "kind": "bContextReply",
+    "unit": 5,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想告诉朋友，风太大了，你们不能放风筝。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "It is too windy. We cannot fly a kite.",
+    "options": [
+      "It is too windy. We cannot fly a kite.",
+      "It is cold. I cannot swim.",
+      "It is sunny. We can fly a kite.",
+      "It is windy. We can read a book."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：It is too windy. We cannot fly a kite.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-030",
+    "kind": "bContextReply",
+    "unit": 5,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想问悉尼明天天气怎么样。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "What will the weather be like in Sydney tomorrow?",
+    "options": [
+      "What will the weather be like in Sydney tomorrow?",
+      "What is the weather like here today?",
+      "Where is Sydney?",
+      "When do you go to Sydney?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：What will the weather be like in Sydney tomorrow?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-031",
+    "kind": "bContextReply",
+    "unit": 6,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想问这顶帽子是谁的。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Whose hat is this?",
+    "options": [
+      "Whose hat is this?",
+      "Where is my hat?",
+      "Is it a new hat?",
+      "Can I wear my hat?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Whose hat is this?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-032",
+    "kind": "bContextReply",
+    "unit": 6,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想说“这些手套是我的”。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "These gloves are mine.",
+    "options": [
+      "These gloves are mine.",
+      "Those socks are mine.",
+      "This coat is mine.",
+      "These gloves are yours."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：These gloves are mine.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-033",
+    "kind": "bContextReply",
+    "unit": 6,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "外面很冷，你问今天能不能穿毛衣。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Can I wear my sweater today?",
+    "options": [
+      "Can I wear my sweater today?",
+      "Can I take off my coat?",
+      "Where is my sweater?",
+      "Is it a new sweater?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Can I wear my sweater today?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-034",
+    "kind": "bContextReply",
+    "unit": 6,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想问朋友喜欢哪个季节。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Which season do you like?",
+    "options": [
+      "Which season do you like?",
+      "What do you like wearing?",
+      "When is summer?",
+      "Is it cold this season?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Which season do you like?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-035",
+    "kind": "bContextReply",
+    "unit": 6,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想说“春天暖和，我们可以去公园”。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "It is warm in spring. We can go to the park.",
+    "options": [
+      "It is warm in spring. We can go to the park.",
+      "It is cold in winter. We can make a snowman.",
+      "It is hot in summer. We can swim.",
+      "It is cool in autumn. We can take a walk."
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：It is warm in spring. We can go to the park.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bContextReply-b1-036",
+    "kind": "bContextReply",
+    "unit": 6,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "你想问同学放在椅子上的袜子是不是她的。",
+    "prompt": "根据情景选择最合适的表达",
+    "skill": "Are the socks on the chair yours?",
+    "options": [
+      "Are the socks on the chair yours?",
+      "Are your socks in the room?",
+      "Whose chair is this?",
+      "Do you want a new pair of socks?"
+    ],
+    "correct": 0,
+    "explanation": "这个情景要表达：Are the socks on the chair yours?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bTrue-b1-001",
+    "kind": "bTrue",
+    "unit": 2,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "There is a pencil.",
+    "prompt": "判断句子与图片是否相符",
+    "image": {
+      "key": "pencil",
+      "alt": "题目配图"
+    },
+    "skill": "pencil",
+    "options": [
+      "√ 相符",
+      "× 不相符"
+    ],
+    "correct": 0,
+    "explanation": "图中是一支铅笔。",
+    "mediaSource": "Imagine 原创绘本插画",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bTrue-b1-002",
+    "kind": "bTrue",
+    "unit": 3,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "This is a hospital.",
+    "prompt": "判断句子与图片是否相符",
+    "image": {
+      "key": "school",
+      "alt": "题目配图"
+    },
+    "skill": "school",
+    "options": [
+      "√ 相符",
+      "× 不相符"
+    ],
+    "correct": 1,
+    "explanation": "图中是学校，不是医院。",
+    "mediaSource": "Imagine 原创绘本插画",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bTrue-b1-003",
+    "kind": "bTrue",
+    "unit": 3,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "I can see a train.",
+    "prompt": "判断句子与图片是否相符",
+    "image": {
+      "key": "train",
+      "alt": "题目配图"
+    },
+    "skill": "train",
+    "options": [
+      "√ 相符",
+      "× 不相符"
+    ],
+    "correct": 0,
+    "explanation": "图中是火车。",
+    "mediaSource": "Imagine 原创绘本插画",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bTrue-b1-004",
+    "kind": "bTrue",
+    "unit": 3,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "This is a shop.",
+    "prompt": "判断句子与图片是否相符",
+    "image": {
+      "key": "hospital",
+      "alt": "题目配图"
+    },
+    "skill": "hospital",
+    "options": [
+      "√ 相符",
+      "× 不相符"
+    ],
+    "correct": 1,
+    "explanation": "图中是医院，不是商店。",
+    "mediaSource": "Imagine 原创绘本插画",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bTrue-b1-005",
+    "kind": "bTrue",
+    "unit": 5,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "Look at the sun!",
+    "prompt": "判断句子与图片是否相符",
+    "image": {
+      "key": "sun",
+      "alt": "题目配图"
+    },
+    "skill": "sun",
+    "options": [
+      "√ 相符",
+      "× 不相符"
+    ],
+    "correct": 0,
+    "explanation": "图像对应太阳。",
+    "mediaSource": "Imagine 原创绘本插画",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bTrue-b1-006",
+    "kind": "bTrue",
+    "unit": 5,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "I have a kite.",
+    "prompt": "判断句子与图片是否相符",
+    "image": {
+      "key": "umbrella",
+      "alt": "题目配图"
+    },
+    "skill": "umbrella",
+    "options": [
+      "√ 相符",
+      "× 不相符"
+    ],
+    "correct": 1,
+    "explanation": "图里是雨伞，不是风筝。",
+    "mediaSource": "Imagine 原创绘本插画",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bTrue-b1-007",
+    "kind": "bTrue",
+    "unit": 6,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "This is a scarf.",
+    "prompt": "判断句子与图片是否相符",
+    "image": {
+      "key": "scarf",
+      "alt": "题目配图"
+    },
+    "skill": "scarf",
+    "options": [
+      "√ 相符",
+      "× 不相符"
+    ],
+    "correct": 0,
+    "explanation": "图里是围巾。",
+    "mediaSource": "Imagine 原创绘本插画",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bTrue-b1-008",
+    "kind": "bTrue",
+    "unit": 6,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "choice",
+    "text": "This is a glove.",
+    "prompt": "判断句子与图片是否相符",
+    "image": {
+      "key": "sock",
+      "alt": "题目配图"
+    },
+    "skill": "sock",
+    "options": [
+      "√ 相符",
+      "× 不相符"
+    ],
+    "correct": 1,
+    "explanation": "图中是袜子，glove 指手套。",
+    "mediaSource": "Imagine 原创绘本插画",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bFill-b1-001",
+    "kind": "bFill",
+    "unit": 2,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "I can write with this p___.",
+    "prompt": "根据图片、句子与首字母补全单词",
+    "image": {
+      "key": "pencil",
+      "alt": "题目配图"
+    },
+    "skill": "pencil",
+    "prefix": "p",
+    "correct": "pencil",
+    "explanation": "用来书写的是铅笔。",
+    "pronunciation": "pencil",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bFill-b1-002",
+    "kind": "bFill",
+    "unit": 2,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "We can kick the b___.",
+    "prompt": "根据图片、句子与首字母补全单词",
+    "image": {
+      "key": "ball",
+      "alt": "题目配图"
+    },
+    "skill": "ball",
+    "prefix": "b",
+    "correct": "ball",
+    "explanation": "kick the ball 表示踢球。",
+    "pronunciation": "ball",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bFill-b1-003",
+    "kind": "bFill",
+    "unit": 2,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "I have a new b___ to read.",
+    "prompt": "根据图片、句子与首字母补全单词",
+    "image": {
+      "key": "book",
+      "alt": "题目配图"
+    },
+    "skill": "book",
+    "prefix": "b",
+    "correct": "book",
+    "explanation": "能阅读的是书。",
+    "pronunciation": "book",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bFill-b1-004",
+    "kind": "bFill",
+    "unit": 3,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "The children go to s___ every day.",
+    "prompt": "根据图片、句子与首字母补全单词",
+    "image": {
+      "key": "school",
+      "alt": "题目配图"
+    },
+    "skill": "school",
+    "prefix": "s",
+    "correct": "school",
+    "explanation": "go to school 表示去上学。",
+    "pronunciation": "school",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bFill-b1-005",
+    "kind": "bFill",
+    "unit": 3,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "We buy milk at this s___.",
+    "prompt": "根据图片、句子与首字母补全单词",
+    "image": {
+      "key": "shop",
+      "alt": "题目配图"
+    },
+    "skill": "shop",
+    "prefix": "s",
+    "correct": "shop",
+    "explanation": "shop 指可以买东西的商店。",
+    "pronunciation": "shop",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bFill-b1-006",
+    "kind": "bFill",
+    "unit": 3,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "I wait for the b___ after school.",
+    "prompt": "根据图片、句子与首字母补全单词",
+    "image": {
+      "key": "bus",
+      "alt": "题目配图"
+    },
+    "skill": "bus",
+    "prefix": "b",
+    "correct": "bus",
+    "explanation": "wait for the bus 表示等公交车。",
+    "pronunciation": "bus",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bFill-b1-007",
+    "kind": "bFill",
+    "unit": 3,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "My dad works in a h___. He is a doctor.",
+    "prompt": "根据图片、句子与首字母补全单词",
+    "image": {
+      "key": "hospital",
+      "alt": "题目配图"
+    },
+    "skill": "hospital",
+    "prefix": "h",
+    "correct": "hospital",
+    "explanation": "医生工作的地点可为医院。",
+    "pronunciation": "hospital",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bFill-b1-008",
+    "kind": "bFill",
+    "unit": 5,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "Look! This is my k___. I can fly it.",
+    "prompt": "根据图片、句子与首字母补全单词",
+    "image": {
+      "key": "kite",
+      "alt": "题目配图"
+    },
+    "skill": "kite",
+    "prefix": "k",
+    "correct": "kite",
+    "explanation": "fly a kite 表示放风筝。",
+    "pronunciation": "kite",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bFill-b1-009",
+    "kind": "bFill",
+    "unit": 5,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "Take an u___. It will rain.",
+    "prompt": "根据图片、句子与首字母补全单词",
+    "image": {
+      "key": "umbrella",
+      "alt": "题目配图"
+    },
+    "skill": "umbrella",
+    "prefix": "u",
+    "correct": "umbrella",
+    "explanation": "下雨带雨伞。",
+    "pronunciation": "umbrella",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bFill-b1-010",
+    "kind": "bFill",
+    "unit": 5,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "Look at the s___ we made out of snow.",
+    "prompt": "根据图片、句子与首字母补全单词",
+    "image": {
+      "key": "snowman",
+      "alt": "题目配图"
+    },
+    "skill": "snowman",
+    "prefix": "s",
+    "correct": "snowman",
+    "explanation": "用雪堆的是雪人。",
+    "pronunciation": "snowman",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bFill-b1-011",
+    "kind": "bFill",
+    "unit": 6,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "This c___ will keep me warm.",
+    "prompt": "根据图片、句子与首字母补全单词",
+    "image": {
+      "key": "coat",
+      "alt": "题目配图"
+    },
+    "skill": "coat",
+    "prefix": "c",
+    "correct": "coat",
+    "explanation": "coat 指外套。",
+    "pronunciation": "coat",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bFill-b1-012",
+    "kind": "bFill",
+    "unit": 6,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "Is this warm s___ for your foot?",
+    "prompt": "根据图片、句子与首字母补全单词",
+    "image": {
+      "key": "sock",
+      "alt": "题目配图"
+    },
+    "skill": "sock",
+    "prefix": "s",
+    "correct": "sock",
+    "explanation": "sock 指袜子，穿在脚上。",
+    "pronunciation": "sock",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-001",
+    "kind": "bInitial",
+    "unit": 1,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "农民",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "farmer",
+    "prefix": "f",
+    "correct": "farmer",
+    "explanation": "农民的英文是 farmer。",
+    "pronunciation": "farmer",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-002",
+    "kind": "bInitial",
+    "unit": 1,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "护士",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "nurse",
+    "prefix": "n",
+    "correct": "nurse",
+    "explanation": "护士的英文是 nurse。",
+    "pronunciation": "nurse",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-003",
+    "kind": "bInitial",
+    "unit": 1,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "地板",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "floor",
+    "prefix": "f",
+    "correct": "floor",
+    "explanation": "地板的英文是 floor。",
+    "pronunciation": "floor",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-004",
+    "kind": "bInitial",
+    "unit": 2,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "头发（统称）",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "hair",
+    "prefix": "h",
+    "correct": "hair",
+    "explanation": "头发（统称）的英文是 hair。",
+    "pronunciation": "hair",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-005",
+    "kind": "bInitial",
+    "unit": 2,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "安静的",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "quiet",
+    "prefix": "q",
+    "correct": "quiet",
+    "explanation": "安静的的英文是 quiet。",
+    "pronunciation": "quiet",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-006",
+    "kind": "bInitial",
+    "unit": 2,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "强壮的",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "strong",
+    "prefix": "s",
+    "correct": "strong",
+    "explanation": "强壮的的英文是 strong。",
+    "pronunciation": "strong",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-007",
+    "kind": "bInitial",
+    "unit": 3,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "公园",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "park",
+    "prefix": "p",
+    "correct": "park",
+    "explanation": "公园的英文是 park。",
+    "pronunciation": "park",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-008",
+    "kind": "bInitial",
+    "unit": 3,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "医院",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "hospital",
+    "prefix": "h",
+    "correct": "hospital",
+    "explanation": "医院的英文是 hospital。",
+    "pronunciation": "hospital",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-009",
+    "kind": "bInitial",
+    "unit": 3,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "故事（单数）",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "story",
+    "prefix": "s",
+    "correct": "story",
+    "explanation": "故事（单数）的英文是 story。",
+    "pronunciation": "story",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-010",
+    "kind": "bInitial",
+    "unit": 3,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "下午",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "afternoon",
+    "prefix": "a",
+    "correct": "afternoon",
+    "explanation": "下午的英文是 afternoon。",
+    "pronunciation": "afternoon",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-011",
+    "kind": "bInitial",
+    "unit": 4,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "司机",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "driver",
+    "prefix": "d",
+    "correct": "driver",
+    "explanation": "司机的英文是 driver。",
+    "pronunciation": "driver",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-012",
+    "kind": "bInitial",
+    "unit": 4,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "清洁工",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "cleaner",
+    "prefix": "c",
+    "correct": "cleaner",
+    "explanation": "清洁工的英文是 cleaner。",
+    "pronunciation": "cleaner",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-013",
+    "kind": "bInitial",
+    "unit": 5,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "晴朗的",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "sunny",
+    "prefix": "s",
+    "correct": "sunny",
+    "explanation": "晴朗的的英文是 sunny。",
+    "pronunciation": "sunny",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-014",
+    "kind": "bInitial",
+    "unit": 5,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "有风的",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "windy",
+    "prefix": "w",
+    "correct": "windy",
+    "explanation": "有风的的英文是 windy。",
+    "pronunciation": "windy",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-015",
+    "kind": "bInitial",
+    "unit": 6,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "毛衣",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "sweater",
+    "prefix": "s",
+    "correct": "sweater",
+    "explanation": "毛衣的英文是 sweater。",
+    "pronunciation": "sweater",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bInitial-b1-016",
+    "kind": "bInitial",
+    "unit": 6,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "spelling",
+    "text": "冬天",
+    "prompt": "根据中文及首字母补全单词",
+    "skill": "winter",
+    "prefix": "w",
+    "correct": "winter",
+    "explanation": "冬天的英文是 winter。",
+    "pronunciation": "winter",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bOrder-b1-001",
+    "kind": "bOrder",
+    "unit": 1,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "房间",
+    "prompt": "把字母排成单词",
+    "skill": "room",
+    "tokens": [
+      "o",
+      "o",
+      "m"
+    ],
+    "correct": [
+      "o",
+      "o",
+      "m"
+    ],
+    "explanation": "房间 · room",
+    "prefix": "r",
+    "pronunciation": "room",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bOrder-b1-002",
+    "kind": "bOrder",
+    "unit": 1,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "扫",
+    "prompt": "把字母排成单词",
+    "skill": "sweep",
+    "tokens": [
+      "s",
+      "w",
+      "e",
+      "e",
+      "p"
+    ],
+    "correct": [
+      "s",
+      "w",
+      "e",
+      "e",
+      "p"
+    ],
+    "explanation": "扫 · sweep",
+    "pronunciation": "sweep",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bOrder-b1-003",
+    "kind": "bOrder",
+    "unit": 2,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "最好的",
+    "prompt": "把字母排成单词",
+    "skill": "best",
+    "tokens": [
+      "b",
+      "e",
+      "s",
+      "t"
+    ],
+    "correct": [
+      "b",
+      "e",
+      "s",
+      "t"
+    ],
+    "explanation": "最好的 · best",
+    "pronunciation": "best",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bOrder-b1-004",
+    "kind": "bOrder",
+    "unit": 3,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "照片",
+    "prompt": "把字母排成单词",
+    "skill": "photo",
+    "tokens": [
+      "h",
+      "o",
+      "t",
+      "o"
+    ],
+    "correct": [
+      "h",
+      "o",
+      "t",
+      "o"
+    ],
+    "explanation": "照片 · photo",
+    "prefix": "p",
+    "pronunciation": "photo",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bOrder-b1-005",
+    "kind": "bOrder",
+    "unit": 3,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "图书馆",
+    "prompt": "把字母排成单词",
+    "skill": "library",
+    "tokens": [
+      "i",
+      "b",
+      "r",
+      "a",
+      "r",
+      "y"
+    ],
+    "correct": [
+      "i",
+      "b",
+      "r",
+      "a",
+      "r",
+      "y"
+    ],
+    "explanation": "图书馆 · library",
+    "prefix": "l",
+    "pronunciation": "library",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bOrder-b1-006",
+    "kind": "bOrder",
+    "unit": 4,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "司机",
+    "prompt": "把字母排成单词",
+    "skill": "driver",
+    "tokens": [
+      "d",
+      "r",
+      "i",
+      "v",
+      "e",
+      "r"
+    ],
+    "correct": [
+      "d",
+      "r",
+      "i",
+      "v",
+      "e",
+      "r"
+    ],
+    "explanation": "司机 · driver",
+    "pronunciation": "driver",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bOrder-b1-007",
+    "kind": "bOrder",
+    "unit": 5,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "多云的",
+    "prompt": "把字母排成单词",
+    "skill": "cloudy",
+    "tokens": [
+      "l",
+      "o",
+      "u",
+      "d",
+      "y"
+    ],
+    "correct": [
+      "l",
+      "o",
+      "u",
+      "d",
+      "y"
+    ],
+    "explanation": "多云的 · cloudy",
+    "prefix": "c",
+    "pronunciation": "cloudy",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bOrder-b1-008",
+    "kind": "bOrder",
+    "unit": 6,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "秋天",
+    "prompt": "把字母排成单词",
+    "skill": "autumn",
+    "tokens": [
+      "u",
+      "t",
+      "u",
+      "m",
+      "n"
+    ],
+    "correct": [
+      "u",
+      "t",
+      "u",
+      "m",
+      "n"
+    ],
+    "explanation": "秋天 · autumn",
+    "prefix": "a",
+    "pronunciation": "autumn",
+    "mediaSource": "Piper Cori 预生成英式语音",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-001",
+    "kind": "bSentence",
+    "unit": 1,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "这是我妈妈。",
+    "prompt": "把词块排成句子",
+    "skill": "This is my mum.",
+    "tokens": [
+      "This",
+      "is",
+      "my",
+      "mum",
+      "."
+    ],
+    "correct": [
+      "This",
+      "is",
+      "my",
+      "mum",
+      "."
+    ],
+    "explanation": "这是我妈妈。 · This is my mum.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-002",
+    "kind": "bSentence",
+    "unit": 1,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "你爸爸是做什么工作的？",
+    "prompt": "把词块排成句子",
+    "skill": "What does your father do?",
+    "tokens": [
+      "What",
+      "does",
+      "your",
+      "father",
+      "do",
+      "?"
+    ],
+    "correct": [
+      "What",
+      "does",
+      "your",
+      "father",
+      "do",
+      "?"
+    ],
+    "explanation": "你爸爸是做什么工作的？ · What does your father do?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-003",
+    "kind": "bSentence",
+    "unit": 1,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "你会扫地吗？",
+    "prompt": "把词块排成句子",
+    "skill": "Can you sweep the floor?",
+    "tokens": [
+      "Can",
+      "you",
+      "sweep",
+      "the",
+      "floor",
+      "?"
+    ],
+    "correct": [
+      "Can",
+      "you",
+      "sweep",
+      "the",
+      "floor",
+      "?"
+    ],
+    "explanation": "你会扫地吗？ · Can you sweep the floor?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-004",
+    "kind": "bSentence",
+    "unit": 2,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "他是我最好的朋友。",
+    "prompt": "把词块排成句子",
+    "skill": "He is my best friend.",
+    "tokens": [
+      "He",
+      "is",
+      "my",
+      "best",
+      "friend",
+      "."
+    ],
+    "correct": [
+      "He",
+      "is",
+      "my",
+      "best",
+      "friend",
+      "."
+    ],
+    "explanation": "他是我最好的朋友。 · He is my best friend.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-005",
+    "kind": "bSentence",
+    "unit": 2,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "她留着长发。",
+    "prompt": "把词块排成句子",
+    "skill": "She has long hair.",
+    "tokens": [
+      "She",
+      "has",
+      "long",
+      "hair",
+      "."
+    ],
+    "correct": [
+      "She",
+      "has",
+      "long",
+      "hair",
+      "."
+    ],
+    "explanation": "她留着长发。 · She has long hair.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-006",
+    "kind": "bSentence",
+    "unit": 2,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "你喜欢篮球吗？",
+    "prompt": "把词块排成句子",
+    "skill": "Do you like basketball?",
+    "tokens": [
+      "Do",
+      "you",
+      "like",
+      "basketball",
+      "?"
+    ],
+    "correct": [
+      "Do",
+      "you",
+      "like",
+      "basketball",
+      "?"
+    ],
+    "explanation": "你喜欢篮球吗？ · Do you like basketball?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-007",
+    "kind": "bSentence",
+    "unit": 2,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "你的朋友喜欢做什么？",
+    "prompt": "把词块排成句子",
+    "skill": "What does your friend like doing?",
+    "tokens": [
+      "What",
+      "does",
+      "your",
+      "friend",
+      "like",
+      "doing",
+      "?"
+    ],
+    "correct": [
+      "What",
+      "does",
+      "your",
+      "friend",
+      "like",
+      "doing",
+      "?"
+    ],
+    "explanation": "你的朋友喜欢做什么？ · What does your friend like doing?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-008",
+    "kind": "bSentence",
+    "unit": 3,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "有一个公园。",
+    "prompt": "把词块排成句子",
+    "skill": "There is a park.",
+    "tokens": [
+      "There",
+      "is",
+      "a",
+      "park",
+      "."
+    ],
+    "correct": [
+      "There",
+      "is",
+      "a",
+      "park",
+      "."
+    ],
+    "explanation": "有一个公园。 · There is a park.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-009",
+    "kind": "bSentence",
+    "unit": 3,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "有两家商店。",
+    "prompt": "把词块排成句子",
+    "skill": "There are two shops.",
+    "tokens": [
+      "There",
+      "are",
+      "two",
+      "shops",
+      "."
+    ],
+    "correct": [
+      "There",
+      "are",
+      "two",
+      "shops",
+      "."
+    ],
+    "explanation": "有两家商店。 · There are two shops.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-010",
+    "kind": "bSentence",
+    "unit": 3,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "公交车站在哪里？",
+    "prompt": "把词块排成句子",
+    "skill": "Where is the bus stop?",
+    "tokens": [
+      "Where",
+      "is",
+      "the",
+      "bus",
+      "stop",
+      "?"
+    ],
+    "correct": [
+      "Where",
+      "is",
+      "the",
+      "bus",
+      "stop",
+      "?"
+    ],
+    "explanation": "公交车站在哪里？ · Where is the bus stop?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-011",
+    "kind": "bSentence",
+    "unit": 3,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "这附近有医院吗？",
+    "prompt": "把词块排成句子",
+    "skill": "Is there a hospital near here?",
+    "tokens": [
+      "Is",
+      "there",
+      "a",
+      "hospital",
+      "near",
+      "here",
+      "?"
+    ],
+    "correct": [
+      "Is",
+      "there",
+      "a",
+      "hospital",
+      "near",
+      "here",
+      "?"
+    ],
+    "explanation": "这附近有医院吗？ · Is there a hospital near here?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-012",
+    "kind": "bSentence",
+    "unit": 4,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "清洁工正在扫地。",
+    "prompt": "把词块排成句子",
+    "skill": "The cleaner is sweeping the floor.",
+    "tokens": [
+      "The",
+      "cleaner",
+      "is",
+      "sweeping",
+      "the",
+      "floor",
+      "."
+    ],
+    "correct": [
+      "The",
+      "cleaner",
+      "is",
+      "sweeping",
+      "the",
+      "floor",
+      "."
+    ],
+    "explanation": "清洁工正在扫地。 · The cleaner is sweeping the floor.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-013",
+    "kind": "bSentence",
+    "unit": 4,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "我哥哥正在整理他的床铺。",
+    "prompt": "把词块排成句子",
+    "skill": "My brother is making his bed.",
+    "tokens": [
+      "My",
+      "brother",
+      "is",
+      "making",
+      "his",
+      "bed",
+      "."
+    ],
+    "correct": [
+      "My",
+      "brother",
+      "is",
+      "making",
+      "his",
+      "bed",
+      "."
+    ],
+    "explanation": "我哥哥正在整理他的床铺。 · My brother is making his bed.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-014",
+    "kind": "bSentence",
+    "unit": 4,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "为什么这项工作很重要？",
+    "prompt": "把词块排成句子",
+    "skill": "Why is this job important?",
+    "tokens": [
+      "Why",
+      "is",
+      "this",
+      "job",
+      "important",
+      "?"
+    ],
+    "correct": [
+      "Why",
+      "is",
+      "this",
+      "job",
+      "important",
+      "?"
+    ],
+    "explanation": "为什么这项工作很重要？ · Why is this job important?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-015",
+    "kind": "bSentence",
+    "unit": 5,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "今天晴朗。",
+    "prompt": "把词块排成句子",
+    "skill": "It is sunny today.",
+    "tokens": [
+      "It",
+      "is",
+      "sunny",
+      "today",
+      "."
+    ],
+    "correct": [
+      "It",
+      "is",
+      "sunny",
+      "today",
+      "."
+    ],
+    "explanation": "今天晴朗。 · It is sunny today.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-016",
+    "kind": "bSentence",
+    "unit": 5,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "我可以跟你妈妈通话吗？",
+    "prompt": "把词块排成句子",
+    "skill": "May I speak to your mum?",
+    "tokens": [
+      "May",
+      "I",
+      "speak",
+      "to",
+      "your",
+      "mum",
+      "?"
+    ],
+    "correct": [
+      "May",
+      "I",
+      "speak",
+      "to",
+      "your",
+      "mum",
+      "?"
+    ],
+    "explanation": "我可以跟你妈妈通话吗？ · May I speak to your mum?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-017",
+    "kind": "bSentence",
+    "unit": 5,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "我们可以放风筝。",
+    "prompt": "把词块排成句子",
+    "skill": "We can fly a kite.",
+    "tokens": [
+      "We",
+      "can",
+      "fly",
+      "a",
+      "kite",
+      "."
+    ],
+    "correct": [
+      "We",
+      "can",
+      "fly",
+      "a",
+      "kite",
+      "."
+    ],
+    "explanation": "我们可以放风筝。 · We can fly a kite.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-018",
+    "kind": "bSentence",
+    "unit": 6,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "这些袜子是我的。",
+    "prompt": "把词块排成句子",
+    "skill": "These socks are mine.",
+    "tokens": [
+      "These",
+      "socks",
+      "are",
+      "mine",
+      "."
+    ],
+    "correct": [
+      "These",
+      "socks",
+      "are",
+      "mine",
+      "."
+    ],
+    "explanation": "这些袜子是我的。 · These socks are mine.",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-019",
+    "kind": "bSentence",
+    "unit": 6,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "这是谁的衬衫？",
+    "prompt": "把词块排成句子",
+    "skill": "Whose shirt is this?",
+    "tokens": [
+      "Whose",
+      "shirt",
+      "is",
+      "this",
+      "?"
+    ],
+    "correct": [
+      "Whose",
+      "shirt",
+      "is",
+      "this",
+      "?"
+    ],
+    "explanation": "这是谁的衬衫？ · Whose shirt is this?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bSentence-b1-020",
+    "kind": "bSentence",
+    "unit": 6,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "order",
+    "text": "你喜欢哪个季节？",
+    "prompt": "把词块排成句子",
+    "skill": "Which season do you like?",
+    "tokens": [
+      "Which",
+      "season",
+      "do",
+      "you",
+      "like",
+      "?"
+    ],
+    "correct": [
+      "Which",
+      "season",
+      "do",
+      "you",
+      "like",
+      "?"
+    ],
+    "explanation": "你喜欢哪个季节？ · Which season do you like?",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDialogue-b1-001",
+    "kind": "bDialogue",
+    "unit": 1,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "dialogue",
+    "prompt": "为每处空白选择合适的答句",
+    "skill": "Who is she?",
+    "lines": [
+      "A: Who is she?",
+      "B: ___",
+      "A: What does she do?",
+      "B: ___",
+      "A: Where does she work?",
+      "B: ___"
+    ],
+    "options": [
+      "She is my sister.",
+      "She is a nurse.",
+      "She works in a hospital.",
+      "The window is open."
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "先答身份，再答职业，最后答工作地点。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDialogue-b1-002",
+    "kind": "bDialogue",
+    "unit": 2,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "dialogue",
+    "prompt": "为每处空白选择合适的答句",
+    "skill": "What is your friend's name?",
+    "lines": [
+      "A: What is your friend's name?",
+      "B: ___",
+      "A: Does he like football?",
+      "B: ___",
+      "A: Can he play with us today?",
+      "B: ___"
+    ],
+    "options": [
+      "His name is Ben.",
+      "Yes, he does.",
+      "Yes, he can.",
+      "This is his book."
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "姓名用 His name is，两个一般疑问句分别用 does 和 can 回答。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDialogue-b1-003",
+    "kind": "bDialogue",
+    "unit": 2,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "dialogue",
+    "prompt": "为每处空白选择合适的答句",
+    "skill": "Who is the girl with long hair?",
+    "lines": [
+      "A: Who is the girl with long hair?",
+      "B: ___",
+      "A: What does she like doing?",
+      "B: ___",
+      "A: Does she read every day?",
+      "B: ___"
+    ],
+    "options": [
+      "She is Jenny.",
+      "She likes reading stories.",
+      "Yes, she does.",
+      "No, I cannot."
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Who 问人；like doing 问爱好；Does she 用 does 回答。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDialogue-b1-004",
+    "kind": "bDialogue",
+    "unit": 3,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "dialogue",
+    "prompt": "为每处空白选择合适的答句",
+    "skill": "How many parks are there near here?",
+    "lines": [
+      "A: How many parks are there near here?",
+      "B: ___",
+      "A: Is the new park far?",
+      "B: ___",
+      "A: Can we walk there?",
+      "B: ___"
+    ],
+    "options": [
+      "There are two.",
+      "No, it is very near.",
+      "Yes, we can walk there.",
+      "I have two books."
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "先答数量，再答远近，再回答能不能走去。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDialogue-b1-005",
+    "kind": "bDialogue",
+    "unit": 3,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "dialogue",
+    "prompt": "为每处空白选择合适的答句",
+    "skill": "Where is the shop?",
+    "lines": [
+      "A: Where is the shop?",
+      "B: ___",
+      "A: What can we buy there?",
+      "B: ___",
+      "A: When does it open?",
+      "B: ___"
+    ],
+    "options": [
+      "It is next to the bus stop.",
+      "We can buy bread.",
+      "It opens at nine o'clock.",
+      "It is a small book."
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "三个疑问词分别问地点、可买的东西和时间。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDialogue-b1-006",
+    "kind": "bDialogue",
+    "unit": 4,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "dialogue",
+    "prompt": "为每处空白选择合适的答句",
+    "skill": "Who is the man in the shop?",
+    "lines": [
+      "A: Who is the man in the shop?",
+      "B: ___",
+      "A: What is he doing?",
+      "B: ___",
+      "A: Why does he need help?",
+      "B: ___"
+    ],
+    "options": [
+      "He is my neighbour.",
+      "He is carrying two boxes.",
+      "Because the boxes are heavy.",
+      "He was in the park yesterday."
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "先答人是谁，然后答正在做什么及原因。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDialogue-b1-007",
+    "kind": "bDialogue",
+    "unit": 5,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "dialogue",
+    "prompt": "为每处空白选择合适的答句",
+    "skill": "May I speak to Sam?",
+    "lines": [
+      "A: May I speak to Sam?",
+      "B: ___",
+      "A: What is the weather like there?",
+      "B: ___",
+      "A: Can you go out now?",
+      "B: ___"
+    ],
+    "options": [
+      "This is Sam speaking.",
+      "It is raining hard.",
+      "No, I cannot go out now.",
+      "Whose coat is that?"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "先说电话中自己的身份，再描述天气并回答请求。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDialogue-b1-008",
+    "kind": "bDialogue",
+    "unit": 6,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "dialogue",
+    "prompt": "为每处空白选择合适的答句",
+    "skill": "Whose socks are these?",
+    "lines": [
+      "A: Whose socks are these?",
+      "B: ___",
+      "A: Are they new?",
+      "B: ___",
+      "A: Can I wear them today?",
+      "B: ___"
+    ],
+    "options": [
+      "They are mine.",
+      "Yes, they are new.",
+      "No, you cannot wear them today.",
+      "It will snow tomorrow."
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "先回答归属，再回答是否新，最后回答是否可穿。",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDrag-b1-001",
+    "kind": "bDrag",
+    "unit": 2,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "pairs",
+    "prompt": "把单词和对应图片配对",
+    "skill": "book / pencil / kite",
+    "terms": [
+      "book",
+      "pencil",
+      "kite"
+    ],
+    "targets": [
+      {
+        "key": "book",
+        "alt": "题目配图"
+      },
+      {
+        "key": "pencil",
+        "alt": "题目配图"
+      },
+      {
+        "key": "kite",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "book = 书；pencil = 铅笔；kite = 风筝。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bdrag-b1-001",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDrag-b1-002",
+    "kind": "bDrag",
+    "unit": 2,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "pairs",
+    "prompt": "把单词和对应图片配对",
+    "skill": "ball / kite / pencil",
+    "terms": [
+      "ball",
+      "kite",
+      "pencil"
+    ],
+    "targets": [
+      {
+        "key": "ball",
+        "alt": "题目配图"
+      },
+      {
+        "key": "kite",
+        "alt": "题目配图"
+      },
+      {
+        "key": "pencil",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "ball = 球；kite = 风筝；pencil = 铅笔。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bdrag-b1-002",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDrag-b1-003",
+    "kind": "bDrag",
+    "unit": 3,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "pairs",
+    "prompt": "把单词和对应图片配对",
+    "skill": "bus / bike / car",
+    "terms": [
+      "bus",
+      "bike",
+      "car"
+    ],
+    "targets": [
+      {
+        "key": "bus",
+        "alt": "题目配图"
+      },
+      {
+        "key": "bike",
+        "alt": "题目配图"
+      },
+      {
+        "key": "car",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "bus = 公共汽车；bike = 自行车；car = 汽车。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bdrag-b1-003",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDrag-b1-004",
+    "kind": "bDrag",
+    "unit": 3,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "pairs",
+    "prompt": "把单词和对应图片配对",
+    "skill": "school / hospital / shop",
+    "terms": [
+      "school",
+      "hospital",
+      "shop"
+    ],
+    "targets": [
+      {
+        "key": "school",
+        "alt": "题目配图"
+      },
+      {
+        "key": "hospital",
+        "alt": "题目配图"
+      },
+      {
+        "key": "shop",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "school = 学校；hospital = 医院；shop = 商店。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bdrag-b1-004",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDrag-b1-005",
+    "kind": "bDrag",
+    "unit": 3,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "pairs",
+    "prompt": "把单词和对应图片配对",
+    "skill": "train / bus / hospital / school",
+    "terms": [
+      "train",
+      "bus",
+      "hospital",
+      "school"
+    ],
+    "targets": [
+      {
+        "key": "train",
+        "alt": "题目配图"
+      },
+      {
+        "key": "bus",
+        "alt": "题目配图"
+      },
+      {
+        "key": "hospital",
+        "alt": "题目配图"
+      },
+      {
+        "key": "school",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "train = 火车；bus = 公共汽车；hospital = 医院；school = 学校。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bdrag-b1-005",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDrag-b1-006",
+    "kind": "bDrag",
+    "unit": 5,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "pairs",
+    "prompt": "把单词和对应图片配对",
+    "skill": "sun / cloud / snow",
+    "terms": [
+      "sun",
+      "cloud",
+      "snow"
+    ],
+    "targets": [
+      {
+        "key": "sun",
+        "alt": "题目配图"
+      },
+      {
+        "key": "cloud",
+        "alt": "题目配图"
+      },
+      {
+        "key": "snow",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "sun = 太阳；cloud = 云；snow = 雪。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bdrag-b1-006",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDrag-b1-007",
+    "kind": "bDrag",
+    "unit": 5,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "pairs",
+    "prompt": "把单词和对应图片配对",
+    "skill": "kite / umbrella / snowman",
+    "terms": [
+      "kite",
+      "umbrella",
+      "snowman"
+    ],
+    "targets": [
+      {
+        "key": "kite",
+        "alt": "题目配图"
+      },
+      {
+        "key": "umbrella",
+        "alt": "题目配图"
+      },
+      {
+        "key": "snowman",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "kite = 风筝；umbrella = 雨伞；snowman = 雪人。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bdrag-b1-007",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDrag-b1-008",
+    "kind": "bDrag",
+    "unit": 6,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "pairs",
+    "prompt": "把单词和对应图片配对",
+    "skill": "coat / hat / shirt",
+    "terms": [
+      "coat",
+      "hat",
+      "shirt"
+    ],
+    "targets": [
+      {
+        "key": "coat",
+        "alt": "题目配图"
+      },
+      {
+        "key": "hat",
+        "alt": "题目配图"
+      },
+      {
+        "key": "shirt",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "coat = 外套；hat = 帽子；shirt = 衬衫。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bdrag-b1-008",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDrag-b1-009",
+    "kind": "bDrag",
+    "unit": 6,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "pairs",
+    "prompt": "把单词和对应图片配对",
+    "skill": "shoe / sock / scarf",
+    "terms": [
+      "shoe",
+      "sock",
+      "scarf"
+    ],
+    "targets": [
+      {
+        "key": "shoe",
+        "alt": "题目配图"
+      },
+      {
+        "key": "sock",
+        "alt": "题目配图"
+      },
+      {
+        "key": "scarf",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "shoe = 鞋；sock = 袜子；scarf = 围巾。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bdrag-b1-009",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bDrag-b1-010",
+    "kind": "bDrag",
+    "unit": 6,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "pairs",
+    "prompt": "把单词和对应图片配对",
+    "skill": "coat / shirt / sock / scarf",
+    "terms": [
+      "coat",
+      "shirt",
+      "sock",
+      "scarf"
+    ],
+    "targets": [
+      {
+        "key": "coat",
+        "alt": "题目配图"
+      },
+      {
+        "key": "shirt",
+        "alt": "题目配图"
+      },
+      {
+        "key": "sock",
+        "alt": "题目配图"
+      },
+      {
+        "key": "scarf",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "coat = 外套；shirt = 衬衫；sock = 袜子；scarf = 围巾。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bdrag-b1-010",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bMatch-b1-001",
+    "kind": "bMatch",
+    "unit": 2,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "match",
+    "prompt": "把单词和对应图片配对",
+    "skill": "pencil / book / ball",
+    "terms": [
+      "pencil",
+      "book",
+      "ball"
+    ],
+    "targets": [
+      {
+        "key": "pencil",
+        "alt": "题目配图"
+      },
+      {
+        "key": "book",
+        "alt": "题目配图"
+      },
+      {
+        "key": "ball",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "pencil = 铅笔；book = 书；ball = 球。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bmatch-b1-001",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bMatch-b1-002",
+    "kind": "bMatch",
+    "unit": 2,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "match",
+    "prompt": "把单词和对应图片配对",
+    "skill": "ball / kite / book",
+    "terms": [
+      "ball",
+      "kite",
+      "book"
+    ],
+    "targets": [
+      {
+        "key": "ball",
+        "alt": "题目配图"
+      },
+      {
+        "key": "kite",
+        "alt": "题目配图"
+      },
+      {
+        "key": "book",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "ball = 球；kite = 风筝；book = 书。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bmatch-b1-002",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bMatch-b1-003",
+    "kind": "bMatch",
+    "unit": 3,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "match",
+    "prompt": "把单词和对应图片配对",
+    "skill": "car / train / bike",
+    "terms": [
+      "car",
+      "train",
+      "bike"
+    ],
+    "targets": [
+      {
+        "key": "car",
+        "alt": "题目配图"
+      },
+      {
+        "key": "train",
+        "alt": "题目配图"
+      },
+      {
+        "key": "bike",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "car = 汽车；train = 火车；bike = 自行车。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bmatch-b1-003",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bMatch-b1-004",
+    "kind": "bMatch",
+    "unit": 3,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "match",
+    "prompt": "把单词和对应图片配对",
+    "skill": "hospital / school / bus",
+    "terms": [
+      "hospital",
+      "school",
+      "bus"
+    ],
+    "targets": [
+      {
+        "key": "hospital",
+        "alt": "题目配图"
+      },
+      {
+        "key": "school",
+        "alt": "题目配图"
+      },
+      {
+        "key": "bus",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "hospital = 医院；school = 学校；bus = 公共汽车。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bmatch-b1-004",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bMatch-b1-005",
+    "kind": "bMatch",
+    "unit": 3,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "match",
+    "prompt": "把单词和对应图片配对",
+    "skill": "shop / hospital / bike / car",
+    "terms": [
+      "shop",
+      "hospital",
+      "bike",
+      "car"
+    ],
+    "targets": [
+      {
+        "key": "shop",
+        "alt": "题目配图"
+      },
+      {
+        "key": "hospital",
+        "alt": "题目配图"
+      },
+      {
+        "key": "bike",
+        "alt": "题目配图"
+      },
+      {
+        "key": "car",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "shop = 商店；hospital = 医院；bike = 自行车；car = 汽车。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bmatch-b1-005",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bMatch-b1-006",
+    "kind": "bMatch",
+    "unit": 5,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "match",
+    "prompt": "把单词和对应图片配对",
+    "skill": "sun / snowman / umbrella",
+    "terms": [
+      "sun",
+      "snowman",
+      "umbrella"
+    ],
+    "targets": [
+      {
+        "key": "sun",
+        "alt": "题目配图"
+      },
+      {
+        "key": "snowman",
+        "alt": "题目配图"
+      },
+      {
+        "key": "umbrella",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "sun = 太阳；snowman = 雪人；umbrella = 雨伞。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bmatch-b1-006",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bMatch-b1-007",
+    "kind": "bMatch",
+    "unit": 5,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "match",
+    "prompt": "把单词和对应图片配对",
+    "skill": "cloud / kite / snow",
+    "terms": [
+      "cloud",
+      "kite",
+      "snow"
+    ],
+    "targets": [
+      {
+        "key": "cloud",
+        "alt": "题目配图"
+      },
+      {
+        "key": "kite",
+        "alt": "题目配图"
+      },
+      {
+        "key": "snow",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "cloud = 云；kite = 风筝；snow = 雪。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bmatch-b1-007",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bMatch-b1-008",
+    "kind": "bMatch",
+    "unit": 6,
+    "level": 0,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "match",
+    "prompt": "把单词和对应图片配对",
+    "skill": "shoe / hat / sock",
+    "terms": [
+      "shoe",
+      "hat",
+      "sock"
+    ],
+    "targets": [
+      {
+        "key": "shoe",
+        "alt": "题目配图"
+      },
+      {
+        "key": "hat",
+        "alt": "题目配图"
+      },
+      {
+        "key": "sock",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "shoe = 鞋；hat = 帽子；sock = 袜子。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bmatch-b1-008",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bMatch-b1-009",
+    "kind": "bMatch",
+    "unit": 6,
+    "level": 1,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "match",
+    "prompt": "把单词和对应图片配对",
+    "skill": "coat / scarf / shoe",
+    "terms": [
+      "coat",
+      "scarf",
+      "shoe"
+    ],
+    "targets": [
+      {
+        "key": "coat",
+        "alt": "题目配图"
+      },
+      {
+        "key": "scarf",
+        "alt": "题目配图"
+      },
+      {
+        "key": "shoe",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "coat = 外套；scarf = 围巾；shoe = 鞋。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bmatch-b1-009",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
+  },
+  {
+    "id": "bMatch-b1-010",
+    "kind": "bMatch",
+    "unit": 6,
+    "level": 2,
+    "version": 2,
+    "range": "curriculum",
+    "approval": "approved",
+    "mode": "match",
+    "prompt": "把单词和对应图片配对",
+    "skill": "shirt / hat / sock / coat",
+    "terms": [
+      "shirt",
+      "hat",
+      "sock",
+      "coat"
+    ],
+    "targets": [
+      {
+        "key": "shirt",
+        "alt": "题目配图"
+      },
+      {
+        "key": "hat",
+        "alt": "题目配图"
+      },
+      {
+        "key": "sock",
+        "alt": "题目配图"
+      },
+      {
+        "key": "coat",
+        "alt": "题目配图"
+      }
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "shirt = 衬衫；hat = 帽子；sock = 袜子；coat = 外套。",
+    "mediaSource": "Imagine 原创绘本插画；音频为 Piper Cori 预生成英式语音",
+    "pronunciation": "pair-bmatch-b1-010",
+    "curriculumId": "PEP-9787107389320-4A-2025",
+    "reviewRef": "reviews/2026-12-08-b-first-batch.json"
   }
 ]

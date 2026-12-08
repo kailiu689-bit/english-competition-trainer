@@ -1,0 +1,2546 @@
+{
+  "reviewedAt": "2026-12-08",
+  "scope": {
+    "bAudioWord": 24,
+    "bAudioReply": 19,
+    "bAudioImage": 15,
+    "bContextReply": 36,
+    "bHotspot": 14,
+    "bTrue": 8,
+    "bFill": 12,
+    "bInitial": 16,
+    "bOrder": 8,
+    "bSentence": 20,
+    "bDialogue": 8,
+    "bDrag": 10,
+    "bMatch": 10
+  },
+  "items": [
+    {
+      "id": "bAudioWord-b1-001",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Nurse.",
+      "answer": 0,
+      "rationale": "nurse 的意思是护士。",
+      "images": [],
+      "audioDuration": 1.118549
+    },
+    {
+      "id": "bAudioWord-b1-002",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Room.",
+      "answer": 0,
+      "rationale": "room 的意思是房间。",
+      "images": [],
+      "audioDuration": 1.048889
+    },
+    {
+      "id": "bAudioWord-b1-003",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Tired.",
+      "answer": 0,
+      "rationale": "tired 的意思是疲倦的。",
+      "images": [],
+      "audioDuration": 1.177642
+    },
+    {
+      "id": "bAudioWord-b1-004",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Floor.",
+      "answer": 0,
+      "rationale": "英式 floor 与 four 同音，替换干扰项为 farm，保留原录音。",
+      "images": [],
+      "audioDuration": 1.141769
+    },
+    {
+      "id": "bAudioWord-b1-005",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Hair.",
+      "answer": 0,
+      "rationale": "hair 的意思是头发。",
+      "images": [],
+      "audioDuration": 1.095329
+    },
+    {
+      "id": "bAudioWord-b1-006",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Kind.",
+      "answer": 0,
+      "rationale": "kind 的意思是友善的。",
+      "images": [],
+      "audioDuration": 1.106939
+    },
+    {
+      "id": "bAudioWord-b1-007",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Quiet.",
+      "answer": 0,
+      "rationale": "quiet 的意思是安静的。",
+      "images": [],
+      "audioDuration": 1.188209
+    },
+    {
+      "id": "bAudioWord-b1-008",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Always.",
+      "answer": 0,
+      "rationale": "always 的意思是总是。",
+      "images": [],
+      "audioDuration": 1.269478
+    },
+    {
+      "id": "bAudioWord-b1-009",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Park.",
+      "answer": 0,
+      "rationale": "park 的意思是公园。",
+      "images": [],
+      "audioDuration": 1.118549
+    },
+    {
+      "id": "bAudioWord-b1-010",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Walk.",
+      "answer": 0,
+      "rationale": "walk 的意思是步行。",
+      "images": [],
+      "audioDuration": 1.060499
+    },
+    {
+      "id": "bAudioWord-b1-011",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Sport.",
+      "answer": 0,
+      "rationale": "sport 的意思是运动。",
+      "images": [],
+      "audioDuration": 1.177642
+    },
+    {
+      "id": "bAudioWord-b1-012",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Afternoon.",
+      "answer": 0,
+      "rationale": "afternoon 的意思是下午。",
+      "images": [],
+      "audioDuration": 1.350748
+    },
+    {
+      "id": "bAudioWord-b1-013",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Cook.",
+      "answer": 0,
+      "rationale": "cook 的意思是厨师。",
+      "images": [],
+      "audioDuration": 1.106939
+    },
+    {
+      "id": "bAudioWord-b1-014",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Driver.",
+      "answer": 0,
+      "rationale": "driver 的意思是司机。",
+      "images": [],
+      "audioDuration": 1.304308
+    },
+    {
+      "id": "bAudioWord-b1-015",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Cleaner.",
+      "answer": 0,
+      "rationale": "cleaner 的意思是清洁工。",
+      "images": [],
+      "audioDuration": 1.257868
+    },
+    {
+      "id": "bAudioWord-b1-016",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Firefighter.",
+      "answer": 0,
+      "rationale": "firefighter 的意思是消防员。",
+      "images": [],
+      "audioDuration": 1.536508
+    },
+    {
+      "id": "bAudioWord-b1-017",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Rain.",
+      "answer": 0,
+      "rationale": "rain 的意思是雨。",
+      "images": [],
+      "audioDuration": 1.106939
+    },
+    {
+      "id": "bAudioWord-b1-018",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Windy.",
+      "answer": 0,
+      "rationale": "windy 的意思是有风的。",
+      "images": [],
+      "audioDuration": 1.269478
+    },
+    {
+      "id": "bAudioWord-b1-019",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Fly.",
+      "answer": 0,
+      "rationale": "fly 的意思是飞；放飞。",
+      "images": [],
+      "audioDuration": 1.118549
+    },
+    {
+      "id": "bAudioWord-b1-020",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Swim.",
+      "answer": 0,
+      "rationale": "swim 的意思是游泳。",
+      "images": [],
+      "audioDuration": 1.153379
+    },
+    {
+      "id": "bAudioWord-b1-021",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Sock.",
+      "answer": 0,
+      "rationale": "sock 的意思是袜子。",
+      "images": [],
+      "audioDuration": 1.106939
+    },
+    {
+      "id": "bAudioWord-b1-022",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Dress.",
+      "answer": 0,
+      "rationale": "dress 的意思是连衣裙。",
+      "images": [],
+      "audioDuration": 1.177642
+    },
+    {
+      "id": "bAudioWord-b1-023",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Mine.",
+      "answer": 0,
+      "rationale": "mine 的意思是我的。",
+      "images": [],
+      "audioDuration": 1.025669
+    },
+    {
+      "id": "bAudioWord-b1-024",
+      "kind": "bAudioWord",
+      "questionVersion": 2,
+      "prompt": "Glove.",
+      "answer": 0,
+      "rationale": "glove 的意思是手套。",
+      "images": [],
+      "audioDuration": 1.118549
+    },
+    {
+      "id": "bAudioReply-b1-001",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "What does your dad do?",
+      "answer": 0,
+      "rationale": "询问职业，farmer 是农民。",
+      "images": [],
+      "audioDuration": 1.80458
+    },
+    {
+      "id": "bAudioReply-b1-002",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "Can you sweep the floor?",
+      "answer": 0,
+      "rationale": "Can you 问能力，回答用 I can。",
+      "images": [],
+      "audioDuration": 1.861587
+    },
+    {
+      "id": "bAudioReply-b1-003",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "Who looks after the child today?",
+      "answer": 0,
+      "rationale": "Who 问人，My grandma 回答照顾者。",
+      "images": [],
+      "audioDuration": 2.418866
+    },
+    {
+      "id": "bAudioReply-b1-004",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "What is your friend's name?",
+      "answer": 0,
+      "rationale": "name 问姓名。",
+      "images": [],
+      "audioDuration": 2.140227
+    },
+    {
+      "id": "bAudioReply-b1-005",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "Which sport does Anna like, football or basketball?",
+      "answer": 0,
+      "rationale": "选择问句要求在两项运动中作答。",
+      "images": [],
+      "audioDuration": 3.556644
+    },
+    {
+      "id": "bAudioReply-b1-006",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "How often do you read in the evening?",
+      "answer": 0,
+      "rationale": "How often 问频率，every evening 表示每天晚上。",
+      "images": [],
+      "audioDuration": 2.327029
+    },
+    {
+      "id": "bAudioReply-b1-007",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "Where is the bus stop?",
+      "answer": 0,
+      "rationale": "Where 问地点，near the school 表示在学校附近。",
+      "images": [],
+      "audioDuration": 1.80458
+    },
+    {
+      "id": "bAudioReply-b1-008",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "Is there a hospital near your home?",
+      "answer": 0,
+      "rationale": "Is there 开头用 there is 或 there isn't 回答。",
+      "images": [],
+      "audioDuration": 2.314376
+    },
+    {
+      "id": "bAudioReply-b1-009",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "What is your favourite place in the community?",
+      "answer": 0,
+      "rationale": "favourite place 问最喜欢的地点。",
+      "images": [],
+      "audioDuration": 3.080635
+    },
+    {
+      "id": "bAudioReply-b1-010",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "How many shops are there on your street?",
+      "answer": 0,
+      "rationale": "How many 问数量，three 符合。",
+      "images": [],
+      "audioDuration": 2.431519
+    },
+    {
+      "id": "bAudioReply-b1-011",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "Who can help the old man?",
+      "answer": 0,
+      "rationale": "Who 问人，I can help him 给出帮助者。",
+      "images": [],
+      "audioDuration": 2.070567
+    },
+    {
+      "id": "bAudioReply-b1-012",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "What is the cleaner doing now?",
+      "answer": 0,
+      "rationale": "现在进行时问题用正在进行的动作回答。",
+      "images": [],
+      "audioDuration": 2.151837
+    },
+    {
+      "id": "bAudioReply-b1-013",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "Why do you say thank you to the driver?",
+      "answer": 0,
+      "rationale": "Why 问原因，Because 用来引出原因。",
+      "images": [],
+      "audioDuration": 2.500136
+    },
+    {
+      "id": "bAudioReply-b1-014",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "What is the weather like today?",
+      "answer": 0,
+      "rationale": "问天气时用 It is sunny 等天气描述回答。",
+      "images": [],
+      "audioDuration": 2.198277
+    },
+    {
+      "id": "bAudioReply-b1-015",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "May I speak to Ben?",
+      "answer": 0,
+      "rationale": "电话答句要求自报身份。移除可被理解为接听者接续发言的答句。",
+      "images": [],
+      "audioDuration": 1.80458
+    },
+    {
+      "id": "bAudioReply-b1-016",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "It is raining hard. Can we fly a kite now?",
+      "answer": 0,
+      "rationale": "Can we 用 we can 或 we cannot 回答；大雨语境选否定。",
+      "images": [],
+      "audioDuration": 3.359274
+    },
+    {
+      "id": "bAudioReply-b1-017",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "Whose gloves are these?",
+      "answer": 0,
+      "rationale": "Whose 问归属，mine 表示我的。",
+      "images": [],
+      "audioDuration": 1.919637
+    },
+    {
+      "id": "bAudioReply-b1-018",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "Which season do you like best?",
+      "answer": 0,
+      "rationale": "选项只有 I like spring best 明确表达偏好。",
+      "images": [],
+      "audioDuration": 2.256327
+    },
+    {
+      "id": "bAudioReply-b1-019",
+      "kind": "bAudioReply",
+      "questionVersion": 2,
+      "prompt": "Can I wear my green dress today?",
+      "answer": 0,
+      "rationale": "回答对方的 Can I 请求时，用 you can。",
+      "images": [],
+      "audioDuration": 2.593016
+    },
+    {
+      "id": "bAudioImage-b1-001",
+      "kind": "bAudioImage",
+      "questionVersion": 2,
+      "prompt": "Please choose the pencil.",
+      "answer": 0,
+      "rationale": "pencil 表示铅笔。",
+      "images": [
+        "pencil",
+        "book",
+        "ball",
+        "kite"
+      ],
+      "audioDuration": 2.22254
+    },
+    {
+      "id": "bAudioImage-b1-002",
+      "kind": "bAudioImage",
+      "questionVersion": 2,
+      "prompt": "I can read this after school. It has a story inside.",
+      "answer": 0,
+      "rationale": "read 和 story 指向书。",
+      "images": [
+        "book",
+        "pencil",
+        "ball",
+        "kite"
+      ],
+      "audioDuration": 3.894376
+    },
+    {
+      "id": "bAudioImage-b1-003",
+      "kind": "bAudioImage",
+      "questionVersion": 2,
+      "prompt": "We can kick it in a game.",
+      "answer": 0,
+      "rationale": "可以踢的是球。",
+      "images": [
+        "ball",
+        "book",
+        "kite",
+        "pencil"
+      ],
+      "audioDuration": 2.047347
+    },
+    {
+      "id": "bAudioImage-b1-004",
+      "kind": "bAudioImage",
+      "questionVersion": 2,
+      "prompt": "Point to the bus.",
+      "answer": 0,
+      "rationale": "bus 表示公共汽车。",
+      "images": [
+        "bus",
+        "train",
+        "bike",
+        "car"
+      ],
+      "audioDuration": 1.757098
+    },
+    {
+      "id": "bAudioImage-b1-005",
+      "kind": "bAudioImage",
+      "questionVersion": 2,
+      "prompt": "Mum buys apples here.",
+      "answer": 0,
+      "rationale": "可以买苹果的地点是商店。",
+      "images": [
+        "shop",
+        "school",
+        "hospital",
+        "train"
+      ],
+      "audioDuration": 2.070567
+    },
+    {
+      "id": "bAudioImage-b1-006",
+      "kind": "bAudioImage",
+      "questionVersion": 2,
+      "prompt": "The doctor helps people in this building.",
+      "answer": 0,
+      "rationale": "语境和图中目标都是医院。",
+      "images": [
+        "hospital",
+        "school",
+        "shop",
+        "train"
+      ],
+      "audioDuration": 2.918095
+    },
+    {
+      "id": "bAudioImage-b1-007",
+      "kind": "bAudioImage",
+      "questionVersion": 2,
+      "prompt": "It carries many people and runs on rails.",
+      "answer": 0,
+      "rationale": "runs on rails 表示在轨道上行驶，指火车。",
+      "images": [
+        "train",
+        "bus",
+        "bike",
+        "car"
+      ],
+      "audioDuration": 3.254785
+    },
+    {
+      "id": "bAudioImage-b1-008",
+      "kind": "bAudioImage",
+      "questionVersion": 2,
+      "prompt": "Choose the snowman.",
+      "answer": 0,
+      "rationale": "snowman 是雪人。",
+      "images": [
+        "snowman",
+        "sun",
+        "snow",
+        "cloud"
+      ],
+      "audioDuration": 1.780317
+    },
+    {
+      "id": "bAudioImage-b1-009",
+      "kind": "bAudioImage",
+      "questionVersion": 2,
+      "prompt": "I hold it over my head when it rains.",
+      "answer": 0,
+      "rationale": "举过头顶挡雨的是雨伞。",
+      "images": [
+        "umbrella",
+        "kite",
+        "snowman",
+        "sun"
+      ],
+      "audioDuration": 2.558186
+    },
+    {
+      "id": "bAudioImage-b1-010",
+      "kind": "bAudioImage",
+      "questionVersion": 2,
+      "prompt": "It is bright and hot. We can see it in a clear sky.",
+      "answer": 0,
+      "rationale": "晴空中又亮又热的是太阳。",
+      "images": [
+        "sun",
+        "snow",
+        "cloud",
+        "kite"
+      ],
+      "audioDuration": 3.894376
+    },
+    {
+      "id": "bAudioImage-b1-011",
+      "kind": "bAudioImage",
+      "questionVersion": 2,
+      "prompt": "The wind is good for flying it. I hold its string.",
+      "answer": 0,
+      "rationale": "放飞且系有线的是风筝。",
+      "images": [
+        "kite",
+        "umbrella",
+        "snowman",
+        "ball"
+      ],
+      "audioDuration": 4.148753
+    },
+    {
+      "id": "bAudioImage-b1-012",
+      "kind": "bAudioImage",
+      "questionVersion": 2,
+      "prompt": "Look for the sock.",
+      "answer": 0,
+      "rationale": "sock 是袜子。",
+      "images": [
+        "sock",
+        "shoe",
+        "coat",
+        "shirt"
+      ],
+      "audioDuration": 1.629388
+    },
+    {
+      "id": "bAudioImage-b1-013",
+      "kind": "bAudioImage",
+      "questionVersion": 2,
+      "prompt": "Show me the coat.",
+      "answer": 0,
+      "rationale": "coat 是外套。",
+      "images": [
+        "coat",
+        "shirt",
+        "scarf",
+        "sock"
+      ],
+      "audioDuration": 1.582948
+    },
+    {
+      "id": "bAudioImage-b1-014",
+      "kind": "bAudioImage",
+      "questionVersion": 2,
+      "prompt": "It goes around my neck when it is cold.",
+      "answer": 0,
+      "rationale": "围在脖子上保暖的是围巾。",
+      "images": [
+        "scarf",
+        "hat",
+        "shoe",
+        "shirt"
+      ],
+      "audioDuration": 2.778776
+    },
+    {
+      "id": "bAudioImage-b1-015",
+      "kind": "bAudioImage",
+      "questionVersion": 2,
+      "prompt": "I put this on my head before I go out.",
+      "answer": 0,
+      "rationale": "戴在头上的是帽子。",
+      "images": [
+        "hat",
+        "sock",
+        "shoe",
+        "coat"
+      ],
+      "audioDuration": 2.627846
+    },
+    {
+      "id": "bHotspot-b1-001",
+      "kind": "bHotspot",
+      "questionVersion": 2,
+      "prompt": "Touch the book.",
+      "answer": 0,
+      "rationale": "book 是书，在左侧。",
+      "images": [
+        "scene-0"
+      ],
+      "audioDuration": 1.536508
+    },
+    {
+      "id": "bHotspot-b1-002",
+      "kind": "bHotspot",
+      "questionVersion": 2,
+      "prompt": "Point to the thing we can write with.",
+      "answer": 1,
+      "rationale": "可以用来写字的是铅笔。",
+      "images": [
+        "scene-0"
+      ],
+      "audioDuration": 2.465306
+    },
+    {
+      "id": "bHotspot-b1-003",
+      "kind": "bHotspot",
+      "questionVersion": 2,
+      "prompt": "Find the ball to the right of the pencil.",
+      "answer": 2,
+      "rationale": "铅笔在中间偏上，球在右侧。",
+      "images": [
+        "scene-0"
+      ],
+      "audioDuration": 2.546576
+    },
+    {
+      "id": "bHotspot-b1-004",
+      "kind": "bHotspot",
+      "questionVersion": 2,
+      "prompt": "Tap the coat.",
+      "answer": 0,
+      "rationale": "coat 是外套，在左侧。",
+      "images": [
+        "scene-1"
+      ],
+      "audioDuration": 1.478458
+    },
+    {
+      "id": "bHotspot-b1-005",
+      "kind": "bHotspot",
+      "questionVersion": 2,
+      "prompt": "Find what we wear on our head.",
+      "answer": 1,
+      "rationale": "戴在头上的是帽子，在中间。",
+      "images": [
+        "scene-1"
+      ],
+      "audioDuration": 2.11805
+    },
+    {
+      "id": "bHotspot-b1-006",
+      "kind": "bHotspot",
+      "questionVersion": 2,
+      "prompt": "Find the thing for one foot, to the right of the hat.",
+      "answer": 2,
+      "rationale": "帽子右边是一只鞋。",
+      "images": [
+        "scene-1"
+      ],
+      "audioDuration": 3.405714
+    },
+    {
+      "id": "bHotspot-b1-007",
+      "kind": "bHotspot",
+      "questionVersion": 2,
+      "prompt": "Tap the bike.",
+      "answer": 0,
+      "rationale": "bike 是自行车，在左侧。",
+      "images": [
+        "scene-2"
+      ],
+      "audioDuration": 1.466848
+    },
+    {
+      "id": "bHotspot-b1-008",
+      "kind": "bHotspot",
+      "questionVersion": 2,
+      "prompt": "Which one stops at a bus stop? Touch it.",
+      "answer": 1,
+      "rationale": "在公交车站停靠的是公共汽车。",
+      "images": [
+        "scene-2"
+      ],
+      "audioDuration": 3.231565
+    },
+    {
+      "id": "bHotspot-b1-009",
+      "kind": "bHotspot",
+      "questionVersion": 2,
+      "prompt": "Tap the car on the right.",
+      "answer": 2,
+      "rationale": "汽车在右侧。",
+      "images": [
+        "scene-2"
+      ],
+      "audioDuration": 1.861587
+    },
+    {
+      "id": "bHotspot-b1-010",
+      "kind": "bHotspot",
+      "questionVersion": 2,
+      "prompt": "Point to the sun.",
+      "answer": 0,
+      "rationale": "sun 表示太阳，在左侧。",
+      "images": [
+        "scene-3"
+      ],
+      "audioDuration": 1.745488
+    },
+    {
+      "id": "bHotspot-b1-011",
+      "kind": "bHotspot",
+      "questionVersion": 2,
+      "prompt": "Touch the thing the children make out of snow.",
+      "answer": 1,
+      "rationale": "用雪可以堆雪人，雪人在中间。",
+      "images": [
+        "scene-3"
+      ],
+      "audioDuration": 2.755556
+    },
+    {
+      "id": "bHotspot-b1-012",
+      "kind": "bHotspot",
+      "questionVersion": 2,
+      "prompt": "Find the object you carry so you do not get wet in the rain.",
+      "answer": 2,
+      "rationale": "下雨时用雨伞挡雨，雨伞在右侧。",
+      "images": [
+        "scene-3"
+      ],
+      "audioDuration": 3.556644
+    },
+    {
+      "id": "bHotspot-b1-013",
+      "kind": "bHotspot",
+      "questionVersion": 2,
+      "prompt": "Point to the building where children have lessons.",
+      "answer": 0,
+      "rationale": "孩子们在学校上课，学校在左侧。",
+      "images": [
+        "scene-4"
+      ],
+      "audioDuration": 3.058458
+    },
+    {
+      "id": "bHotspot-b1-014",
+      "kind": "bHotspot",
+      "questionVersion": 2,
+      "prompt": "Find the shirt next to the scarf.",
+      "answer": 2,
+      "rationale": "衬衫在围巾右侧。",
+      "images": [
+        "scene-5"
+      ],
+      "audioDuration": 2.697506
+    },
+    {
+      "id": "bContextReply-b1-001",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想问同学，他妈妈是做什么工作的。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-002",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想说“我爸爸在农场工作”。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-003",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你打算帮家里扫地，想主动提出。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-004",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想请哥哥和你一起打扫房间。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-005",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "有人问你爸爸是做什么的，你要说他是工厂工人。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-006",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想告诉同学，姑姑要照顾孩子，今天很忙。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-007",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想介绍自己叫 Lily。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-008",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "别人问你最好的朋友是谁，你回答“王明”。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-009",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想用英语说“她留着长发”。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-010",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想邀请朋友放学后打篮球。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-011",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想问朋友喜欢读什么故事。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-012",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想告诉同桌你妹妹并不总是很安静。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-013",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想问图书馆在哪里。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-014",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你看到附近有一个公园，想告诉朋友。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-015",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想问社区里有几家商店。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-016",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想邀同学今天下午去操场。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-017",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想告诉别人公交站就在医院旁边。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-018",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想问同学社区里最喜欢哪个地方。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-019",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你看到邻居手里拿不下东西，想问是否需要帮忙。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-020",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想对帮助你的人说谢谢。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-021",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想说“消防员帮助人们”。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-022",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想问妹妹她现在正在做什么。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-023",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想告诉同学，爷爷正在整理床铺。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-024",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想问“为什么清洁工的工作很重要？”",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-025",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想说“今天很冷”。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-026",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "窗外正在下雪，你指给朋友看。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-027",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你打电话找 Amy，礼貌地问能否和她通话。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-028",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "雨停了，你提出一起放风筝。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-029",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想告诉朋友，风太大了，你们不能放风筝。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-030",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想问悉尼明天天气怎么样。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-031",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想问这顶帽子是谁的。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-032",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想说“这些手套是我的”。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-033",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "外面很冷，你问今天能不能穿毛衣。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-034",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想问朋友喜欢哪个季节。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-035",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想说“春天暖和，我们可以去公园”。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bContextReply-b1-036",
+      "kind": "bContextReply",
+      "questionVersion": 2,
+      "prompt": "你想问同学放在椅子上的袜子是不是她的。",
+      "answer": 0,
+      "rationale": "核对中文情境、目标表达与干扰项。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bTrue-b1-001",
+      "kind": "bTrue",
+      "questionVersion": 2,
+      "prompt": "There is a pencil.",
+      "answer": 0,
+      "rationale": "图中是一支铅笔。",
+      "images": [
+        "pencil"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bTrue-b1-002",
+      "kind": "bTrue",
+      "questionVersion": 2,
+      "prompt": "This is a hospital.",
+      "answer": 1,
+      "rationale": "图中是学校，不是医院。",
+      "images": [
+        "school"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bTrue-b1-003",
+      "kind": "bTrue",
+      "questionVersion": 2,
+      "prompt": "I can see a train.",
+      "answer": 0,
+      "rationale": "图中是火车。",
+      "images": [
+        "train"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bTrue-b1-004",
+      "kind": "bTrue",
+      "questionVersion": 2,
+      "prompt": "This is a shop.",
+      "answer": 1,
+      "rationale": "图中是医院，不是商店。",
+      "images": [
+        "hospital"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bTrue-b1-005",
+      "kind": "bTrue",
+      "questionVersion": 2,
+      "prompt": "Look at the sun!",
+      "answer": 0,
+      "rationale": "图像对应太阳。",
+      "images": [
+        "sun"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bTrue-b1-006",
+      "kind": "bTrue",
+      "questionVersion": 2,
+      "prompt": "I have a kite.",
+      "answer": 1,
+      "rationale": "图里是雨伞，不是风筝。",
+      "images": [
+        "umbrella"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bTrue-b1-007",
+      "kind": "bTrue",
+      "questionVersion": 2,
+      "prompt": "This is a scarf.",
+      "answer": 0,
+      "rationale": "图里是围巾。",
+      "images": [
+        "scarf"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bTrue-b1-008",
+      "kind": "bTrue",
+      "questionVersion": 2,
+      "prompt": "This is a glove.",
+      "answer": 1,
+      "rationale": "图中是袜子，glove 指手套。",
+      "images": [
+        "sock"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bFill-b1-001",
+      "kind": "bFill",
+      "questionVersion": 2,
+      "prompt": "I can write with this p___.",
+      "answer": "pencil",
+      "rationale": "用来书写的是铅笔。",
+      "images": [
+        "pencil"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bFill-b1-002",
+      "kind": "bFill",
+      "questionVersion": 2,
+      "prompt": "We can kick the b___.",
+      "answer": "ball",
+      "rationale": "kick the ball 表示踢球。",
+      "images": [
+        "ball"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bFill-b1-003",
+      "kind": "bFill",
+      "questionVersion": 2,
+      "prompt": "I have a new b___ to read.",
+      "answer": "book",
+      "rationale": "能阅读的是书。",
+      "images": [
+        "book"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bFill-b1-004",
+      "kind": "bFill",
+      "questionVersion": 2,
+      "prompt": "The children go to s___ every day.",
+      "answer": "school",
+      "rationale": "go to school 表示去上学。",
+      "images": [
+        "school"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bFill-b1-005",
+      "kind": "bFill",
+      "questionVersion": 2,
+      "prompt": "We buy milk at this s___.",
+      "answer": "shop",
+      "rationale": "shop 指可以买东西的商店。",
+      "images": [
+        "shop"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bFill-b1-006",
+      "kind": "bFill",
+      "questionVersion": 2,
+      "prompt": "I wait for the b___ after school.",
+      "answer": "bus",
+      "rationale": "wait for the bus 表示等公交车。",
+      "images": [
+        "bus"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bFill-b1-007",
+      "kind": "bFill",
+      "questionVersion": 2,
+      "prompt": "My dad works in a h___. He is a doctor.",
+      "answer": "hospital",
+      "rationale": "医生工作的地点可为医院。",
+      "images": [
+        "hospital"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bFill-b1-008",
+      "kind": "bFill",
+      "questionVersion": 2,
+      "prompt": "Look! This is my k___. I can fly it.",
+      "answer": "kite",
+      "rationale": "fly a kite 表示放风筝。",
+      "images": [
+        "kite"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bFill-b1-009",
+      "kind": "bFill",
+      "questionVersion": 2,
+      "prompt": "Take an u___. It will rain.",
+      "answer": "umbrella",
+      "rationale": "下雨带雨伞。",
+      "images": [
+        "umbrella"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bFill-b1-010",
+      "kind": "bFill",
+      "questionVersion": 2,
+      "prompt": "Look at the s___ we made out of snow.",
+      "answer": "snowman",
+      "rationale": "用雪堆的是雪人。",
+      "images": [
+        "snowman"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bFill-b1-011",
+      "kind": "bFill",
+      "questionVersion": 2,
+      "prompt": "This c___ will keep me warm.",
+      "answer": "coat",
+      "rationale": "coat 指外套。",
+      "images": [
+        "coat"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bFill-b1-012",
+      "kind": "bFill",
+      "questionVersion": 2,
+      "prompt": "Is this warm s___ for your foot?",
+      "answer": "sock",
+      "rationale": "sock 指袜子，穿在脚上。",
+      "images": [
+        "sock"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-001",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "农民",
+      "answer": "farmer",
+      "rationale": "农民的英文是 farmer。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-002",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "护士",
+      "answer": "nurse",
+      "rationale": "护士的英文是 nurse。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-003",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "地板",
+      "answer": "floor",
+      "rationale": "地板的英文是 floor。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-004",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "头发（统称）",
+      "answer": "hair",
+      "rationale": "头发（统称）的英文是 hair。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-005",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "安静的",
+      "answer": "quiet",
+      "rationale": "安静的的英文是 quiet。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-006",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "强壮的",
+      "answer": "strong",
+      "rationale": "强壮的的英文是 strong。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-007",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "公园",
+      "answer": "park",
+      "rationale": "公园的英文是 park。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-008",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "医院",
+      "answer": "hospital",
+      "rationale": "医院的英文是 hospital。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-009",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "故事（单数）",
+      "answer": "story",
+      "rationale": "故事（单数）的英文是 story。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-010",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "下午",
+      "answer": "afternoon",
+      "rationale": "下午的英文是 afternoon。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-011",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "司机",
+      "answer": "driver",
+      "rationale": "司机的英文是 driver。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-012",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "清洁工",
+      "answer": "cleaner",
+      "rationale": "清洁工的英文是 cleaner。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-013",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "晴朗的",
+      "answer": "sunny",
+      "rationale": "晴朗的的英文是 sunny。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-014",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "有风的",
+      "answer": "windy",
+      "rationale": "有风的的英文是 windy。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-015",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "毛衣",
+      "answer": "sweater",
+      "rationale": "毛衣的英文是 sweater。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bInitial-b1-016",
+      "kind": "bInitial",
+      "questionVersion": 2,
+      "prompt": "冬天",
+      "answer": "winter",
+      "rationale": "冬天的英文是 winter。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bOrder-b1-001",
+      "kind": "bOrder",
+      "questionVersion": 2,
+      "prompt": "房间",
+      "answer": [
+        "o",
+        "o",
+        "m"
+      ],
+      "rationale": "房间 · room",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bOrder-b1-002",
+      "kind": "bOrder",
+      "questionVersion": 2,
+      "prompt": "扫",
+      "answer": [
+        "s",
+        "w",
+        "e",
+        "e",
+        "p"
+      ],
+      "rationale": "扫 · sweep",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bOrder-b1-003",
+      "kind": "bOrder",
+      "questionVersion": 2,
+      "prompt": "最好的",
+      "answer": [
+        "b",
+        "e",
+        "s",
+        "t"
+      ],
+      "rationale": "最好的 · best",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bOrder-b1-004",
+      "kind": "bOrder",
+      "questionVersion": 2,
+      "prompt": "照片",
+      "answer": [
+        "h",
+        "o",
+        "t",
+        "o"
+      ],
+      "rationale": "照片 · photo",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bOrder-b1-005",
+      "kind": "bOrder",
+      "questionVersion": 2,
+      "prompt": "图书馆",
+      "answer": [
+        "i",
+        "b",
+        "r",
+        "a",
+        "r",
+        "y"
+      ],
+      "rationale": "图书馆 · library",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bOrder-b1-006",
+      "kind": "bOrder",
+      "questionVersion": 2,
+      "prompt": "司机",
+      "answer": [
+        "d",
+        "r",
+        "i",
+        "v",
+        "e",
+        "r"
+      ],
+      "rationale": "司机 · driver",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bOrder-b1-007",
+      "kind": "bOrder",
+      "questionVersion": 2,
+      "prompt": "多云的",
+      "answer": [
+        "l",
+        "o",
+        "u",
+        "d",
+        "y"
+      ],
+      "rationale": "多云的 · cloudy",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bOrder-b1-008",
+      "kind": "bOrder",
+      "questionVersion": 2,
+      "prompt": "秋天",
+      "answer": [
+        "u",
+        "t",
+        "u",
+        "m",
+        "n"
+      ],
+      "rationale": "秋天 · autumn",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-001",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "这是我妈妈。",
+      "answer": [
+        "This",
+        "is",
+        "my",
+        "mum",
+        "."
+      ],
+      "rationale": "这是我妈妈。 · This is my mum.",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-002",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "你爸爸是做什么工作的？",
+      "answer": [
+        "What",
+        "does",
+        "your",
+        "father",
+        "do",
+        "?"
+      ],
+      "rationale": "你爸爸是做什么工作的？ · What does your father do?",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-003",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "你会扫地吗？",
+      "answer": [
+        "Can",
+        "you",
+        "sweep",
+        "the",
+        "floor",
+        "?"
+      ],
+      "rationale": "你会扫地吗？ · Can you sweep the floor?",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-004",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "他是我最好的朋友。",
+      "answer": [
+        "He",
+        "is",
+        "my",
+        "best",
+        "friend",
+        "."
+      ],
+      "rationale": "他是我最好的朋友。 · He is my best friend.",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-005",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "她留着长发。",
+      "answer": [
+        "She",
+        "has",
+        "long",
+        "hair",
+        "."
+      ],
+      "rationale": "她留着长发。 · She has long hair.",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-006",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "你喜欢篮球吗？",
+      "answer": [
+        "Do",
+        "you",
+        "like",
+        "basketball",
+        "?"
+      ],
+      "rationale": "你喜欢篮球吗？ · Do you like basketball?",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-007",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "你的朋友喜欢做什么？",
+      "answer": [
+        "What",
+        "does",
+        "your",
+        "friend",
+        "like",
+        "doing",
+        "?"
+      ],
+      "rationale": "你的朋友喜欢做什么？ · What does your friend like doing?",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-008",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "有一个公园。",
+      "answer": [
+        "There",
+        "is",
+        "a",
+        "park",
+        "."
+      ],
+      "rationale": "有一个公园。 · There is a park.",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-009",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "有两家商店。",
+      "answer": [
+        "There",
+        "are",
+        "two",
+        "shops",
+        "."
+      ],
+      "rationale": "有两家商店。 · There are two shops.",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-010",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "公交车站在哪里？",
+      "answer": [
+        "Where",
+        "is",
+        "the",
+        "bus",
+        "stop",
+        "?"
+      ],
+      "rationale": "公交车站在哪里？ · Where is the bus stop?",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-011",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "这附近有医院吗？",
+      "answer": [
+        "Is",
+        "there",
+        "a",
+        "hospital",
+        "near",
+        "here",
+        "?"
+      ],
+      "rationale": "这附近有医院吗？ · Is there a hospital near here?",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-012",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "清洁工正在扫地。",
+      "answer": [
+        "The",
+        "cleaner",
+        "is",
+        "sweeping",
+        "the",
+        "floor",
+        "."
+      ],
+      "rationale": "清洁工正在扫地。 · The cleaner is sweeping the floor.",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-013",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "我哥哥正在整理他的床铺。",
+      "answer": [
+        "My",
+        "brother",
+        "is",
+        "making",
+        "his",
+        "bed",
+        "."
+      ],
+      "rationale": "我哥哥正在整理他的床铺。 · My brother is making his bed.",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-014",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "为什么这项工作很重要？",
+      "answer": [
+        "Why",
+        "is",
+        "this",
+        "job",
+        "important",
+        "?"
+      ],
+      "rationale": "为什么这项工作很重要？ · Why is this job important?",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-015",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "今天晴朗。",
+      "answer": [
+        "It",
+        "is",
+        "sunny",
+        "today",
+        "."
+      ],
+      "rationale": "今天晴朗。 · It is sunny today.",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-016",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "我可以跟你妈妈通话吗？",
+      "answer": [
+        "May",
+        "I",
+        "speak",
+        "to",
+        "your",
+        "mum",
+        "?"
+      ],
+      "rationale": "我可以跟你妈妈通话吗？ · May I speak to your mum?",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-017",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "我们可以放风筝。",
+      "answer": [
+        "We",
+        "can",
+        "fly",
+        "a",
+        "kite",
+        "."
+      ],
+      "rationale": "我们可以放风筝。 · We can fly a kite.",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-018",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "这些袜子是我的。",
+      "answer": [
+        "These",
+        "socks",
+        "are",
+        "mine",
+        "."
+      ],
+      "rationale": "这些袜子是我的。 · These socks are mine.",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-019",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "这是谁的衬衫？",
+      "answer": [
+        "Whose",
+        "shirt",
+        "is",
+        "this",
+        "?"
+      ],
+      "rationale": "这是谁的衬衫？ · Whose shirt is this?",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bSentence-b1-020",
+      "kind": "bSentence",
+      "questionVersion": 2,
+      "prompt": "你喜欢哪个季节？",
+      "answer": [
+        "Which",
+        "season",
+        "do",
+        "you",
+        "like",
+        "?"
+      ],
+      "rationale": "你喜欢哪个季节？ · Which season do you like?",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bDialogue-b1-001",
+      "kind": "bDialogue",
+      "questionVersion": 2,
+      "prompt": "为每处空白选择合适的答句",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "先答身份，再答职业，最后答工作地点。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bDialogue-b1-002",
+      "kind": "bDialogue",
+      "questionVersion": 2,
+      "prompt": "为每处空白选择合适的答句",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "姓名用 His name is，两个一般疑问句分别用 does 和 can 回答。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bDialogue-b1-003",
+      "kind": "bDialogue",
+      "questionVersion": 2,
+      "prompt": "为每处空白选择合适的答句",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "Who 问人；like doing 问爱好；Does she 用 does 回答。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bDialogue-b1-004",
+      "kind": "bDialogue",
+      "questionVersion": 2,
+      "prompt": "为每处空白选择合适的答句",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "先答数量，再答远近，再回答能不能走去。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bDialogue-b1-005",
+      "kind": "bDialogue",
+      "questionVersion": 2,
+      "prompt": "为每处空白选择合适的答句",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "三个疑问词分别问地点、可买的东西和时间。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bDialogue-b1-006",
+      "kind": "bDialogue",
+      "questionVersion": 2,
+      "prompt": "为每处空白选择合适的答句",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "先答人是谁，然后答正在做什么及原因。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bDialogue-b1-007",
+      "kind": "bDialogue",
+      "questionVersion": 2,
+      "prompt": "为每处空白选择合适的答句",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "先说电话中自己的身份，再描述天气并回答请求。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bDialogue-b1-008",
+      "kind": "bDialogue",
+      "questionVersion": 2,
+      "prompt": "为每处空白选择合适的答句",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "先回答归属，再回答是否新，最后回答是否可穿。",
+      "images": [],
+      "audioDuration": null
+    },
+    {
+      "id": "bDrag-b1-001",
+      "kind": "bDrag",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "book = 书；pencil = 铅笔；kite = 风筝。",
+      "images": [
+        "book",
+        "pencil",
+        "kite"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bDrag-b1-002",
+      "kind": "bDrag",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "ball = 球；kite = 风筝；pencil = 铅笔。",
+      "images": [
+        "ball",
+        "kite",
+        "pencil"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bDrag-b1-003",
+      "kind": "bDrag",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "bus = 公共汽车；bike = 自行车；car = 汽车。",
+      "images": [
+        "bus",
+        "bike",
+        "car"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bDrag-b1-004",
+      "kind": "bDrag",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "school = 学校；hospital = 医院；shop = 商店。",
+      "images": [
+        "school",
+        "hospital",
+        "shop"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bDrag-b1-005",
+      "kind": "bDrag",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rationale": "train = 火车；bus = 公共汽车；hospital = 医院；school = 学校。",
+      "images": [
+        "train",
+        "bus",
+        "hospital",
+        "school"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bDrag-b1-006",
+      "kind": "bDrag",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "sun = 太阳；cloud = 云；snow = 雪。",
+      "images": [
+        "sun",
+        "cloud",
+        "snow"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bDrag-b1-007",
+      "kind": "bDrag",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "kite = 风筝；umbrella = 雨伞；snowman = 雪人。",
+      "images": [
+        "kite",
+        "umbrella",
+        "snowman"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bDrag-b1-008",
+      "kind": "bDrag",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "coat = 外套；hat = 帽子；shirt = 衬衫。",
+      "images": [
+        "coat",
+        "hat",
+        "shirt"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bDrag-b1-009",
+      "kind": "bDrag",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "shoe = 鞋；sock = 袜子；scarf = 围巾。",
+      "images": [
+        "shoe",
+        "sock",
+        "scarf"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bDrag-b1-010",
+      "kind": "bDrag",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rationale": "coat = 外套；shirt = 衬衫；sock = 袜子；scarf = 围巾。",
+      "images": [
+        "coat",
+        "shirt",
+        "sock",
+        "scarf"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bMatch-b1-001",
+      "kind": "bMatch",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "pencil = 铅笔；book = 书；ball = 球。",
+      "images": [
+        "pencil",
+        "book",
+        "ball"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bMatch-b1-002",
+      "kind": "bMatch",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "ball = 球；kite = 风筝；book = 书。",
+      "images": [
+        "ball",
+        "kite",
+        "book"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bMatch-b1-003",
+      "kind": "bMatch",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "car = 汽车；train = 火车；bike = 自行车。",
+      "images": [
+        "car",
+        "train",
+        "bike"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bMatch-b1-004",
+      "kind": "bMatch",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "hospital = 医院；school = 学校；bus = 公共汽车。",
+      "images": [
+        "hospital",
+        "school",
+        "bus"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bMatch-b1-005",
+      "kind": "bMatch",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rationale": "shop = 商店；hospital = 医院；bike = 自行车；car = 汽车。",
+      "images": [
+        "shop",
+        "hospital",
+        "bike",
+        "car"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bMatch-b1-006",
+      "kind": "bMatch",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "sun = 太阳；snowman = 雪人；umbrella = 雨伞。",
+      "images": [
+        "sun",
+        "snowman",
+        "umbrella"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bMatch-b1-007",
+      "kind": "bMatch",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "cloud = 云；kite = 风筝；snow = 雪。",
+      "images": [
+        "cloud",
+        "kite",
+        "snow"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bMatch-b1-008",
+      "kind": "bMatch",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "shoe = 鞋；hat = 帽子；sock = 袜子。",
+      "images": [
+        "shoe",
+        "hat",
+        "sock"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bMatch-b1-009",
+      "kind": "bMatch",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "coat = 外套；scarf = 围巾；shoe = 鞋。",
+      "images": [
+        "coat",
+        "scarf",
+        "shoe"
+      ],
+      "audioDuration": null
+    },
+    {
+      "id": "bMatch-b1-010",
+      "kind": "bMatch",
+      "questionVersion": 2,
+      "prompt": "把单词和对应图片配对",
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rationale": "shirt = 衬衫；hat = 帽子；sock = 袜子；coat = 外套。",
+      "images": [
+        "shirt",
+        "hat",
+        "sock",
+        "coat"
+      ],
+      "audioDuration": null
+    }
+  ]
+}
