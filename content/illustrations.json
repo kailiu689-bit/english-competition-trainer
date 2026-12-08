@@ -1,0 +1,166 @@
+{
+  "ball": {
+    "width": 576,
+    "height": 576
+  },
+  "bike": {
+    "width": 576,
+    "height": 576
+  },
+  "book": {
+    "width": 576,
+    "height": 576
+  },
+  "bus": {
+    "width": 576,
+    "height": 576
+  },
+  "car": {
+    "width": 576,
+    "height": 576
+  },
+  "cloud": {
+    "width": 576,
+    "height": 576
+  },
+  "coat": {
+    "width": 576,
+    "height": 576
+  },
+  "hat": {
+    "width": 412,
+    "height": 412
+  },
+  "hospital": {
+    "width": 358,
+    "height": 356
+  },
+  "kite": {
+    "width": 576,
+    "height": 576
+  },
+  "library": {
+    "width": 358,
+    "height": 356
+  },
+  "pencil": {
+    "width": 576,
+    "height": 576
+  },
+  "scarf": {
+    "width": 412,
+    "height": 412
+  },
+  "scene-0": {
+    "width": 709,
+    "height": 362,
+    "spots": {
+      "book": {
+        "x": 30,
+        "y": 72
+      },
+      "pencil": {
+        "x": 65,
+        "y": 34
+      },
+      "ball": {
+        "x": 78,
+        "y": 70
+      }
+    }
+  },
+  "scene-1": {
+    "width": 709,
+    "height": 362,
+    "spots": {
+      "coat": {
+        "x": 24,
+        "y": 54
+      },
+      "hat": {
+        "x": 51,
+        "y": 55
+      },
+      "shoe": {
+        "x": 80,
+        "y": 64
+      }
+    }
+  },
+  "scene-2": {
+    "width": 869,
+    "height": 435,
+    "spots": {
+      "bike": {
+        "x": 17,
+        "y": 70
+      },
+      "bus": {
+        "x": 50,
+        "y": 59
+      },
+      "car": {
+        "x": 86,
+        "y": 65
+      }
+    }
+  },
+  "scene-3": {
+    "width": 869,
+    "height": 435,
+    "spots": {
+      "sun": {
+        "x": 12,
+        "y": 18
+      },
+      "snowman": {
+        "x": 45,
+        "y": 56
+      },
+      "umbrella": {
+        "x": 82,
+        "y": 55
+      }
+    }
+  },
+  "school": {
+    "width": 358,
+    "height": 356
+  },
+  "shirt": {
+    "width": 412,
+    "height": 412
+  },
+  "shoe": {
+    "width": 412,
+    "height": 412
+  },
+  "shop": {
+    "width": 358,
+    "height": 356
+  },
+  "snow": {
+    "width": 358,
+    "height": 356
+  },
+  "snowman": {
+    "width": 358,
+    "height": 356
+  },
+  "sock": {
+    "width": 412,
+    "height": 412
+  },
+  "sun": {
+    "width": 358,
+    "height": 356
+  },
+  "train": {
+    "width": 358,
+    "height": 356
+  },
+  "umbrella": {
+    "width": 358,
+    "height": 356
+  }
+}

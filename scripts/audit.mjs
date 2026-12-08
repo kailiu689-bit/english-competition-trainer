@@ -1,3 +1,4 @@
+import { imageFile, illustration } from '../src/illustrations.ts';
 import { decodeBackup,mergeBackup } from '../src/backup.ts';
 import { approved,validateApproved } from '../src/content.ts';
 import { format, kinds, levelQuota, paperQuota } from '../src/specification.ts';
@@ -27,7 +28,14 @@ for(const q of bank){
     assert(!isCorrect(q,{value:q.correct,errors:1}));
     assert(isCorrect(q,{value:q.correct,errors:1},false));
   }
-  for(const media of questionMedia(q))assets.add(media.key+'.png');
+  for(const media of questionMedia(q)) {
+    assets.add(imageFile(media.key));
+    assert(illustration(media.key), 'Expected a generated illustration for '+media.key);
+  }
+  if(q.mode==='hotspot'&&q.image) {
+    const layout=illustration(q.image.key)?.spots;
+    assert(q.spots.every(p=>layout?.[p.label]?.x>0&&layout[p.label].x<100&&layout[p.label].y>0&&layout[p.label].y<100),q.id);
+  }
   if(q.audio){assert(q.script&&q.translation,q.id);assets.add(q.audio+'.mp3');}
   const spoken=q.pronunciation??(q.mode==='spelling'?q.correct:undefined);
   if(spoken)assets.add('word-'+spoken+'.mp3');

@@ -1,5 +1,6 @@
 import './style.css';
 import { approved } from './content';
+import { illustration, imageFile } from './illustrations';
 import { answered, chinaDay, hasInput, isCorrect, isEligible, labels, makePaper, present, questionMedia, scoreDisplay, shuffle, titles, trackOf, updateMistake } from './model';
 import type { Answer, Mode, Option, Question, Result, Session, State, Track } from './model';
 import { exportBackup, load, newPin, reserveTab, save, unlock } from './storage';
@@ -11,7 +12,7 @@ const base = new URL(import.meta.env.BASE_URL,location.href).href;
 const fixtureMode=import.meta.env.MODE==='verification'&&['127.0.0.1','localhost'].includes(location.hostname);
 let availableBank=approved;
 let eligibleBank=availableBank.filter(q=>isEligible(q,fixtureMode));
-const mediaURL = (key:string,extension:string)=>new URL('media/'+encodeURIComponent(key)+'.'+extension,base).href;
+const mediaURL = (key:string,extension:string)=>new URL('media/'+encodeURIComponent(extension==='png'?imageFile(key):key+'.'+extension),base).href;
 const html = (value:unknown)=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
 const time = (ms:number)=>{
   const seconds=Math.max(0,Math.ceil(ms/1000));
@@ -250,11 +251,18 @@ function questionUI(q:Question,a?:Answer) {
       button((parts.includes(i)?'return-token:':'token:')+i,html(t),'chip'+(parts.includes(i)?' used':''))).join('')+
       button('clear','清空','secondary')+'</div>';
   }
-  if(q.mode==='hotspot')return '<div class="scene" aria-label="点击图中物品">'+
-    (q.image?'<img class="scene-art" alt="情景图" src="'+html(mediaURL(q.image.key,'png'))+'">':'')+
-    q.spots.map((p,i)=>button('choice:'+i,q.image?'<span class="dot" aria-hidden="true"></span>':
-      media({key:p.label,alt:'点选位置 '+(i+1)}),'spot'+(q.image?' image-spot':'')+(v===i?' chosen':''),
-      'aria-label="图中位置 '+(i+1)+'" style="left:'+p.x+'%;top:'+p.y+'%" aria-pressed="'+(v===i)+'"')).join('')+'</div>';
+  if(q.mode==='hotspot'){
+    const artwork=q.image?illustration(q.image.key):undefined;
+    const ratio=artwork ? ' style="--scene-ratio:'+artwork.width+'/'+artwork.height+'"' : '';
+    return '<div class="scene" aria-label="点击图中物品"'+ratio+'>'+
+      (q.image?'<img class="scene-art" alt="情景图" src="'+html(mediaURL(q.image.key,'png'))+'">':'')+
+      q.spots.map((p,i)=>{
+        const point=artwork?.spots?.[p.label]??p;
+        return button('choice:'+i,q.image?'<span class="dot" aria-hidden="true"></span>':
+          media({key:p.label,alt:'点选位置 '+(i+1)}),'spot'+(q.image?' image-spot':'')+(v===i?' chosen':''),
+          'aria-label="图中位置 '+(i+1)+'" style="left:'+point.x+'%;top:'+point.y+'%" aria-pressed="'+(v===i)+'"');
+      }).join('')+'</div>';
+  }
   if (q.mode==='dialogue') {
     let slot=0;
     return '<div class="dialogue">'+q.lines.map(line=>{
