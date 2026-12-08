@@ -106,7 +106,7 @@ function setRoute(page:string) {
   route=page; status=''; render();
 }
 function header() {
-  return '<header><div class="brand"><span class="brand-icon" aria-hidden="true">Aa</span><span>英语训练场<span class="build">开发测试版</span></span></div>'+
+  return '<header><div class="brand"><span class="brand-icon" aria-hidden="true">Aa</span><span>英语训练场<span class="build">首批正式版</span></span></div>'+
     (unlocked && route!=='session' ? '<nav aria-label="主菜单">'+button('home','首页',route==='home'?'tab active':'tab')+
        button('mistakes','错题本',route==='mistakes'?'tab active':'tab')+button('reports','成绩',route==='reports'?'tab active':'tab')+
        button('settings','设置',route==='settings'?'tab active':'tab')+'</nav>':'')+'</header>';
