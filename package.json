@@ -1,6 +1,6 @@
 {
   "name": "english-competition-trainer",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "description": "",
   "scripts": {
     "test": "playwright test",

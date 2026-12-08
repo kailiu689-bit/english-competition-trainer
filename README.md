@@ -12,7 +12,7 @@ npx playwright install chromium webkit
 npm test
 ```
 
-生产构建在 `dist`。浏览器测试会另建 `dist-verification`，只在本机加载可答题样例。样例用来测试交互、判分和素材，独立于已审核题库和正式成绩。
+生产构建在 `dist`。更新 GitHub Pages 时保留 `assets/` 内已发布的带哈希文件，供仍持有旧入口页面的浏览器加载。浏览器测试会另建 `dist-verification`，只在本机加载可答题样例。样例用来测试交互、判分和素材，独立于已审核题库和正式成绩。
 
 审核后增补题目时，把脱敏题目和审核引用纳入 `content/approved.json`，把合法素材放在 `public/media`，检查模式、答案、资源引用和重复情况。用稳定题目 ID 和版本号保留历史答卷。生产构建前先运行题库校验。家庭记录、原始私人资料和备份留在本机。
 

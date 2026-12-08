@@ -9,7 +9,7 @@ for (const file of files) hash.update(await readFile(dir+'/'+file));
 await writeFile(dir+'/sw.js', `
 const CACHE = 'english-competition-' + ${JSON.stringify(hash.digest('hex').slice(0,16))};
 const FILES = ${JSON.stringify(['./', ...files])};
-self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting())));
+self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES.map(file => new Request(file, { cache:'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', event => event.waitUntil(
   caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE && k.startsWith('english-competition-')).map(k => caches.delete(k))))
     .then(() => self.clients.claim())));
@@ -19,6 +19,9 @@ self.addEventListener('fetch', event => {
   if (url.pathname.endsWith('/sw.js')) return;
   event.respondWith(caches.open(CACHE).then(async cache => {
     const cached = await cache.match(event.request, { ignoreSearch:true, ignoreVary:true });
+    if (event.request.mode === 'navigate') {
+      return fetch(event.request, { cache:'no-cache' }).catch(() => cached ?? cache.match('./'));
+    }
     const range = event.request.headers.get('Range');
     if (!cached) return fetch(event.request);
     if (!range || !url.pathname.endsWith('.mp3')) return cached;
