@@ -1,0 +1,1311 @@
+{
+  "reviewedAt": "2026-12-08",
+  "scope": {
+    "aEnZh": 50,
+    "aZhEn": 30,
+    "aCategory": 10,
+    "aContext": 10
+  },
+  "items": [
+    {
+      "id": "aEnZh-b1-001",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "PE（学校科目）",
+      "answer": "体育",
+      "distractors": [
+        "美术",
+        "音乐"
+      ],
+      "rationale": "PE（学校科目） 对应 体育。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-002",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "job",
+      "answer": "工作",
+      "distractors": [
+        "家务",
+        "爱好"
+      ],
+      "rationale": "job 对应 工作。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-003",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "doctor",
+      "answer": "医生",
+      "distractors": [
+        "护士",
+        "司机"
+      ],
+      "rationale": "doctor 对应 医生。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-004",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "farmer",
+      "answer": "农民",
+      "distractors": [
+        "消防员",
+        "工厂工人"
+      ],
+      "rationale": "farmer 对应 农民。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-005",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "office worker",
+      "answer": "办公室职员",
+      "distractors": [
+        "工厂工人",
+        "快递员"
+      ],
+      "rationale": "office worker 对应 办公室职员。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-006",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "factory worker",
+      "answer": "工厂工人",
+      "distractors": [
+        "办公室职员",
+        "消防员"
+      ],
+      "rationale": "factory worker 对应 工厂工人。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-007",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "busy",
+      "answer": "忙碌的",
+      "distractors": [
+        "疲倦的",
+        "安静的"
+      ],
+      "rationale": "busy 对应 忙碌的。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-008",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "tired",
+      "answer": "疲倦的",
+      "distractors": [
+        "强壮的",
+        "有空的"
+      ],
+      "rationale": "tired 对应 疲倦的。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-009",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "chore（家庭语境）",
+      "answer": "家务活",
+      "distractors": [
+        "家庭聚会",
+        "学校课程"
+      ],
+      "rationale": "chore（家庭语境） 对应 家务活。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-010",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "clean（作动词）",
+      "answer": "打扫",
+      "distractors": [
+        "搬运",
+        "修理"
+      ],
+      "rationale": "clean（作动词） 对应 打扫。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-011",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "look after",
+      "answer": "照顾",
+      "distractors": [
+        "寻找",
+        "看着"
+      ],
+      "rationale": "look after 对应 照顾。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-012",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "sweep the floor",
+      "answer": "扫地",
+      "distractors": [
+        "擦窗户",
+        "整理床铺"
+      ],
+      "rationale": "sweep the floor 是扫地，floor 指室内的地板。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-013",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "together",
+      "answer": "一起",
+      "distractors": [
+        "轮流",
+        "独自"
+      ],
+      "rationale": "together 对应 一起。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-014",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "child",
+      "answer": "孩子",
+      "distractors": [
+        "成年人",
+        "老人"
+      ],
+      "rationale": "child 对应 孩子。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-015",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "his book",
+      "answer": "他的书",
+      "distractors": [
+        "她的书",
+        "我的书"
+      ],
+      "rationale": "his book 对应 他的书。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-016",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "strong",
+      "answer": "强壮的",
+      "distractors": [
+        "瘦弱的",
+        "安静的"
+      ],
+      "rationale": "strong 对应 强壮的。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-017",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "quiet",
+      "answer": "安静的",
+      "distractors": [
+        "忙碌的",
+        "强壮的"
+      ],
+      "rationale": "quiet 对应 安静的。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-018",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "my best friend",
+      "answer": "我最好的朋友",
+      "distractors": [
+        "我新的朋友",
+        "我的同桌"
+      ],
+      "rationale": "my best friend 对应 我最好的朋友。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-019",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "read a story",
+      "answer": "读故事",
+      "distractors": [
+        "写故事",
+        "讲故事"
+      ],
+      "rationale": "read a story 对应 读故事。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-020",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "Chinese（学校科目）",
+      "answer": "语文",
+      "distractors": [
+        "英语",
+        "体育"
+      ],
+      "rationale": "Chinese（学校科目） 对应 语文。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-021",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "basketball",
+      "answer": "篮球",
+      "distractors": [
+        "足球",
+        "排球"
+      ],
+      "rationale": "basketball 对应 篮球。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-022",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "always",
+      "answer": "总是",
+      "distractors": [
+        "有时",
+        "从不"
+      ],
+      "rationale": "always 对应 总是。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-023",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "afternoon",
+      "answer": "下午",
+      "distractors": [
+        "早晨",
+        "晚上"
+      ],
+      "rationale": "afternoon 对应 下午。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-024",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "playground",
+      "answer": "操场",
+      "distractors": [
+        "教室",
+        "图书馆"
+      ],
+      "rationale": "playground 对应 操场。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-025",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "park（作地点名词）",
+      "answer": "公园",
+      "distractors": [
+        "车站",
+        "商店"
+      ],
+      "rationale": "park（作地点名词） 对应 公园。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-026",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "toilet（公共场所标识）",
+      "answer": "洗手间",
+      "distractors": [
+        "候车室",
+        "售票处"
+      ],
+      "rationale": "toilet（公共场所标识） 对应 洗手间。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-027",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "bus stop",
+      "answer": "公交车站",
+      "distractors": [
+        "火车站",
+        "停车场"
+      ],
+      "rationale": "bus stop 对应 公交车站。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-028",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "library",
+      "answer": "图书馆",
+      "distractors": [
+        "医院",
+        "教室"
+      ],
+      "rationale": "library 对应 图书馆。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-029",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "community（居住语境）",
+      "answer": "社区",
+      "distractors": [
+        "办公室",
+        "学校"
+      ],
+      "rationale": "community（居住语境） 对应 社区。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-030",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "my favourite place",
+      "answer": "我最喜欢的地方",
+      "distractors": [
+        "我住的地方",
+        "我刚去过的地方"
+      ],
+      "rationale": "my favourite place 对应 我最喜欢的地方。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-031",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "photo",
+      "answer": "照片",
+      "distractors": [
+        "电影",
+        "故事"
+      ],
+      "rationale": "photo 对应 照片。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-032",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "firefighter",
+      "answer": "消防员",
+      "distractors": [
+        "警察",
+        "司机"
+      ],
+      "rationale": "firefighter 对应 消防员。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-033",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "driver",
+      "answer": "司机",
+      "distractors": [
+        "厨师",
+        "农民"
+      ],
+      "rationale": "driver 对应 司机。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-034",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "important",
+      "answer": "重要的",
+      "distractors": [
+        "安静的",
+        "有趣的"
+      ],
+      "rationale": "important 对应 重要的。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-035",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "delivery worker",
+      "answer": "配送员",
+      "distractors": [
+        "清洁工",
+        "工厂工人"
+      ],
+      "rationale": "delivery worker 对应 配送员。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-036",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "police officer",
+      "answer": "警察",
+      "distractors": [
+        "消防员",
+        "医生"
+      ],
+      "rationale": "police officer 对应 警察。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-037",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "make the bed",
+      "answer": "整理床铺",
+      "distractors": [
+        "去睡觉",
+        "打扫地面"
+      ],
+      "rationale": "make the bed 对应 整理床铺。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-038",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "everyone",
+      "answer": "每个人",
+      "distractors": [
+        "一个人",
+        "没人"
+      ],
+      "rationale": "everyone 对应 每个人。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-039",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "weather",
+      "answer": "天气",
+      "distractors": [
+        "季节",
+        "温度"
+      ],
+      "rationale": "weather 对应 天气。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-040",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "sunny",
+      "answer": "晴朗的",
+      "distractors": [
+        "阴天的",
+        "有风的"
+      ],
+      "rationale": "sunny 对应 晴朗的。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-041",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "rainy",
+      "answer": "下雨的",
+      "distractors": [
+        "下雪的",
+        "晴朗的"
+      ],
+      "rationale": "rainy 对应 下雨的。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-042",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "cool（描述气温）",
+      "answer": "凉爽的",
+      "distractors": [
+        "暖和的",
+        "炎热的"
+      ],
+      "rationale": "cool（描述气温） 对应 凉爽的。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-043",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "tomorrow",
+      "answer": "明天",
+      "distractors": [
+        "今天",
+        "昨天"
+      ],
+      "rationale": "tomorrow 对应 明天。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-044",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "The shop is closed.",
+      "answer": "商店关门了。",
+      "distractors": [
+        "商店开门了。",
+        "商店搬走了。"
+      ],
+      "rationale": "The shop is closed. 对应 商店关门了。。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-045",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "watch a film",
+      "answer": "看电影",
+      "distractors": [
+        "看照片",
+        "读故事"
+      ],
+      "rationale": "watch a film 对应 看电影。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-046",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "Whose coat is this?",
+      "answer": "这是谁的外套？",
+      "distractors": [
+        "这是什么颜色的外套？",
+        "你的外套在哪里？"
+      ],
+      "rationale": "Whose coat is this? 对应 这是谁的外套？。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-047",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "The sweater is mine.",
+      "answer": "这件毛衣是我的。",
+      "distractors": [
+        "这件毛衣是你的。",
+        "这件毛衣是他的。"
+      ],
+      "rationale": "The sweater is mine. 对应 这件毛衣是我的。。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-048",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "wear a coat",
+      "answer": "穿着外套",
+      "distractors": [
+        "收起外套",
+        "洗外套"
+      ],
+      "rationale": "wear a coat 对应 穿着外套。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-049",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "dress（作衣物名词）",
+      "answer": "连衣裙",
+      "distractors": [
+        "衬衫",
+        "短裤"
+      ],
+      "rationale": "dress（作衣物名词） 对应 连衣裙。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aEnZh-b1-050",
+      "kind": "aEnZh",
+      "questionVersion": 2,
+      "prompt": "autumn",
+      "answer": "秋天",
+      "distractors": [
+        "夏天",
+        "冬天"
+      ],
+      "rationale": "autumn 对应 秋天。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-001",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "护士",
+      "answer": "nurse",
+      "distractors": [
+        "doctor",
+        "driver"
+      ],
+      "rationale": "护士 对应 nurse。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-002",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "房间",
+      "answer": "room",
+      "distractors": [
+        "floor",
+        "door"
+      ],
+      "rationale": "房间 对应 room。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-003",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "室内的地板",
+      "answer": "floor",
+      "distractors": [
+        "roof",
+        "wall"
+      ],
+      "rationale": "室内的地板 对应 floor。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-004",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "烹饪（动词）",
+      "answer": "cook",
+      "distractors": [
+        "sweep",
+        "walk"
+      ],
+      "rationale": "烹饪（动词） 对应 cook。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-005",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "人们",
+      "answer": "people",
+      "distractors": [
+        "person",
+        "child"
+      ],
+      "rationale": "人们 对应 people。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-006",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "头发（统称）",
+      "answer": "hair",
+      "distractors": [
+        "hand",
+        "head"
+      ],
+      "rationale": "头发（统称） 对应 hair。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-007",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "友善的",
+      "answer": "kind",
+      "distractors": [
+        "quiet",
+        "tired"
+      ],
+      "rationale": "友善的 对应 kind。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-008",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "游戏",
+      "answer": "game",
+      "distractors": [
+        "job",
+        "film"
+      ],
+      "rationale": "游戏 对应 game。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-009",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "足球",
+      "answer": "football",
+      "distractors": [
+        "basketball",
+        "table tennis"
+      ],
+      "rationale": "足球 对应 football。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-010",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "医院",
+      "answer": "hospital",
+      "distractors": [
+        "library",
+        "park"
+      ],
+      "rationale": "医院 对应 hospital。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-011",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "商店",
+      "answer": "shop",
+      "distractors": [
+        "toilet",
+        "playground"
+      ],
+      "rationale": "商店 对应 shop。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-012",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "体育运动",
+      "answer": "sport",
+      "distractors": [
+        "story",
+        "photo"
+      ],
+      "rationale": "体育运动 对应 sport。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-013",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "步行",
+      "answer": "walk",
+      "distractors": [
+        "swim",
+        "fly"
+      ],
+      "rationale": "步行 对应 walk。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-014",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "地点",
+      "answer": "place",
+      "distractors": [
+        "game",
+        "chore"
+      ],
+      "rationale": "地点 对应 place。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-015",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "故事",
+      "answer": "story",
+      "distractors": [
+        "sport",
+        "job"
+      ],
+      "rationale": "故事 对应 story。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-016",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "购买",
+      "answer": "buy",
+      "distractors": [
+        "find",
+        "sell"
+      ],
+      "rationale": "购买 对应 buy。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-017",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "清洁工",
+      "answer": "cleaner",
+      "distractors": [
+        "driver",
+        "police officer"
+      ],
+      "rationale": "清洁工 对应 cleaner。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-018",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "表示“很、非常”（例如：我很喜欢它）",
+      "answer": "a lot",
+      "distractors": [
+        "together",
+        "now"
+      ],
+      "rationale": "I like it a lot. 意为“我很喜欢它”。a lot 在这里表示很、非常。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-019",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "此刻",
+      "answer": "now",
+      "distractors": [
+        "tomorrow",
+        "then"
+      ],
+      "rationale": "此刻 对应 now。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-020",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "年老的",
+      "answer": "old",
+      "distractors": [
+        "young",
+        "new"
+      ],
+      "rationale": "年老的 对应 old。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-021",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "讲述一个故事",
+      "answer": "tell a story",
+      "distractors": [
+        "read a story",
+        "buy a book"
+      ],
+      "rationale": "讲述一个故事 对应 tell a story。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-022",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "有风的",
+      "answer": "windy",
+      "distractors": [
+        "snowy",
+        "cloudy"
+      ],
+      "rationale": "有风的 对应 windy。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-023",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "多云的",
+      "answer": "cloudy",
+      "distractors": [
+        "rainy",
+        "sunny"
+      ],
+      "rationale": "多云的 对应 cloudy。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-024",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "雪人",
+      "answer": "snowman",
+      "distractors": [
+        "kite",
+        "film"
+      ],
+      "rationale": "雪人 对应 snowman。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-025",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "他们的书",
+      "answer": "their books",
+      "distractors": [
+        "his books",
+        "our books"
+      ],
+      "rationale": "他们的书 对应 their books。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-026",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "毛衣",
+      "answer": "sweater",
+      "distractors": [
+        "shirt",
+        "dress"
+      ],
+      "rationale": "毛衣 对应 sweater。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-027",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "一只袜子",
+      "answer": "a sock",
+      "distractors": [
+        "a glove",
+        "a shoe"
+      ],
+      "rationale": "一只袜子 对应 a sock。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-028",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "冬天",
+      "answer": "winter",
+      "distractors": [
+        "summer",
+        "spring"
+      ],
+      "rationale": "冬天 对应 winter。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-029",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "相聚",
+      "answer": "get together",
+      "distractors": [
+        "look after",
+        "make the bed"
+      ],
+      "rationale": "相聚 对应 get together。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aZhEn-b1-030",
+      "kind": "aZhEn",
+      "questionVersion": 2,
+      "prompt": "一片叶子",
+      "answer": "a leaf",
+      "distractors": [
+        "a flower",
+        "a tree"
+      ],
+      "rationale": "一片叶子 对应 a leaf。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCategory-b1-001",
+      "kind": "aCategory",
+      "questionVersion": 2,
+      "prompt": "哪个词表示职业？",
+      "answer": "nurse",
+      "distractors": [
+        "busy",
+        "room"
+      ],
+      "rationale": "nurse 是护士。busy 表示忙碌，room 表示房间。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCategory-b1-002",
+      "kind": "aCategory",
+      "questionVersion": 2,
+      "prompt": "哪个词能表示做家务的动作？",
+      "answer": "sweep",
+      "distractors": [
+        "floor",
+        "tired"
+      ],
+      "rationale": "sweep 表示扫。floor 是地板，tired 描述疲倦。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCategory-b1-003",
+      "kind": "aCategory",
+      "questionVersion": 2,
+      "prompt": "哪个词可以描述一个人的性格或状态？",
+      "answer": "quiet",
+      "distractors": [
+        "football",
+        "hair"
+      ],
+      "rationale": "quiet 表示安静。football 是运动，hair 表示头发。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCategory-b1-004",
+      "kind": "aCategory",
+      "questionVersion": 2,
+      "prompt": "哪个词描述做一件事的频率？",
+      "answer": "always",
+      "distractors": [
+        "strong",
+        "best"
+      ],
+      "rationale": "always 表示总是，描述发生频率。strong 和 best 不表示频率。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCategory-b1-005",
+      "kind": "aCategory",
+      "questionVersion": 2,
+      "prompt": "哪个词表示社区里的一个地方？",
+      "answer": "library",
+      "distractors": [
+        "photo",
+        "story"
+      ],
+      "rationale": "library 是图书馆。photo 和 story 分别是照片和故事。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCategory-b1-006",
+      "kind": "aCategory",
+      "questionVersion": 2,
+      "prompt": "哪个词能直接表示买东西的动作？",
+      "answer": "buy",
+      "distractors": [
+        "bus stop",
+        "place"
+      ],
+      "rationale": "buy 表示购买。bus stop 指公交车站，place 在本单元指地点。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCategory-b1-007",
+      "kind": "aCategory",
+      "questionVersion": 2,
+      "prompt": "哪个词组表示某种职业？",
+      "answer": "police officer",
+      "distractors": [
+        "make the bed",
+        "a lot"
+      ],
+      "rationale": "police officer 是警察，其他两项表示整理床铺和很多。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCategory-b1-008",
+      "kind": "aCategory",
+      "questionVersion": 2,
+      "prompt": "哪个形容词可以描述天气？",
+      "answer": "snowy",
+      "distractors": [
+        "closed",
+        "busy"
+      ],
+      "rationale": "snowy 表示有雪的，是描写天气的形容词；closed 表示关闭，busy 表示忙。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCategory-b1-009",
+      "kind": "aCategory",
+      "questionVersion": 2,
+      "prompt": "哪个词通常放在名词前表示“他们的”？",
+      "answer": "their",
+      "distractors": [
+        "swim",
+        "tomorrow"
+      ],
+      "rationale": "their 是形容词性物主代词，修饰名词。swim 表示游泳，tomorrow 表示明天。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aCategory-b1-010",
+      "kind": "aCategory",
+      "questionVersion": 2,
+      "prompt": "哪个词表示穿戴的物品？",
+      "answer": "glove",
+      "distractors": [
+        "season",
+        "leaf"
+      ],
+      "rationale": "glove 是手套。season 指季节，leaf 指叶子。",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aContext-b1-001",
+      "kind": "aContext",
+      "questionVersion": 2,
+      "prompt": "I cannot keep my eyes open. I am very ___.",
+      "answer": "tired",
+      "distractors": [
+        "hungry",
+        "tall"
+      ],
+      "rationale": "眼睛快睁不开",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aContext-b1-002",
+      "kind": "aContext",
+      "questionVersion": 2,
+      "prompt": "The kitchen floor is dirty. I can ___ it.",
+      "answer": "sweep",
+      "distractors": [
+        "read",
+        "wear"
+      ],
+      "rationale": "地板脏了",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aContext-b1-003",
+      "kind": "aContext",
+      "questionVersion": 2,
+      "prompt": "My favourite sport is ___. I play it with a ball and a basket.",
+      "answer": "basketball",
+      "distractors": [
+        "football",
+        "swimming"
+      ],
+      "rationale": "球和球篮",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aContext-b1-004",
+      "kind": "aContext",
+      "questionVersion": 2,
+      "prompt": "Please be ___. The baby is sleeping.",
+      "answer": "quiet",
+      "distractors": [
+        "strong",
+        "busy"
+      ],
+      "rationale": "婴儿睡觉",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aContext-b1-005",
+      "kind": "aContext",
+      "questionVersion": 2,
+      "prompt": "I can buy some milk at the ___.",
+      "answer": "shop",
+      "distractors": [
+        "hospital",
+        "playground"
+      ],
+      "rationale": "购买牛奶",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aContext-b1-006",
+      "kind": "aContext",
+      "questionVersion": 2,
+      "prompt": "We can borrow books from the ___.",
+      "answer": "library",
+      "distractors": [
+        "bus stop",
+        "hospital"
+      ],
+      "rationale": "借阅图书",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aContext-b1-007",
+      "kind": "aContext",
+      "questionVersion": 2,
+      "prompt": "Grandpa is tired. I can help him ___ the bed.",
+      "answer": "make",
+      "distractors": [
+        "look",
+        "tell"
+      ],
+      "rationale": "整理床铺",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aContext-b1-008",
+      "kind": "aContext",
+      "questionVersion": 2,
+      "prompt": "Grey clouds cover the sky. We cannot see the sun. It is ___.",
+      "answer": "cloudy",
+      "distractors": [
+        "rainy",
+        "sunny"
+      ],
+      "rationale": "云遮住天空",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aContext-b1-009",
+      "kind": "aContext",
+      "questionVersion": 2,
+      "prompt": "These gloves are ___. They have my name on them.",
+      "answer": "mine",
+      "distractors": [
+        "your",
+        "his"
+      ],
+      "rationale": "手套上有自己的名字",
+      "audioDecode": "pass"
+    },
+    {
+      "id": "aContext-b1-010",
+      "kind": "aContext",
+      "questionVersion": 2,
+      "prompt": "Summer is hot here. The coldest season is ___. It often snows then.",
+      "answer": "winter",
+      "distractors": [
+        "summer",
+        "spring"
+      ],
+      "rationale": "和炎热夏季对比的寒冷季节",
+      "audioDecode": "pass"
+    }
+  ]
+}
